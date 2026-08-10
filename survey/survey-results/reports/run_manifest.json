@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "matplotlib": "3.11.1",
-    "numpy": "2.5.1",
+    "numpy": "2.5.2",
     "openpyxl": "3.1.5",
     "pandas": "2.3.3",
     "scipy": "1.18.0"
@@ -39,8 +39,8 @@
   "environment": {
     "SURVEY_PROJECT_ROOT": null
   },
-  "git_commit": "632bb8185afd2abc931181de9ab024fa53603c21",
-  "git_worktree_dirty": true,
+  "git_commit": "1a041ad45ac774a765b9889d2d90d444a1cd2a5b",
+  "git_worktree_dirty": false,
   "inputs": {
     "config_artifacts": {
       "path": "src/survey_reproducibility/config/artifacts.yaml",
@@ -84,7 +84,7 @@
     },
     "questionnaire": {
       "path": "instrument/Code_Google_Form_Questionnaire.gs",
-      "sha256": "258317c22b5f470d40fdadcaf6be937a596799e4c93adab43c6b66d74dfdaaa0"
+      "sha256": "70139af41c8af28b7f635e4266a053b371696b984ca66c78a5d54e571d0c4932"
     },
     "responses": {
       "path": "data/responses_final.xlsx",

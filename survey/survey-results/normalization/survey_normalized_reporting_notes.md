@@ -25,31 +25,31 @@ The inventory distinguishes `sms_aligned`, `sms_near_match`, `survey_practice_sp
 - H4 H4 Traditional + LCNC + GenAI: 138/352 (39.2%) used or observed.
 
 ## Strongest normalized benefit, limitation, and risk signals
-- A1 Survey-specific challenge S-L1 Development time burden: 163/304 (53.6%), scope=survey_specific.
-- A1 Limitation L7 Need for technical expertise: 115/304 (37.8%), scope=exact_sms.
-- A1 Limitation L16 High cost / resource / energy demand: 110/304 (36.2%), scope=near_sms.
-- A1 Survey-specific challenge S-L2 Documentation burden: 96/304 (31.6%), scope=survey_specific.
-- A1 Limitation L5 Poor maintainability: 95/304 (31.2%), scope=near_sms.
-- A1 Risk R13 Maintainability debt: 95/304 (31.2%), scope=near_sms.
-- A1 Limitation L9 Integration difficulty: 74/304 (24.3%), scope=near_sms.
+- A1 Survey-specific challenge S-L1 Development time burden: 158/304 (52.0%), scope=survey_specific.
+- A1 Limitation L7 Need for technical expertise: 114/304 (37.5%), scope=exact_sms.
+- A1 Limitation L16 High cost / resource / energy demand: 101/304 (33.2%), scope=near_sms.
+- A1 Survey-specific challenge S-L2 Documentation burden: 93/304 (30.6%), scope=survey_specific.
+- A1 Limitation L5 Poor maintainability: 92/304 (30.3%), scope=near_sms.
+- A1 Risk R13 Maintainability debt: 92/304 (30.3%), scope=near_sms.
+- A1 Limitation L9 Integration difficulty: 70/304 (23.0%), scope=near_sms.
 - A1 Survey-specific challenge S-L4 Coordination or team-scaling difficulty: 54/304 (17.8%), scope=survey_specific.
 - A1 Survey-specific challenge S-L3 Security/compliance effort: 29/304 (9.5%), scope=survey_specific.
-- A1 Limitation L7 Need for technical expertise: 19/304 (6.2%), scope=near_sms.
-- A2 Benefit B3 Improved accessibility for non-programmers: 133/214 (62.1%), scope=exact_sms.
-- A2 Benefit B1 Faster development: 101/214 (47.2%), scope=exact_sms.
-- A2 Risk R6 Vendor lock-in: 87/214 (40.7%), scope=exact_sms.
-- A2 Benefit B9 Easier prototyping: 77/214 (36.0%), scope=exact_sms.
-- A2 Limitation L6 Low flexibility: 77/214 (36.0%), scope=exact_sms.
-- A2 Benefit B21 Automation of development tasks: 76/214 (35.5%), scope=exact_sms.
+- A1 Limitation L7 Need for technical expertise: 20/304 (6.6%), scope=near_sms.
+- A2 Benefit B3 Improved accessibility for non-programmers: 128/214 (59.8%), scope=exact_sms.
+- A2 Benefit B1 Faster development: 96/214 (44.9%), scope=exact_sms.
+- A2 Risk R6 Vendor lock-in: 84/214 (39.3%), scope=exact_sms.
+- A2 Benefit B9 Easier prototyping: 75/214 (35.0%), scope=exact_sms.
+- A2 Limitation L6 Low flexibility: 74/214 (34.6%), scope=exact_sms.
+- A2 Benefit B21 Automation of development tasks: 71/214 (33.2%), scope=exact_sms.
 
 ## Practice-specific categories without direct SMS mapping
-- S-L1 Development time burden: 163/304 (53.6%), source=survey_blr.
-- S-L2 Documentation burden: 96/304 (31.6%), source=survey_blr.
+- S-L1 Development time burden: 158/304 (52.0%), source=survey_blr.
+- S-L2 Documentation burden: 93/304 (30.6%), source=survey_blr.
 - S-L4 Coordination or team-scaling difficulty: 54/304 (17.8%), source=survey_blr.
 - S-L3 Security/compliance effort: 29/304 (9.5%), source=survey_blr.
-- S-R1 Prototype-to-production transition risk: 51/214 (23.8%), source=survey_blr.
-- S-L5 Governance complexity: 117/305 (38.4%), source=survey_blr.
-- S-L4 Coordination or team-scaling difficulty: 72/305 (23.6%), source=survey_blr.
+- S-R1 Prototype-to-production transition risk: 46/214 (21.5%), source=survey_blr.
+- S-L5 Governance complexity: 114/305 (37.4%), source=survey_blr.
+- S-L4 Coordination or team-scaling difficulty: 70/305 (23.0%), source=survey_blr.
 - S-R1 Prototype-to-production transition risk: 39/305 (12.8%), source=survey_blr.
 - CTX Context-dependent recommendation: 35/186 (18.8%), source=context_recommendation.
 - CTX Context-dependent recommendation: 19/186 (10.2%), source=context_recommendation.

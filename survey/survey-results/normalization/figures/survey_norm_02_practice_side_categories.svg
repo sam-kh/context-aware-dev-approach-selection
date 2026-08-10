@@ -59,92 +59,92 @@ L 0 2.5
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 169.600713 266.57952 
-L 169.600713 2.88 
+      <path d="M 171.025287 266.57952 
+L 171.025287 2.88 
 " clip-path="url(#pb85fa73d92)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m24b9950172" x="169.600713" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+       <use xlink:href="#m24b9950172" x="171.025287" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="169.600713" y="277.70452" transform="rotate(-0 169.600713 277.70452)">10%</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="171.025287" y="277.70452" transform="rotate(-0 171.025287 277.70452)">10%</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 228.364395 266.57952 
-L 228.364395 2.88 
+      <path d="M 231.213543 266.57952 
+L 231.213543 2.88 
 " clip-path="url(#pb85fa73d92)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m24b9950172" x="228.364395" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+       <use xlink:href="#m24b9950172" x="231.213543" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="228.364395" y="277.70452" transform="rotate(-0 228.364395 277.70452)">20%</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="231.213543" y="277.70452" transform="rotate(-0 231.213543 277.70452)">20%</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 287.128077 266.57952 
-L 287.128077 2.88 
+      <path d="M 291.401799 266.57952 
+L 291.401799 2.88 
 " clip-path="url(#pb85fa73d92)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m24b9950172" x="287.128077" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+       <use xlink:href="#m24b9950172" x="291.401799" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="287.128077" y="277.70452" transform="rotate(-0 287.128077 277.70452)">30%</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="291.401799" y="277.70452" transform="rotate(-0 291.401799 277.70452)">30%</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 345.891758 266.57952 
-L 345.891758 2.88 
+      <path d="M 351.590055 266.57952 
+L 351.590055 2.88 
 " clip-path="url(#pb85fa73d92)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m24b9950172" x="345.891758" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+       <use xlink:href="#m24b9950172" x="351.590055" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="345.891758" y="277.70452" transform="rotate(-0 345.891758 277.70452)">40%</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="351.590055" y="277.70452" transform="rotate(-0 351.590055 277.70452)">40%</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
-      <path d="M 404.65544 266.57952 
-L 404.65544 2.88 
+      <path d="M 411.778311 266.57952 
+L 411.778311 2.88 
 " clip-path="url(#pb85fa73d92)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m24b9950172" x="404.65544" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+       <use xlink:href="#m24b9950172" x="411.778311" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="404.65544" y="277.70452" transform="rotate(-0 404.65544 277.70452)">50%</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="411.778311" y="277.70452" transform="rotate(-0 411.778311 277.70452)">50%</text>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_13">
-      <path d="M 463.419122 266.57952 
-L 463.419122 2.88 
+      <path d="M 471.966566 266.57952 
+L 471.966566 2.88 
 " clip-path="url(#pb85fa73d92)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_14">
       <g>
-       <use xlink:href="#m24b9950172" x="463.419122" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+       <use xlink:href="#m24b9950172" x="471.966566" y="266.57952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="463.419122" y="277.70452" transform="rotate(-0 463.419122 277.70452)">60%</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="471.966566" y="277.70452" transform="rotate(-0 471.966566 277.70452)">60%</text>
      </g>
     </g>
     <g id="text_8">
@@ -196,8 +196,8 @@ L -2.5 0
       </g>
      </g>
      <g id="text_12">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(17.444063 148.649126)">Coordination or team-scaling</text>
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(62.227266 159.974126)">difficulty (A4)</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(2.88 148.649126)">Prototype-to-production transition</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(77.909297 159.974126)">risk (A2)</text>
      </g>
     </g>
     <g id="ytick_5">
@@ -207,8 +207,8 @@ L -2.5 0
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(2.88 117.022894)">Prototype-to-production transition</text>
-      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(77.909297 128.347894)">risk (A2)</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(17.444063 117.022894)">Coordination or team-scaling</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(62.227266 128.347894)">difficulty (A4)</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -244,64 +244,64 @@ L -2.5 0
    </g>
    <g id="patch_3">
     <path d="M 110.837031 254.593178 
-L 166.662529 254.593178 
-L 166.662529 236.249964 
+L 168.015874 254.593178 
+L 168.015874 236.249964 
 L 110.837031 236.249964 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #35658f"/>
    </g>
    <g id="patch_4">
     <path d="M 110.837031 222.966946 
-L 186.054544 222.966946 
-L 186.054544 204.623732 
+L 187.877999 222.966946 
+L 187.877999 204.623732 
 L 110.837031 204.623732 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #796a9d"/>
    </g>
    <g id="patch_5">
     <path d="M 110.837031 191.340715 
-L 215.436385 191.340715 
-L 215.436385 172.9975 
+L 217.972127 191.340715 
+L 217.972127 172.9975 
 L 110.837031 172.9975 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #35658f"/>
    </g>
    <g id="patch_6">
     <path d="M 110.837031 159.714483 
-L 249.51932 159.714483 
-L 249.51932 141.371269 
+L 240.241781 159.714483 
+L 240.241781 141.371269 
 L 110.837031 141.371269 
-z
-" clip-path="url(#pb85fa73d92)" style="fill: #796a9d"/>
-   </g>
-   <g id="patch_7">
-    <path d="M 110.837031 128.088251 
-L 250.694594 128.088251 
-L 250.694594 109.745037 
-L 110.837031 109.745037 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #3f8b86"/>
    </g>
+   <g id="patch_7">
+    <path d="M 110.837031 128.088251 
+L 249.27002 128.088251 
+L 249.27002 109.745037 
+L 110.837031 109.745037 
+z
+" clip-path="url(#pb85fa73d92)" style="fill: #796a9d"/>
+   </g>
    <g id="patch_8">
     <path d="M 110.837031 96.46202 
-L 296.530266 96.46202 
-L 296.530266 78.118805 
+L 295.013094 96.46202 
+L 295.013094 78.118805 
 L 110.837031 78.118805 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #35658f"/>
    </g>
    <g id="patch_9">
     <path d="M 110.837031 64.835788 
-L 336.489569 64.835788 
-L 336.489569 46.492574 
+L 335.941108 64.835788 
+L 335.941108 46.492574 
 L 110.837031 46.492574 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #796a9d"/>
    </g>
    <g id="patch_10">
     <path d="M 110.837031 33.209556 
-L 425.810366 33.209556 
-L 425.810366 14.866342 
+L 423.815962 33.209556 
+L 423.815962 14.866342 
 L 110.837031 14.866342 
 z
 " clip-path="url(#pb85fa73d92)" style="fill: #35658f"/>
@@ -312,28 +312,28 @@ L 508.07952 266.57952
 " style="fill: none; stroke: #d8dee5; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_17">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="172.621166" y="247.121571" transform="rotate(-0 172.621166 247.121571)">29/304 (9.5%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="173.974512" y="247.121571" transform="rotate(-0 173.974512 247.121571)">29/304 (9.5%)</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="192.013181" y="215.495339" transform="rotate(-0 192.013181 215.495339)">39/305 (12.8%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="193.836636" y="215.495339" transform="rotate(-0 193.836636 215.495339)">39/305 (12.8%)</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="221.395022" y="183.869108" transform="rotate(-0 221.395022 183.869108)">54/304 (17.8%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="223.930764" y="183.869108" transform="rotate(-0 223.930764 183.869108)">54/304 (17.8%)</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="255.477958" y="152.242876" transform="rotate(-0 255.477958 152.242876)">72/305 (23.6%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="246.200419" y="152.242876" transform="rotate(-0 246.200419 152.242876)">46/214 (21.5%)</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="256.653231" y="120.616644" transform="rotate(-0 256.653231 120.616644)">51/214 (23.8%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="255.228657" y="120.616644" transform="rotate(-0 255.228657 120.616644)">70/305 (23.0%)</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="302.488903" y="88.990412" transform="rotate(-0 302.488903 88.990412)">96/304 (31.6%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="300.971732" y="88.990412" transform="rotate(-0 300.971732 88.990412)">93/304 (30.6%)</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="342.448207" y="57.364181" transform="rotate(-0 342.448207 57.364181)">117/305 (38.4%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="341.899746" y="57.364181" transform="rotate(-0 341.899746 57.364181)">114/305 (37.4%)</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="431.769003" y="25.737949" transform="rotate(-0 431.769003 25.737949)">163/304 (53.6%)</text>
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="429.774599" y="25.737949" transform="rotate(-0 429.774599 25.737949)">158/304 (52.0%)</text>
    </g>
   </g>
  </g>
