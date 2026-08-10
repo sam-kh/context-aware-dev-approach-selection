@@ -1,0 +1,10 @@
+﻿recommendation,n,total_answered,share
+The appropriate strategy depends entirely on the project context,95,352,0.26988636363636365
+Primarily A1 Traditional development,67,352,0.1903409090909091
+Primarily A3 GenAI-assisted development,50,352,0.14204545454545456
+H1: Traditional development + GenAI,43,352,0.12215909090909091
+I cannot make a recommendation,30,352,0.08522727272727272
+Primarily A2 LCNC,30,352,0.08522727272727272
+H4: Traditional development + LCNC + GenAI,14,352,0.03977272727272727
+H3: LCNC + GenAI,13,352,0.036931818181818184
+H2: Traditional development + LCNC,10,352,0.028409090909090908

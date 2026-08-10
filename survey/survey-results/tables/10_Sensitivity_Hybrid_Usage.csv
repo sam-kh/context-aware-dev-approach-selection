@@ -1,0 +1,21 @@
+﻿scenario_id,scenario_label,scenario_n_responses,combination,n_primary_respondents,used_or_observed_n,used_or_observed_share,selected_for_detailed_evaluation_n,most_common_frequency
+S0_primary_strict,Primary retained by QC,352,H1: Traditional development + GenAI,352,234,0.6647727272727273,134,Observation only
+S0_primary_strict,Primary retained by QC,352,H2: Traditional development + LCNC,352,184,0.5227272727272727,77,Not used or not observed
+S0_primary_strict,Primary retained by QC,352,H3: LCNC + GenAI,352,159,0.45170454545454547,67,Not used or not observed
+S0_primary_strict,Primary retained by QC,352,H4: Traditional development + LCNC + GenAI,352,138,0.39204545454545453,27,Not used or not observed
+S1_retain_exact_only,Retain exact only,289,H1: Traditional development + GenAI,289,192,0.6643598615916955,107,Observation only
+S1_retain_exact_only,Retain exact only,289,H2: Traditional development + LCNC,289,147,0.5086505190311419,58,Not used or not observed
+S1_retain_exact_only,Retain exact only,289,H3: LCNC + GenAI,289,133,0.4602076124567474,56,Not used or not observed
+S1_retain_exact_only,Retain exact only,289,H4: Traditional development + LCNC + GenAI,289,113,0.39100346020761245,25,Not used or not observed
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,H1: Traditional development + GenAI,347,231,0.6657060518731989,131,Observation only
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,H2: Traditional development + LCNC,347,183,0.5273775216138329,76,Not used or not observed
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,H3: LCNC + GenAI,347,159,0.45821325648414984,67,Not used or not observed
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,H4: Traditional development + LCNC + GenAI,347,138,0.3976945244956772,27,Not used or not observed
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,H1: Traditional development + GenAI,375,252,0.672,145,Observation only
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,H2: Traditional development + LCNC,375,194,0.5173333333333333,78,Not used or not observed
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,H3: LCNC + GenAI,375,169,0.45066666666666666,72,Not used or not observed
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,H4: Traditional development + LCNC + GenAI,375,147,0.392,30,Not used or not observed
+S4_all_responses_stress_test,All responses stress test,398,H1: Traditional development + GenAI,398,254,0.6381909547738693,146,Observation only
+S4_all_responses_stress_test,All responses stress test,398,H2: Traditional development + LCNC,398,195,0.4899497487437186,79,Not used or not observed
+S4_all_responses_stress_test,All responses stress test,398,H3: LCNC + GenAI,398,171,0.4296482412060301,73,Not used or not observed
+S4_all_responses_stress_test,All responses stress test,398,H4: Traditional development + LCNC + GenAI,398,148,0.37185929648241206,30,Not used or not observed

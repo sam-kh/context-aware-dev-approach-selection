@@ -1,0 +1,83 @@
+﻿dimension,criterion,winner,n,total,share
+cross_cutting_best,Cost efficiency,A3 GenAI,83,186,0.44623655913978494
+cross_cutting_best,Cost efficiency,A2 LCNC,42,186,0.22580645161290322
+cross_cutting_best,Cost efficiency,Context-dependent,27,186,0.14516129032258066
+cross_cutting_best,Cost efficiency,A1 Traditional,25,186,0.13440860215053763
+cross_cutting_best,Cost efficiency,No meaningful difference,8,186,0.043010752688172046
+cross_cutting_best,Cost efficiency,Cannot compare,1,186,0.005376344086021506
+cross_cutting_best,Flexibility and customisation,A1 Traditional,89,186,0.478494623655914
+cross_cutting_best,Flexibility and customisation,A3 GenAI,51,186,0.27419354838709675
+cross_cutting_best,Flexibility and customisation,Context-dependent,33,186,0.1774193548387097
+cross_cutting_best,Flexibility and customisation,A2 LCNC,8,186,0.043010752688172046
+cross_cutting_best,Flexibility and customisation,No meaningful difference,5,186,0.026881720430107527
+cross_cutting_best,Integration with existing systems,A1 Traditional,100,186,0.5376344086021505
+cross_cutting_best,Integration with existing systems,Context-dependent,30,186,0.16129032258064516
+cross_cutting_best,Integration with existing systems,A3 GenAI,24,186,0.12903225806451613
+cross_cutting_best,Integration with existing systems,A2 LCNC,22,186,0.11827956989247312
+cross_cutting_best,Integration with existing systems,No meaningful difference,9,186,0.04838709677419355
+cross_cutting_best,Integration with existing systems,Cannot compare,1,186,0.005376344086021506
+cross_cutting_best,Long-term ownership and control,A1 Traditional,120,186,0.6451612903225806
+cross_cutting_best,Long-term ownership and control,Context-dependent,33,186,0.1774193548387097
+cross_cutting_best,Long-term ownership and control,A3 GenAI,17,186,0.0913978494623656
+cross_cutting_best,Long-term ownership and control,A2 LCNC,11,186,0.05913978494623656
+cross_cutting_best,Long-term ownership and control,No meaningful difference,3,186,0.016129032258064516
+cross_cutting_best,Long-term ownership and control,Cannot compare,2,186,0.010752688172043012
+technical_best,Automation capability,A3 GenAI,105,186,0.5645161290322581
+technical_best,Automation capability,A2 LCNC,39,186,0.20967741935483872
+technical_best,Automation capability,Context-dependent,18,186,0.0967741935483871
+technical_best,Automation capability,A1 Traditional,17,186,0.0913978494623656
+technical_best,Automation capability,No meaningful difference,7,186,0.03763440860215054
+technical_best,Correctness,A1 Traditional,107,186,0.5752688172043011
+technical_best,Correctness,A3 GenAI,30,186,0.16129032258064516
+technical_best,Correctness,Context-dependent,23,186,0.12365591397849462
+technical_best,Correctness,A2 LCNC,17,186,0.0913978494623656
+technical_best,Correctness,No meaningful difference,7,186,0.03763440860215054
+technical_best,Correctness,Cannot compare,2,186,0.010752688172043012
+technical_best,Development speed,A3 GenAI,92,186,0.4946236559139785
+technical_best,Development speed,A2 LCNC,41,186,0.22043010752688172
+technical_best,Development speed,Context-dependent,24,186,0.12903225806451613
+technical_best,Development speed,A1 Traditional,20,186,0.10752688172043011
+technical_best,Development speed,No meaningful difference,8,186,0.043010752688172046
+technical_best,Development speed,Cannot compare,1,186,0.005376344086021506
+technical_best,Maintainability,A1 Traditional,118,186,0.6344086021505376
+technical_best,Maintainability,A2 LCNC,22,186,0.11827956989247312
+technical_best,Maintainability,A3 GenAI,22,186,0.11827956989247312
+technical_best,Maintainability,Context-dependent,21,186,0.11290322580645161
+technical_best,Maintainability,Cannot compare,2,186,0.010752688172043012
+technical_best,Maintainability,No meaningful difference,1,186,0.005376344086021506
+technical_best,Output quality,A1 Traditional,70,186,0.3763440860215054
+technical_best,Output quality,Context-dependent,45,186,0.24193548387096775
+technical_best,Output quality,A3 GenAI,40,186,0.21505376344086022
+technical_best,Output quality,A2 LCNC,20,186,0.10752688172043011
+technical_best,Output quality,No meaningful difference,8,186,0.043010752688172046
+technical_best,Output quality,Cannot compare,3,186,0.016129032258064516
+technical_best,Productivity,A3 GenAI,87,186,0.46774193548387094
+technical_best,Productivity,A2 LCNC,31,186,0.16666666666666666
+technical_best,Productivity,Context-dependent,28,186,0.15053763440860216
+technical_best,Productivity,A1 Traditional,27,186,0.14516129032258066
+technical_best,Productivity,No meaningful difference,8,186,0.043010752688172046
+technical_best,Productivity,Cannot compare,5,186,0.026881720430107527
+technical_best,Reliability,A1 Traditional,124,186,0.6666666666666666
+technical_best,Reliability,Context-dependent,25,186,0.13440860215053763
+technical_best,Reliability,A3 GenAI,16,186,0.08602150537634409
+technical_best,Reliability,A2 LCNC,14,186,0.07526881720430108
+technical_best,Reliability,Cannot compare,4,186,0.021505376344086023
+technical_best,Reliability,No meaningful difference,3,186,0.016129032258064516
+technical_best,Scalability,A1 Traditional,89,186,0.478494623655914
+technical_best,Scalability,Context-dependent,46,186,0.24731182795698925
+technical_best,Scalability,A3 GenAI,26,186,0.13978494623655913
+technical_best,Scalability,A2 LCNC,15,186,0.08064516129032258
+technical_best,Scalability,No meaningful difference,7,186,0.03763440860215054
+technical_best,Scalability,Cannot compare,3,186,0.016129032258064516
+technical_best,Security,A1 Traditional,116,186,0.6236559139784946
+technical_best,Security,Context-dependent,28,186,0.15053763440860216
+technical_best,Security,A3 GenAI,18,186,0.0967741935483871
+technical_best,Security,A2 LCNC,16,186,0.08602150537634409
+technical_best,Security,No meaningful difference,6,186,0.03225806451612903
+technical_best,Security,Cannot compare,2,186,0.010752688172043012
+technical_best,Technical performance,A1 Traditional,105,186,0.5645161290322581
+technical_best,Technical performance,Context-dependent,39,186,0.20967741935483872
+technical_best,Technical performance,A3 GenAI,19,186,0.10215053763440861
+technical_best,Technical performance,A2 LCNC,15,186,0.08064516129032258
+technical_best,Technical performance,No meaningful difference,6,186,0.03225806451612903
+technical_best,Technical performance,Cannot compare,2,186,0.010752688172043012

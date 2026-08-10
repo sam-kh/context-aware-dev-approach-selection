@@ -1,0 +1,49 @@
+﻿combination,category,n,n_eligible,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+H1: Traditional development + GenAI,Faster delivery,67,234,234,0,234,0,0.2863247863247863,0.2863247863247863,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Improved productivity,87,234,234,0,234,0,0.3717948717948718,0.3717948717948718,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Prototyping before production,73,234,234,0,234,0,0.31196581196581197,0.31196581196581197,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Need for technical control,61,234,234,0,234,0,0.2606837606837607,0.2606837606837607,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Available team skills,31,234,234,0,234,0,0.13247863247863248,0.13247863247863248,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Better integration with existing systems,69,234,234,0,234,0,0.2948717948717949,0.2948717948717949,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Security or compliance requirements,47,234,234,0,234,0,0.20085470085470086,0.20085470085470086,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Lower development or maintenance cost,22,234,234,0,234,0,0.09401709401709402,0.09401709401709402,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Business-user participation,10,234,234,0,234,0,0.042735042735042736,0.042735042735042736,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Organisational strategy or innovation,46,234,234,0,234,0,0.19658119658119658,0.19658119658119658,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Not used or not observed,0,234,234,0,234,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Other,0,234,234,0,234,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Faster delivery,44,184,184,0,184,0,0.2391304347826087,0.2391304347826087,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Improved productivity,45,184,184,0,184,0,0.24456521739130435,0.24456521739130435,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Prototyping before production,38,184,184,0,184,0,0.20652173913043478,0.20652173913043478,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Need for technical control,47,184,184,0,184,0,0.2554347826086957,0.2554347826086957,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Available team skills,40,184,184,0,184,0,0.21739130434782608,0.21739130434782608,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Better integration with existing systems,63,184,184,0,184,0,0.3423913043478261,0.3423913043478261,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Security or compliance requirements,47,184,184,0,184,0,0.2554347826086957,0.2554347826086957,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Lower development or maintenance cost,38,184,184,0,184,0,0.20652173913043478,0.20652173913043478,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Business-user participation,44,184,184,0,184,0,0.2391304347826087,0.2391304347826087,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Organisational strategy or innovation,32,184,184,0,184,0,0.17391304347826086,0.17391304347826086,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Not used or not observed,0,184,184,0,184,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Other,0,184,184,0,184,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Faster delivery,51,159,159,0,159,0,0.32075471698113206,0.32075471698113206,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Improved productivity,62,159,159,0,159,0,0.389937106918239,0.389937106918239,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Prototyping before production,71,159,159,0,159,0,0.44654088050314467,0.44654088050314467,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Need for technical control,15,159,159,0,159,0,0.09433962264150944,0.09433962264150944,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Available team skills,32,159,159,0,159,0,0.20125786163522014,0.20125786163522014,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Better integration with existing systems,29,159,159,0,159,0,0.18238993710691823,0.18238993710691823,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Security or compliance requirements,18,159,159,0,159,0,0.11320754716981132,0.11320754716981132,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Lower development or maintenance cost,18,159,159,0,159,0,0.11320754716981132,0.11320754716981132,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Business-user participation,30,159,159,0,159,0,0.18867924528301888,0.18867924528301888,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Organisational strategy or innovation,28,159,159,0,159,0,0.1761006289308176,0.1761006289308176,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Not used or not observed,0,159,159,0,159,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Other,0,159,159,0,159,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Faster delivery,26,138,138,0,138,0,0.18840579710144928,0.18840579710144928,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Improved productivity,39,138,138,0,138,0,0.2826086956521739,0.2826086956521739,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Prototyping before production,34,138,138,0,138,0,0.2463768115942029,0.2463768115942029,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Need for technical control,40,138,138,0,138,0,0.2898550724637681,0.2898550724637681,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Available team skills,24,138,138,0,138,0,0.17391304347826086,0.17391304347826086,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Better integration with existing systems,50,138,138,0,138,0,0.36231884057971014,0.36231884057971014,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Security or compliance requirements,40,138,138,0,138,0,0.2898550724637681,0.2898550724637681,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Lower development or maintenance cost,14,138,138,0,138,0,0.10144927536231885,0.10144927536231885,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Business-user participation,19,138,138,0,138,0,0.13768115942028986,0.13768115942028986,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Organisational strategy or innovation,26,138,138,0,138,0,0.18840579710144928,0.18840579710144928,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Not used or not observed,0,138,138,0,138,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Other,0,138,138,0,138,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible

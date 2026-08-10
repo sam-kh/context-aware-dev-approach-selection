@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "small_cell_threshold": 1,
+  "small_cell_suppression_default": false,
+  "public_outputs_are_aggregate_only": true,
+  "output_directory": "survey-results",
+  "private_directory": "survey-results/private",
+  "normalization_directory": "survey-results/normalization",
+  "validation_report": "survey-results/reports/privacy_audit.csv",
+  "alignment_report": "survey-results/reports/pipeline_alignment.json"
+}

@@ -1,0 +1,59 @@
+﻿variable,category,n,share
+profile_segment,developer,75,0.21306818181818182
+profile_segment,business_or_citizen,61,0.17329545454545456
+profile_segment,architect_or_lead,50,0.14204545454545456
+profile_segment,qa_devops_security,48,0.13636363636363635
+profile_segment,educator_researcher,44,0.125
+profile_segment,data_ai_engineer,32,0.09090909090909091
+profile_segment,student,30,0.08522727272727272
+profile_segment,consultant_governance_manager,12,0.03409090909090909
+role,Software developer or software engineer,75,0.21306818181818182
+role,Researcher or educator,44,0.125
+role,"Data, AI, or machine-learning engineer",32,0.09090909090909091
+role,Student with practical software-project experience,30,0.08522727272727272
+role,"Technical lead, engineering manager, or IT manager",27,0.07670454545454546
+role,Software architect,23,0.06534090909090909
+role,Business analyst,20,0.056818181818181816
+role,"DevOps, platform, cloud, or site-reliability engineer",20,0.056818181818181816
+role,Project manager or Scrum Master,16,0.045454545454545456
+role,Security engineer,15,0.04261363636363636
+role,Product owner or product manager,14,0.03977272727272727
+role,QA or test engineer,13,0.036931818181818184
+role,Consultant,12,0.03409090909090909
+role,Citizen developer,11,0.03125
+experience,6 to 10 years,96,0.2727272727272727
+experience,3 to 5 years,88,0.25
+experience,More than 10 years,70,0.19886363636363635
+experience,1 to 2 years,62,0.17613636363636365
+experience,Less than 1 year,28,0.07954545454545454
+experience,"No professional experience, but practical academic/project experience",8,0.022727272727272728
+programming_background,Strong programming background,176,0.5
+programming_background,Moderate programming background,100,0.2840909090909091
+programming_background,Basic programming knowledge,29,0.08238636363636363
+programming_background,"Mainly LCNC, no-code, or business-user background",25,0.07102272727272728
+programming_background,"Mainly management, research, education, or governance background",22,0.0625
+sector,"Technology, software, or telecommunications",120,0.3409090909090909
+sector,Education or research,51,0.14488636363636365
+sector,Professional services or consulting,50,0.14204545454545456
+sector,"Banking, finance, or insurance",33,0.09375
+sector,Public sector or administration,30,0.08522727272727272
+sector,"Retail, or e-commerce",21,0.05965909090909091
+sector,"Manufacturing, automotive, or aerospace",20,0.056818181818181816
+sector,"Transport, logistics, energy, or utilities",15,0.04261363636363636
+sector,Healthcare or pharmaceutical,12,0.03409090909090909
+organisation_size,"Large: 250 to 4,999",135,0.3835227272727273
+organisation_size,Medium: 50 to 249,89,0.2528409090909091
+organisation_size,"Very large: 5,000 or more",48,0.13636363636363635
+organisation_size,Small: 10 to 49,44,0.125
+organisation_size,Independent or micro-organisation: 1 to 9 people,36,0.10227272727272728
+region,Africa,137,0.38920454545454547
+region,Europe,81,0.23011363636363635
+region,Asia,68,0.19318181818181818
+region,North America,49,0.13920454545454544
+region,Oceania,17,0.048295454545454544
+technical_profile,True,205,0.5823863636363636
+business_or_citizen_profile,True,61,0.17329545454545456
+student_or_educator,True,74,0.21022727272727273
+regulated_context,True,90,0.2556818181818182
+large_organisation,True,183,0.5198863636363636
+ai_governance_constraint,True,343,0.9744318181818182

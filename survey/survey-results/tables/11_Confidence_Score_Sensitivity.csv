@@ -1,0 +1,9 @@
+﻿scenario,approach,approach_label,n_with_score,mean_overall_balanced_score,delta_from_primary_all,interpretation_note
+primary_all,A1,A1 Traditional,292,3.5941384413484156,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+primary_all,A2,A2 LCNC,187,3.469706118673365,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+primary_all,A3,A3 GenAI-assisted,258,3.525498896425495,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+primary_all,A4,A4 Hybrid,270,3.557676674148896,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+sensitivity_exclude_not_confident,A1,A1 Traditional,292,3.5941384413484156,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+sensitivity_exclude_not_confident,A2,A2 LCNC,187,3.469706118673365,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+sensitivity_exclude_not_confident,A3,A3 GenAI-assisted,258,3.525498896425495,0.0,Post-hoc sensitivity only; not a QC exclusion rule.
+sensitivity_exclude_not_confident,A4,A4 Hybrid,270,3.557676674148896,0.0,Post-hoc sensitivity only; not a QC exclusion rule.

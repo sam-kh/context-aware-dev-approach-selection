@@ -1,0 +1,6 @@
+﻿analysis_population,category,n,n_eligible,n_reached_proxy,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator,confidence_score,confident_or_very_confident_n,confident_or_very_confident_share
+primary_analytical_dataset,Not confident,0,352,352,352,0,352,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible,1,203,0.5767045454545454
+primary_analytical_dataset,Slightly confident,32,352,352,352,0,352,0,0.09090909090909091,0.09090909090909091,n_answered for share_of_answering; n_eligible for share_of_eligible,2,203,0.5767045454545454
+primary_analytical_dataset,Moderately confident,117,352,352,352,0,352,0,0.33238636363636365,0.33238636363636365,n_answered for share_of_answering; n_eligible for share_of_eligible,3,203,0.5767045454545454
+primary_analytical_dataset,Confident,170,352,352,352,0,352,0,0.48295454545454547,0.48295454545454547,n_answered for share_of_answering; n_eligible for share_of_eligible,4,203,0.5767045454545454
+primary_analytical_dataset,Very confident,33,352,352,352,0,352,0,0.09375,0.09375,n_answered for share_of_answering; n_eligible for share_of_eligible,5,203,0.5767045454545454

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "defaults": {
+    "kind": "figure",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ],
+    "required": true
+  },
+  "figures": {
+    "survey_01_qc_flow": {
+      "source_tables": [
+        "00_Methods_Flow"
+      ]
+    },
+    "survey_02_profile_distributions": {
+      "source_tables": [
+        "01_Profile_Summary"
+      ]
+    },
+    "survey_03_exposure_by_approach": {
+      "source_tables": [
+        "02_Exposure_Summary"
+      ]
+    },
+    "survey_04_approach_lifecycle_heatmap": {
+      "source_tables": [
+        "12_Approach_Lifecycle_Summary"
+      ]
+    },
+    "survey_05_approach_context_heatmap": {
+      "source_tables": [
+        "12_Approach_Context_Summary"
+      ]
+    },
+    "survey_06_score_profile": {
+      "source_tables": [
+        "03_Score_Summary"
+      ]
+    },
+    "survey_07_direct_winner_top": {
+      "source_tables": [
+        "04_Direct_Winner_Top"
+      ]
+    },
+    "survey_08_direct_context_heatmap": {
+      "source_tables": [
+        "04_Direct_Context_Share"
+      ]
+    },
+    "survey_09_governance_controls_top": {
+      "source_tables": [
+        "12_Governance_Controls_Summary"
+      ]
+    },
+    "survey_10_hybrid_usage": {
+      "source_tables": [
+        "05_Hybrid_Usage_Summary"
+      ]
+    },
+    "survey_11_hybrid_effects": {
+      "source_tables": [
+        "05_Hybrid_Effects_Summary"
+      ]
+    },
+    "survey_12_hybrid_responsibility": {
+      "source_tables": [
+        "11_Hybrid_Responsibility_Clarity"
+      ]
+    },
+    "survey_13_attitude_agreement": {
+      "source_tables": [
+        "11_Attitude_Agreement_Summary"
+      ]
+    },
+    "survey_14_future_use_trend": {
+      "source_tables": [
+        "11_Future_Use_Trend"
+      ]
+    },
+    "survey_15_overall_recommendation": {
+      "source_tables": [
+        "11_Overall_Recommendation"
+      ]
+    },
+    "survey_16_sensitivity_overall_scores": {
+      "source_tables": [
+        "10_Sensitivity_Score_Summary"
+      ]
+    }
+  }
+}

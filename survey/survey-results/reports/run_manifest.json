@@ -1,0 +1,104 @@
+{
+  "command": "reproduce-all",
+  "configuration": {
+    "configuration_files": {
+      "artifacts": "src/survey_reproducibility/config/artifacts.yaml",
+      "figures": "src/survey_reproducibility/config/figures.yaml",
+      "instrument": "src/survey_reproducibility/config/instrument.yaml",
+      "instrument_options": "src/survey_reproducibility/config/instrument_options.yaml",
+      "privacy": "src/survey_reproducibility/config/privacy.yaml",
+      "qc_rules": "src/survey_reproducibility/config/qc_rules.yaml",
+      "reporting": "src/survey_reproducibility/config/reporting.yaml",
+      "scoring": "src/survey_reproducibility/config/scoring.yaml",
+      "terminology": "src/survey_reproducibility/config/terminology.yaml"
+    },
+    "min_qc_match_rate": 0.99,
+    "q90_min_score_coverage": 0.75,
+    "q90_min_weight_n": 30,
+    "qc_sheet": "Quality Control",
+    "responses_sheet": null,
+    "small_cell_suppression_active": false,
+    "small_cell_threshold": 1,
+    "stages_completed": [
+      "analysis",
+      "build",
+      "quality_audit",
+      "normalize",
+      "alignment",
+      "validate"
+    ],
+    "valid_verdict_prefix": "Retain"
+  },
+  "dependencies": {
+    "matplotlib": "3.11.1",
+    "numpy": "2.5.1",
+    "openpyxl": "3.1.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.0"
+  },
+  "environment": {
+    "SURVEY_PROJECT_ROOT": null
+  },
+  "git_commit": "632bb8185afd2abc931181de9ab024fa53603c21",
+  "git_worktree_dirty": true,
+  "inputs": {
+    "config_artifacts": {
+      "path": "src/survey_reproducibility/config/artifacts.yaml",
+      "sha256": "ec1e64df298656c284a4ddb3013cc3936b485da8d4c3524d4ff0e933747f85ab"
+    },
+    "config_figures": {
+      "path": "src/survey_reproducibility/config/figures.yaml",
+      "sha256": "5de85827e311e775d44dffa737e6372d4385335b4316abdd03f26a89f1a9a958"
+    },
+    "config_instrument": {
+      "path": "src/survey_reproducibility/config/instrument.yaml",
+      "sha256": "ef25aedb5d60f767decb746d89b0624abe89fe1a91c1cbf81df934c11d48b388"
+    },
+    "config_instrument_options": {
+      "path": "src/survey_reproducibility/config/instrument_options.yaml",
+      "sha256": "ef03eaf03a055cf7974d9b2268b082fd89f3bff05ba6bcc0b7a3dc4cf327e193"
+    },
+    "config_privacy": {
+      "path": "src/survey_reproducibility/config/privacy.yaml",
+      "sha256": "d407efc9fdcd1446041cd40175ff92a2eaf259b2af1b3cd7c619acba2ba2dad3"
+    },
+    "config_qc_rules": {
+      "path": "src/survey_reproducibility/config/qc_rules.yaml",
+      "sha256": "e1add585b6526d3e94a8876eea7c5c1850b5403c2697cfda87c1eb3249c3eeaf"
+    },
+    "config_reporting": {
+      "path": "src/survey_reproducibility/config/reporting.yaml",
+      "sha256": "e0a7c6629b101517f7c118fd54293b3af9a9e91b4f72a5dbcf33c818a424f170"
+    },
+    "config_scoring": {
+      "path": "src/survey_reproducibility/config/scoring.yaml",
+      "sha256": "6c5cea02c5bf095916923ed4919b39cd906c2bffa35106921b3c7ae72919719a"
+    },
+    "config_terminology": {
+      "path": "src/survey_reproducibility/config/terminology.yaml",
+      "sha256": "feb0170d4088139d2b33c34ab64893cd27e2cfb44c87cdd6b977677fe67142d7"
+    },
+    "qc": {
+      "path": null,
+      "sha256": null
+    },
+    "questionnaire": {
+      "path": "instrument/Code_Google_Form_Questionnaire.gs",
+      "sha256": "258317c22b5f470d40fdadcaf6be937a596799e4c93adab43c6b66d74dfdaaa0"
+    },
+    "responses": {
+      "path": "data/responses_final.xlsx",
+      "sha256": "83f986e99149bd55c3466ada9257e0fb8b598fcbcc07a2aed1fa0155bb20d72b"
+    }
+  },
+  "project_root": ".",
+  "python": {
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "randomization": {
+    "bootstrap_iterations": 2000,
+    "bootstrap_seed": 20260625
+  }
+}

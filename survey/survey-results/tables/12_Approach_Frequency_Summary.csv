@@ -1,0 +1,25 @@
+﻿approach,approach_label,category,n,n_eligible,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+A1,A1 Traditional,Daily,149,304,304,0,304,0,0.4901315789473684,0.4901315789473684,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Weekly,76,304,304,0,304,0,0.25,0.25,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Monthly,26,304,304,0,304,0,0.08552631578947369,0.08552631578947369,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,A few times per year,2,304,304,0,304,0,0.006578947368421052,0.006578947368421052,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Only once or twice,0,304,304,0,304,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Observation only,51,304,304,0,304,0,0.16776315789473684,0.16776315789473684,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Daily,3,214,214,0,214,0,0.014018691588785047,0.014018691588785047,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Weekly,29,214,214,0,214,0,0.13551401869158877,0.13551401869158877,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Monthly,36,214,214,0,214,0,0.16822429906542055,0.16822429906542055,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,A few times per year,29,214,214,0,214,0,0.13551401869158877,0.13551401869158877,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Only once or twice,21,214,214,0,214,0,0.09813084112149532,0.09813084112149532,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Observation only,96,214,214,0,214,0,0.4485981308411215,0.4485981308411215,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Daily,50,274,274,0,274,0,0.18248175182481752,0.18248175182481752,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Weekly,61,274,274,0,274,0,0.22262773722627738,0.22262773722627738,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Monthly,58,274,274,0,274,0,0.2116788321167883,0.2116788321167883,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,A few times per year,18,274,274,0,274,0,0.06569343065693431,0.06569343065693431,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Only once or twice,7,274,274,0,274,0,0.025547445255474453,0.025547445255474453,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Observation only,80,274,274,0,274,0,0.291970802919708,0.291970802919708,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Daily,16,305,305,0,305,0,0.05245901639344262,0.05245901639344262,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Weekly,45,305,305,0,305,0,0.14754098360655737,0.14754098360655737,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Monthly,55,305,305,0,305,0,0.18032786885245902,0.18032786885245902,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),A few times per year,35,305,305,0,305,0,0.11475409836065574,0.11475409836065574,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Only once or twice,25,305,305,0,305,0,0.08196721311475409,0.08196721311475409,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Observation only,129,305,305,0,305,0,0.42295081967213116,0.42295081967213116,n_answered for share_of_answering; n_eligible for share_of_eligible

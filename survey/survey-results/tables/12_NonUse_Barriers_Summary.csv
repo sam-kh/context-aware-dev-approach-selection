@@ -1,0 +1,49 @@
+﻿source_question,approach,approach_label,option,n_selected,n_eligible,n_reached_proxy,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+Q24,A1,A1 Traditional,No relevant opportunity or project need,27,48,48,48,0,48,0,0.5625,0.5625,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,My role does not require programming,26,48,48,48,0,48,0,0.5416666666666666,0.5416666666666666,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,Insufficient skills or high learning effort,17,48,48,48,0,48,0,0.3541666666666667,0.3541666666666667,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,Development time is perceived as too long,14,48,48,48,0,48,0,0.2916666666666667,0.2916666666666667,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,"Cost, or staffing requirements are too high",9,48,48,48,0,48,0,0.1875,0.1875,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,LCNC is more suitable for my work,3,48,48,48,0,48,0,0.0625,0.0625,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,Maintenance or integration is perceived as complex,2,48,48,48,0,48,0,0.041666666666666664,0.041666666666666664,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,My organisation favours other approaches,1,48,48,48,0,48,0,0.020833333333333332,0.020833333333333332,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,Other,1,48,48,48,0,48,0,0.020833333333333332,0.020833333333333332,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,"Security, compliance, or governance constraints",1,48,48,48,0,48,0,0.020833333333333332,0.020833333333333332,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,GenAI-assisted development is more suitable for my work,0,48,48,48,0,48,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q24,A1,A1 Traditional,I am not sufficiently familiar with this approach,0,48,48,48,0,48,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,No suitable use case,59,138,138,138,0,138,0,0.427536231884058,0.427536231884058,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Lack of awareness,41,138,138,138,0,138,0,0.2971014492753623,0.2971014492753623,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Lack of organisational support,39,138,138,138,0,138,0,0.2826086956521739,0.2826086956521739,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Integration complexity,25,138,138,138,0,138,0,0.18115942028985507,0.18115942028985507,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Vendor lock-in concerns,24,138,138,138,0,138,0,0.17391304347826086,0.17391304347826086,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Limited customisation,21,138,138,138,0,138,0,0.15217391304347827,0.15217391304347827,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,"Security, privacy, or compliance concerns",21,138,138,138,0,138,0,0.15217391304347827,0.15217391304347827,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Lack of training or skills,20,138,138,138,0,138,0,0.14492753623188406,0.14492753623188406,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Preference for traditional development,18,138,138,138,0,138,0,0.13043478260869565,0.13043478260869565,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Performance or scalability concerns,15,138,138,138,0,138,0,0.10869565217391304,0.10869565217391304,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Preference for GenAI-assisted development,14,138,138,138,0,138,0,0.10144927536231885,0.10144927536231885,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Platform or licence cost,13,138,138,138,0,138,0,0.09420289855072464,0.09420289855072464,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q42,A2,A2 LCNC,Other,0,138,138,138,0,138,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Security or privacy concerns,36,78,78,78,0,78,0,0.46153846153846156,0.46153846153846156,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Incorrect-output or hallucination concerns,28,78,78,78,0,78,0,0.358974358974359,0.358974358974359,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Lack of awareness or training,28,78,78,78,0,78,0,0.358974358974359,0.358974358974359,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,No suitable use case,27,78,78,78,0,78,0,0.34615384615384615,0.34615384615384615,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Organisational policy prohibits or limits use,27,78,78,78,0,78,0,0.34615384615384615,0.34615384615384615,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Lack of trust,14,78,78,78,0,78,0,0.1794871794871795,0.1794871794871795,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,"Intellectual-property, copyright, or licence concerns",10,78,78,78,0,78,0,0.1282051282051282,0.1282051282051282,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Integration difficulty,7,78,78,78,0,78,0,0.08974358974358974,0.08974358974358974,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Fear of overdependence or skill degradation,6,78,78,78,0,78,0,0.07692307692307693,0.07692307692307693,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Cost,5,78,78,78,0,78,0,0.0641025641025641,0.0641025641025641,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Preference for existing approaches or tools,4,78,78,78,0,78,0,0.05128205128205128,0.05128205128205128,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q60,A3,A3 GenAI-assisted,Other,0,78,78,78,0,78,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Lack of experience with one or more approaches,28,47,47,47,0,47,0,0.5957446808510638,0.5957446808510638,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Integration complexity,14,47,47,47,0,47,0,0.2978723404255319,0.2978723404255319,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,No identified need,13,47,47,47,0,47,0,0.2765957446808511,0.2765957446808511,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Governance complexity,12,47,47,47,0,47,0,0.2553191489361702,0.2553191489361702,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Security or compliance concerns,11,47,47,47,0,47,0,0.23404255319148937,0.23404255319148937,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Maintenance concerns,10,47,47,47,0,47,0,0.2127659574468085,0.2127659574468085,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Unclear responsibility,7,47,47,47,0,47,0,0.14893617021276595,0.14893617021276595,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Organisational resistance,5,47,47,47,0,47,0,0.10638297872340426,0.10638297872340426,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Tool incompatibility,5,47,47,47,0,47,0,0.10638297872340426,0.10638297872340426,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Cost,2,47,47,47,0,47,0,0.0425531914893617,0.0425531914893617,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q82,A4,A4 Hybrid,Other,0,47,47,47,0,47,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible

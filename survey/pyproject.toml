@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survey-reproducibility"
+version = "2.0.0"
+description = "Reproducible analysis pipeline for an SMS-informed practitioner survey"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0,<3.0",
+  "numpy>=1.24,<3.0",
+  "openpyxl>=3.1,<4.0",
+  "scipy>=1.10,<2.0",
+  "matplotlib>=3.8,<4.0",
+]
+
+[project.scripts]
+survey-pipeline = "survey_reproducibility.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+survey_reproducibility = ["config/*.yaml"]

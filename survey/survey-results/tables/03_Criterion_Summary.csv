@@ -1,0 +1,117 @@
+﻿approach,approach_label,dimension,criterion,answered_cells,scored_cells,uncertain_or_unable_cells,mean,median,std
+A1,A1 Traditional,governance_burden,Additional testing and validation,304,291,13,3.209621993127148,3.0,0.9969143054847552
+A1,A1 Traditional,governance_burden,Formal governance and approval,304,283,21,3.1413427561837457,3.0,1.0006138005475824
+A1,A1 Traditional,governance_burden,Human review and supervision,304,289,15,3.5155709342560555,4.0,0.9357482352149027
+A1,A1 Traditional,governance_burden,Security and privacy controls,304,290,14,3.2517241379310344,3.0,0.9783542036799612
+A1,A1 Traditional,governance_burden,Specialised training,304,287,17,3.4006968641114983,3.0,0.894661440491329
+A1,A1 Traditional,organisational,Accessibility for intended users,304,276,28,2.717391304347826,3.0,0.9418676257871532
+A1,A1 Traditional,organisational,Collaboration between technical and non-technical roles,304,265,39,2.849056603773585,3.0,1.0112291203802868
+A1,A1 Traditional,organisational,Compliance with organisational requirements,304,292,12,3.9965753424657535,4.0,0.7886579477601011
+A1,A1 Traditional,organisational,Cost efficiency,304,283,21,2.823321554770318,3.0,0.9878088039268048
+A1,A1 Traditional,organisational,Developer or user satisfaction,304,279,25,3.5913978494623655,4.0,0.8637782048590964
+A1,A1 Traditional,organisational,Fit with available team skills,304,277,27,3.5992779783393503,4.0,0.9139020013657077
+A1,A1 Traditional,organisational,Fit with organisational processes,304,281,23,3.5480427046263343,4.0,0.9365617657298128
+A1,A1 Traditional,organisational,Long-term ownership and control,304,289,15,3.9653979238754324,4.0,0.9421716552265523
+A1,A1 Traditional,organisational,Support for learning and skill development,304,275,29,3.658181818181818,4.0,0.9317378216437034
+A1,A1 Traditional,organisational,Trust in the produced software artefacts,304,290,14,4.0137931034482754,4.0,0.7934525048551573
+A1,A1 Traditional,technical,Automation capability,304,263,41,2.91254752851711,3.0,1.0056872496489473
+A1,A1 Traditional,technical,Correctness,304,278,26,3.946043165467626,4.0,0.8793471640672532
+A1,A1 Traditional,technical,Development speed,304,274,30,3.0437956204379564,3.0,1.0261676143437786
+A1,A1 Traditional,technical,Flexibility and customisation,304,289,15,3.858131487889273,4.0,0.8763548855507575
+A1,A1 Traditional,technical,Integration with existing systems,304,289,15,3.9238754325259517,4.0,0.9172824816247896
+A1,A1 Traditional,technical,Maintainability,304,285,19,3.912280701754386,4.0,0.9014991769266936
+A1,A1 Traditional,technical,Output quality,304,284,20,3.3556338028169015,3.0,1.0071844145592557
+A1,A1 Traditional,technical,Productivity,304,273,31,3.5274725274725274,4.0,0.8912234569184112
+A1,A1 Traditional,technical,Reliability,304,277,27,4.0,4.0,0.8120469751529603
+A1,A1 Traditional,technical,Scalability,304,282,22,3.50709219858156,4.0,0.951653020746646
+A1,A1 Traditional,technical,Security,304,286,18,3.958041958041958,4.0,0.8775894086434556
+A1,A1 Traditional,technical,Technical performance,304,286,18,3.986013986013986,4.0,0.8664184312728574
+A1,A1 Traditional,validation_frequency,Validation frequency,304,281,20,3.8434163701067616,4.0,0.8764993690094247
+A1,A1 Traditional,validation_practices,Validation practices,304,290,14,3.4267241379310347,3.5,0.7150274946465103
+A2,A2 LCNC,governance_burden,Additional testing and validation,214,197,17,3.568527918781726,4.0,1.010972640116192
+A2,A2 LCNC,governance_burden,Formal governance and approval,214,192,22,3.7395833333333335,4.0,0.9461389343386907
+A2,A2 LCNC,governance_burden,Human review and supervision,214,193,21,3.66839378238342,4.0,0.9263987230819172
+A2,A2 LCNC,governance_burden,Security and privacy controls,214,197,17,3.6091370558375635,4.0,0.8774486242867535
+A2,A2 LCNC,governance_burden,Specialised training,214,191,23,3.712041884816754,4.0,0.9323493349849911
+A2,A2 LCNC,organisational,Accessibility for intended users,214,195,19,3.948717948717949,4.0,0.8042643417292686
+A2,A2 LCNC,organisational,Collaboration between technical and non-technical roles,214,194,20,3.8762886597938144,4.0,0.8668653786128344
+A2,A2 LCNC,organisational,Compliance with organisational requirements,214,186,28,3.1344086021505375,3.0,1.054308496178795
+A2,A2 LCNC,organisational,Cost efficiency,214,190,24,4.08421052631579,4.0,0.7369773516328894
+A2,A2 LCNC,organisational,Developer or user satisfaction,214,188,26,3.5638297872340425,4.0,0.8963205910212731
+A2,A2 LCNC,organisational,Fit with available team skills,214,203,11,3.9014778325123154,4.0,0.8732253762199578
+A2,A2 LCNC,organisational,Fit with organisational processes,214,195,19,3.4358974358974357,3.0,0.8432531445035002
+A2,A2 LCNC,organisational,Long-term ownership and control,214,188,26,3.015957446808511,3.0,0.9782449844064833
+A2,A2 LCNC,organisational,Support for learning and skill development,214,188,26,3.4680851063829787,4.0,0.8860430290920764
+A2,A2 LCNC,organisational,Trust in the produced software artefacts,214,185,29,2.9945945945945946,3.0,1.008104642694793
+A2,A2 LCNC,technical,Automation capability,214,192,22,3.828125,4.0,0.8540881822368515
+A2,A2 LCNC,technical,Correctness,214,195,19,3.3333333333333335,3.0,0.9982803082717606
+A2,A2 LCNC,technical,Development speed,214,199,15,4.005025125628141,4.0,0.7817197270689455
+A2,A2 LCNC,technical,Flexibility and customisation,214,180,34,3.1666666666666665,3.0,0.9658990081032015
+A2,A2 LCNC,technical,Integration with existing systems,214,172,42,3.2732558139534884,3.0,1.0033772699600252
+A2,A2 LCNC,technical,Maintainability,214,185,29,3.4108108108108106,3.0,1.0129014995094923
+A2,A2 LCNC,technical,Output quality,214,188,26,3.654255319148936,4.0,0.9379879357532346
+A2,A2 LCNC,technical,Productivity,214,195,19,3.8923076923076922,4.0,0.8395459669432201
+A2,A2 LCNC,technical,Reliability,214,194,20,3.3711340206185567,3.0,0.9850655550512959
+A2,A2 LCNC,technical,Scalability,214,185,29,3.2162162162162162,3.0,0.9817667950959619
+A2,A2 LCNC,technical,Security,214,179,35,3.094972067039106,3.0,1.0897517366492118
+A2,A2 LCNC,technical,Technical performance,214,183,31,2.9945355191256833,3.0,0.9805653659589824
+A2,A2 LCNC,validation_frequency,Validation frequency,214,172,35,3.4825581395348837,3.0,0.8949098239997454
+A2,A2 LCNC,validation_practices,Validation practices,214,190,24,3.267105263157895,3.25,0.7141128654689237
+A3,A3 GenAI-assisted,governance_burden,Additional testing and validation,274,256,18,3.75,4.0,0.8448227566750782
+A3,A3 GenAI-assisted,governance_burden,Formal governance and approval,274,259,15,3.799227799227799,4.0,0.9391564860398501
+A3,A3 GenAI-assisted,governance_burden,Human review and supervision,274,261,13,3.793103448275862,4.0,0.865642460850047
+A3,A3 GenAI-assisted,governance_burden,Security and privacy controls,274,256,18,3.97265625,4.0,0.8829731276305339
+A3,A3 GenAI-assisted,governance_burden,Specialised training,274,246,28,4.028455284552845,4.0,0.8590474387797221
+A3,A3 GenAI-assisted,organisational,Accessibility for intended users,274,250,24,3.596,4.0,0.9821621914333317
+A3,A3 GenAI-assisted,organisational,Collaboration between technical and non-technical roles,274,250,24,3.548,4.0,0.8641080551202464
+A3,A3 GenAI-assisted,organisational,Compliance with organisational requirements,274,241,33,3.004149377593361,3.0,0.8967437636211144
+A3,A3 GenAI-assisted,organisational,Cost efficiency,274,253,21,3.91699604743083,4.0,0.7949665985696871
+A3,A3 GenAI-assisted,organisational,Developer or user satisfaction,274,254,20,4.05511811023622,4.0,0.7883247521476087
+A3,A3 GenAI-assisted,organisational,Fit with available team skills,274,242,32,3.6074380165289255,4.0,0.9416737362816744
+A3,A3 GenAI-assisted,organisational,Fit with organisational processes,274,246,28,3.605691056910569,4.0,0.844555268839036
+A3,A3 GenAI-assisted,organisational,Long-term ownership and control,274,242,32,3.012396694214876,3.0,0.9747067011075933
+A3,A3 GenAI-assisted,organisational,Support for learning and skill development,274,253,21,4.07905138339921,4.0,0.896242093525188
+A3,A3 GenAI-assisted,organisational,Trust in the produced software artefacts,274,241,33,3.016597510373444,3.0,1.0245600884414294
+A3,A3 GenAI-assisted,technical,Automation capability,274,261,13,4.168582375478927,4.0,0.7610275833445581
+A3,A3 GenAI-assisted,technical,Correctness,274,248,26,3.181451612903226,3.0,0.999665282887804
+A3,A3 GenAI-assisted,technical,Development speed,274,255,19,4.129411764705883,4.0,0.775433360587124
+A3,A3 GenAI-assisted,technical,Flexibility and customisation,274,253,21,3.6284584980237153,4.0,0.9281212864053315
+A3,A3 GenAI-assisted,technical,Integration with existing systems,274,252,22,3.5396825396825395,4.0,0.8575959509886284
+A3,A3 GenAI-assisted,technical,Maintainability,274,240,34,3.0208333333333335,3.0,0.995588245897668
+A3,A3 GenAI-assisted,technical,Output quality,274,239,35,3.1715481171548117,3.0,0.9392615712066579
+A3,A3 GenAI-assisted,technical,Productivity,274,251,23,4.055776892430279,4.0,0.8371836680346222
+A3,A3 GenAI-assisted,technical,Reliability,274,239,35,3.01255230125523,3.0,1.0145213366022188
+A3,A3 GenAI-assisted,technical,Scalability,274,255,19,3.545098039215686,4.0,0.9205257239538215
+A3,A3 GenAI-assisted,technical,Security,274,252,22,2.992063492063492,3.0,1.0138171467814479
+A3,A3 GenAI-assisted,technical,Technical performance,274,234,40,3.3205128205128207,3.0,0.9560324362427426
+A3,A3 GenAI-assisted,validation_frequency,Validation frequency,274,240,28,3.8333333333333335,4.0,0.8613828847835598
+A3,A3 GenAI-assisted,validation_practices,Validation practices,274,250,24,3.343,3.25,0.6785593349769329
+A4,A4 Hybrid,governance_burden,Additional testing and validation,305,288,17,4.111111111111111,4.0,0.8440082823306082
+A4,A4 Hybrid,governance_burden,Formal governance and approval,305,271,34,3.959409594095941,4.0,0.8704054090225776
+A4,A4 Hybrid,governance_burden,Human review and supervision,305,286,19,3.737762237762238,4.0,0.8852240628882488
+A4,A4 Hybrid,governance_burden,Security and privacy controls,305,288,17,3.9895833333333335,4.0,0.8654594357006027
+A4,A4 Hybrid,governance_burden,Specialised training,305,280,25,4.003571428571429,4.0,0.9020018131164347
+A4,A4 Hybrid,organisational,Accessibility for intended users,305,277,28,3.490974729241877,4.0,0.9271028522415606
+A4,A4 Hybrid,organisational,Collaboration between technical and non-technical roles,305,272,33,3.900735294117647,4.0,0.8851373294771052
+A4,A4 Hybrid,organisational,Compliance with organisational requirements,305,271,34,3.199261992619926,3.0,0.9798712167810701
+A4,A4 Hybrid,organisational,Cost efficiency,305,275,30,3.5454545454545454,4.0,0.8461631268023444
+A4,A4 Hybrid,organisational,Developer or user satisfaction,305,277,28,3.9025270758122743,4.0,0.9136013921799976
+A4,A4 Hybrid,organisational,Fit with available team skills,305,284,21,3.890845070422535,4.0,0.896826358080566
+A4,A4 Hybrid,organisational,Fit with organisational processes,305,268,37,3.541044776119403,4.0,0.9047285426111554
+A4,A4 Hybrid,organisational,Long-term ownership and control,305,275,30,3.152727272727273,3.0,1.0028889920912798
+A4,A4 Hybrid,organisational,Support for learning and skill development,305,277,28,3.6101083032490973,4.0,0.8885171182297661
+A4,A4 Hybrid,organisational,Trust in the produced software artefacts,305,255,50,3.0980392156862746,3.0,1.0396642015571096
+A4,A4 Hybrid,technical,Automation capability,305,277,28,3.9458483754512637,4.0,0.8301120180035617
+A4,A4 Hybrid,technical,Correctness,305,280,25,3.5285714285714285,4.0,0.8794170205055967
+A4,A4 Hybrid,technical,Development speed,305,275,30,4.054545454545455,4.0,0.8632433709284371
+A4,A4 Hybrid,technical,Flexibility and customisation,305,275,30,3.9745454545454546,4.0,0.8645952138863879
+A4,A4 Hybrid,technical,Integration with existing systems,305,262,43,3.2557251908396947,3.0,1.024351794316815
+A4,A4 Hybrid,technical,Maintainability,305,248,57,3.254032258064516,3.0,0.9065572366082035
+A4,A4 Hybrid,technical,Output quality,305,272,33,3.588235294117647,4.0,0.8192390334199658
+A4,A4 Hybrid,technical,Productivity,305,277,28,3.996389891696751,4.0,0.8275080232802001
+A4,A4 Hybrid,technical,Reliability,305,262,43,3.2022900763358777,3.0,0.994772978884128
+A4,A4 Hybrid,technical,Scalability,305,267,38,3.5280898876404496,4.0,0.9782201995497385
+A4,A4 Hybrid,technical,Security,305,255,50,3.2705882352941176,3.0,1.087381836760282
+A4,A4 Hybrid,technical,Technical performance,305,274,31,3.6204379562043796,4.0,0.8176745984092447
+A4,A4 Hybrid,validation_frequency,Validation frequency,305,239,44,3.728033472803347,4.0,0.8680175803998827
+A4,A4 Hybrid,validation_practices,Validation practices,305,273,32,3.3333333333333335,3.25,0.7104567365503716

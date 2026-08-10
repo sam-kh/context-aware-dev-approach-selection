@@ -1,0 +1,17 @@
+﻿scenario,score_definition,approach,respondents_routed,respondents_with_any_scored_item,respondents_meeting_both_dimension_thresholds,respondents_with_overall_score,respondents_complete_four_approaches
+reference_specification,reference,A1,304,304,304,304,140
+reference_specification,reference,A2,214,214,214,214,140
+reference_specification,reference,A3,274,274,274,274,140
+reference_specification,reference,A4,305,305,305,305,140
+coverage_60_specification,primary,A1,304,304,301,301,131
+coverage_60_specification,primary,A2,214,214,208,208,131
+coverage_60_specification,primary,A3,274,274,272,272,131
+coverage_60_specification,primary,A4,305,305,294,297,131
+primary_coverage_specification,primary,A1,304,304,292,292,102
+primary_coverage_specification,primary,A2,214,214,187,187,102
+primary_coverage_specification,primary,A3,274,274,258,258,102
+primary_coverage_specification,primary,A4,305,305,270,270,102
+coverage_80_specification,primary,A1,304,304,268,268,58
+coverage_80_specification,primary,A2,214,214,154,154,58
+coverage_80_specification,primary,A3,274,274,215,215,58
+coverage_80_specification,primary,A4,305,305,223,223,58

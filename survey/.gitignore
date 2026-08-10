@@ -1,0 +1,19 @@
+.venv/
+.venv*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.tmp/
+data/*
+!data/README.md
+docs/code_audit_*.csv
+docs/google_apps_script_audit.csv
+docs/methodological_review.md
+docs/project_tree.txt
+
+*.log
+survey-results/logs/
+*.egg-info/
+
+# Restricted respondent-level and operational outputs. Never publish or commit.
+survey-results/private/*

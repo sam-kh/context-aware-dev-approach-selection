@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.95952pt" height="208.571331pt" viewBox="0 0 510.95952 208.571331" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>survey-reproducibility-SK</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.571331 
+L 510.95952 208.571331 
+L 510.95952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.545234 157.514442 
+L 508.07952 157.514442 
+L 508.07952 2.88 
+L 17.545234 2.88 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 17.545234 157.514442 
+L 17.545234 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m24b9950172" d="M 0 0 
+L 0 2.5 
+" style="stroke: #d8dee5; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m24b9950172" x="17.545234" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="17.545234" y="168.639442" transform="rotate(-0 17.545234 168.639442)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 81.686419 157.514442 
+L 81.686419 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m24b9950172" x="81.686419" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="81.686419" y="168.639442" transform="rotate(-0 81.686419 168.639442)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 145.827603 157.514442 
+L 145.827603 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m24b9950172" x="145.827603" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="145.827603" y="168.639442" transform="rotate(-0 145.827603 168.639442)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 209.968788 157.514442 
+L 209.968788 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m24b9950172" x="209.968788" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="209.968788" y="168.639442" transform="rotate(-0 209.968788 168.639442)">30%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 274.109972 157.514442 
+L 274.109972 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m24b9950172" x="274.109972" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="274.109972" y="168.639442" transform="rotate(-0 274.109972 168.639442)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 338.251157 157.514442 
+L 338.251157 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m24b9950172" x="338.251157" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="338.251157" y="168.639442" transform="rotate(-0 338.251157 168.639442)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 402.392341 157.514442 
+L 402.392341 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m24b9950172" x="402.392341" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="402.392341" y="168.639442" transform="rotate(-0 402.392341 168.639442)">60%</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 466.533526 157.514442 
+L 466.533526 2.88 
+" clip-path="url(#pc794ca98e7)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m24b9950172" x="466.533526" y="157.514442" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="466.533526" y="168.639442" transform="rotate(-0 466.533526 168.639442)">70%</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 8.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="262.812377" y="180.889442" transform="rotate(-0 262.812377 180.889442)">Share of primary respondents</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_17">
+      <defs>
+       <path id="mf30c0c4cbb" d="M 0 0 
+L -2.5 0 
+" style="stroke: #d8dee5; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="17.545234" y="139.763647" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="12.045234" y="142.576147" transform="rotate(-0 12.045234 142.576147)">H4</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="17.545234" y="100.052696" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="12.045234" y="102.865196" transform="rotate(-0 12.045234 102.865196)">H3</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="17.545234" y="60.341746" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="12.045234" y="63.154246" transform="rotate(-0 12.045234 63.154246)">H2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="17.545234" y="20.630795" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="12.045234" y="23.443295" transform="rotate(-0 12.045234 23.443295)">H1</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 17.545234 150.485604 
+L 269.007833 150.485604 
+L 269.007833 129.041691 
+L 17.545234 129.041691 
+z
+" clip-path="url(#pc794ca98e7)" style="fill: #796a9d"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 17.545234 110.774653 
+L 307.27388 110.774653 
+L 307.27388 89.33074 
+L 17.545234 89.33074 
+z
+" clip-path="url(#pc794ca98e7)" style="fill: #796a9d"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 17.545234 71.063702 
+L 352.828699 71.063702 
+L 352.828699 49.619789 
+L 17.545234 49.619789 
+z
+" clip-path="url(#pc794ca98e7)" style="fill: #796a9d"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 17.545234 31.352752 
+L 443.938336 31.352752 
+L 443.938336 9.908838 
+L 17.545234 9.908838 
+z
+" clip-path="url(#pc794ca98e7)" style="fill: #796a9d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 17.545234 157.514442 
+L 508.07952 157.514442 
+" style="fill: none; stroke: #d8dee5; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m3c3931eb50" d="M 0 3.741657 
+L 3.741657 0 
+L 0 -3.741657 
+L -3.741657 0 
+z
+" style="stroke: #ffffff; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#pc794ca98e7)">
+     <use xlink:href="#m3c3931eb50" x="66.744438" y="139.763647" style="fill: #dca744; stroke: #ffffff; stroke-width: 0.6"/>
+     <use xlink:href="#m3c3931eb50" x="139.632148" y="100.052696" style="fill: #dca744; stroke: #ffffff; stroke-width: 0.6"/>
+     <use xlink:href="#m3c3931eb50" x="157.854075" y="60.341746" style="fill: #dca744; stroke: #ffffff; stroke-width: 0.6"/>
+     <use xlink:href="#m3c3931eb50" x="261.719062" y="20.630795" style="fill: #dca744; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start" x="276.365847" y="141.463647" transform="rotate(-0 276.365847 141.463647)">39.2%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start" x="314.631894" y="101.752696" transform="rotate(-0 314.631894 101.752696)">45.2%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start" x="360.186713" y="62.041746" transform="rotate(-0 360.186713 62.041746)">52.3%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start" x="451.29635" y="22.330795" transform="rotate(-0 451.29635 22.330795)">66.5%</text>
+   </g>
+   <g id="legend_1">
+    <g id="PathCollection_2">
+     <g>
+      <use xlink:href="#m3c3931eb50" x="194.711205" y="198.847581" style="fill: #dca744; stroke: #ffffff; stroke-width: 0.6"/>
+     </g>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start" x="203.336205" y="200.816331" transform="rotate(-0 203.336205 200.816331)">Detailed evaluation</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 269.831908 200.816331 
+L 280.331908 200.816331 
+L 280.331908 195.566331 
+L 269.831908 195.566331 
+z
+" style="fill: #796a9d"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start" x="283.706908" y="200.816331" transform="rotate(-0 283.706908 200.816331)">Used or observed</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc794ca98e7">
+   <rect x="17.545234" y="2.88" width="490.534286" height="154.634442"/>
+  </clipPath>
+ </defs>
+</svg>

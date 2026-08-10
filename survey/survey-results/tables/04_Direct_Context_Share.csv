@@ -1,0 +1,108 @@
+﻿context,recommended_strategy,n,total,share
+Critical or safety-sensitive system,Primarily A1 Traditional,101,186,0.543010752688172
+Critical or safety-sensitive system,Context-dependent,35,186,0.1881720430107527
+Critical or safety-sensitive system,H1: Traditional development + GenAI,24,186,0.12903225806451613
+Critical or safety-sensitive system,Primarily A2 LCNC,11,186,0.05913978494623656
+Critical or safety-sensitive system,H2: Traditional development + LCNC,6,186,0.03225806451612903
+Critical or safety-sensitive system,Primarily A3 GenAI-assisted,6,186,0.03225806451612903
+Critical or safety-sensitive system,Cannot assess,1,186,0.005376344086021506
+Critical or safety-sensitive system,H3: LCNC + GenAI,1,186,0.005376344086021506
+Critical or safety-sensitive system,H4: Traditional development + LCNC + GenAI,1,186,0.005376344086021506
+Data-driven or AI-based application,Primarily A3 GenAI-assisted,61,186,0.3279569892473118
+Data-driven or AI-based application,Primarily A1 Traditional,42,186,0.22580645161290322
+Data-driven or AI-based application,H1: Traditional development + GenAI,30,186,0.16129032258064516
+Data-driven or AI-based application,Context-dependent,19,186,0.10215053763440861
+Data-driven or AI-based application,Primarily A2 LCNC,15,186,0.08064516129032258
+Data-driven or AI-based application,Cannot assess,6,186,0.03225806451612903
+Data-driven or AI-based application,H2: Traditional development + LCNC,5,186,0.026881720430107527
+Data-driven or AI-based application,H3: LCNC + GenAI,5,186,0.026881720430107527
+Data-driven or AI-based application,H4: Traditional development + LCNC + GenAI,3,186,0.016129032258064516
+Educational or training context,Primarily A3 GenAI-assisted,76,186,0.40860215053763443
+Educational or training context,Context-dependent,33,186,0.1774193548387097
+Educational or training context,Primarily A1 Traditional,25,186,0.13440860215053763
+Educational or training context,Primarily A2 LCNC,20,186,0.10752688172043011
+Educational or training context,H1: Traditional development + GenAI,17,186,0.0913978494623656
+Educational or training context,H3: LCNC + GenAI,8,186,0.043010752688172046
+Educational or training context,H2: Traditional development + LCNC,5,186,0.026881720430107527
+Educational or training context,Cannot assess,2,186,0.010752688172043012
+Enterprise system,Primarily A1 Traditional,98,186,0.5268817204301075
+Enterprise system,Context-dependent,37,186,0.1989247311827957
+Enterprise system,H1: Traditional development + GenAI,18,186,0.0967741935483871
+Enterprise system,Primarily A3 GenAI-assisted,10,186,0.053763440860215055
+Enterprise system,Primarily A2 LCNC,8,186,0.043010752688172046
+Enterprise system,H2: Traditional development + LCNC,7,186,0.03763440860215054
+Enterprise system,Cannot assess,4,186,0.021505376344086023
+Enterprise system,H4: Traditional development + LCNC + GenAI,3,186,0.016129032258064516
+Enterprise system,H3: LCNC + GenAI,1,186,0.005376344086021506
+General software engineering without a specific context,Context-dependent,49,186,0.26344086021505375
+General software engineering without a specific context,Primarily A1 Traditional,45,186,0.24193548387096775
+General software engineering without a specific context,Primarily A3 GenAI-assisted,34,186,0.1827956989247312
+General software engineering without a specific context,H1: Traditional development + GenAI,20,186,0.10752688172043011
+General software engineering without a specific context,Primarily A2 LCNC,14,186,0.07526881720430108
+General software engineering without a specific context,Cannot assess,11,186,0.05913978494623656
+General software engineering without a specific context,H2: Traditional development + LCNC,6,186,0.03225806451612903
+General software engineering without a specific context,H3: LCNC + GenAI,6,186,0.03225806451612903
+General software engineering without a specific context,H4: Traditional development + LCNC + GenAI,1,186,0.005376344086021506
+Internal business application or workflow,Primarily A1 Traditional,38,186,0.20430107526881722
+Internal business application or workflow,Context-dependent,33,186,0.1774193548387097
+Internal business application or workflow,Primarily A3 GenAI-assisted,32,186,0.17204301075268819
+Internal business application or workflow,Primarily A2 LCNC,28,186,0.15053763440860216
+Internal business application or workflow,H1: Traditional development + GenAI,22,186,0.11827956989247312
+Internal business application or workflow,H2: Traditional development + LCNC,17,186,0.0913978494623656
+Internal business application or workflow,H3: LCNC + GenAI,8,186,0.043010752688172046
+Internal business application or workflow,Cannot assess,4,186,0.021505376344086023
+Internal business application or workflow,H4: Traditional development + LCNC + GenAI,4,186,0.021505376344086023
+Legacy-system modernisation,Primarily A1 Traditional,102,186,0.5483870967741935
+Legacy-system modernisation,H1: Traditional development + GenAI,26,186,0.13978494623655913
+Legacy-system modernisation,Context-dependent,21,186,0.11290322580645161
+Legacy-system modernisation,Primarily A2 LCNC,17,186,0.0913978494623656
+Legacy-system modernisation,Primarily A3 GenAI-assisted,10,186,0.053763440860215055
+Legacy-system modernisation,H2: Traditional development + LCNC,6,186,0.03225806451612903
+Legacy-system modernisation,H3: LCNC + GenAI,2,186,0.010752688172043012
+Legacy-system modernisation,Cannot assess,1,186,0.005376344086021506
+Legacy-system modernisation,H4: Traditional development + LCNC + GenAI,1,186,0.005376344086021506
+Open-source or collaborative development,Primarily A1 Traditional,64,186,0.34408602150537637
+Open-source or collaborative development,Context-dependent,46,186,0.24731182795698925
+Open-source or collaborative development,H1: Traditional development + GenAI,33,186,0.1774193548387097
+Open-source or collaborative development,Primarily A3 GenAI-assisted,29,186,0.15591397849462366
+Open-source or collaborative development,Primarily A2 LCNC,6,186,0.03225806451612903
+Open-source or collaborative development,Cannot assess,3,186,0.016129032258064516
+Open-source or collaborative development,H4: Traditional development + LCNC + GenAI,3,186,0.016129032258064516
+Open-source or collaborative development,H2: Traditional development + LCNC,1,186,0.005376344086021506
+Open-source or collaborative development,H3: LCNC + GenAI,1,186,0.005376344086021506
+"Prototype, MVP, or proof of concept",Primarily A3 GenAI-assisted,63,186,0.3387096774193548
+"Prototype, MVP, or proof of concept",Primarily A1 Traditional,34,186,0.1827956989247312
+"Prototype, MVP, or proof of concept",Primarily A2 LCNC,26,186,0.13978494623655913
+"Prototype, MVP, or proof of concept",H1: Traditional development + GenAI,25,186,0.13440860215053763
+"Prototype, MVP, or proof of concept",Context-dependent,23,186,0.12365591397849462
+"Prototype, MVP, or proof of concept",H3: LCNC + GenAI,6,186,0.03225806451612903
+"Prototype, MVP, or proof of concept",H2: Traditional development + LCNC,4,186,0.021505376344086023
+"Prototype, MVP, or proof of concept",Cannot assess,3,186,0.016129032258064516
+"Prototype, MVP, or proof of concept",H4: Traditional development + LCNC + GenAI,2,186,0.010752688172043012
+Security-sensitive or regulated system,Primarily A1 Traditional,110,186,0.5913978494623656
+Security-sensitive or regulated system,Context-dependent,23,186,0.12365591397849462
+Security-sensitive or regulated system,H1: Traditional development + GenAI,23,186,0.12365591397849462
+Security-sensitive or regulated system,H2: Traditional development + LCNC,10,186,0.053763440860215055
+Security-sensitive or regulated system,Primarily A2 LCNC,10,186,0.053763440860215055
+Security-sensitive or regulated system,Cannot assess,4,186,0.021505376344086023
+Security-sensitive or regulated system,Primarily A3 GenAI-assisted,3,186,0.016129032258064516
+Security-sensitive or regulated system,H4: Traditional development + LCNC + GenAI,2,186,0.010752688172043012
+Security-sensitive or regulated system,H3: LCNC + GenAI,1,186,0.005376344086021506
+Web or mobile application,Primarily A1 Traditional,66,186,0.3548387096774194
+Web or mobile application,Primarily A3 GenAI-assisted,38,186,0.20430107526881722
+Web or mobile application,H1: Traditional development + GenAI,29,186,0.15591397849462366
+Web or mobile application,Context-dependent,18,186,0.0967741935483871
+Web or mobile application,Primarily A2 LCNC,18,186,0.0967741935483871
+Web or mobile application,H2: Traditional development + LCNC,11,186,0.05913978494623656
+Web or mobile application,Cannot assess,2,186,0.010752688172043012
+Web or mobile application,H3: LCNC + GenAI,2,186,0.010752688172043012
+Web or mobile application,H4: Traditional development + LCNC + GenAI,2,186,0.010752688172043012
+Workflow automation or dashboard,Primarily A3 GenAI-assisted,41,186,0.22043010752688172
+Workflow automation or dashboard,Primarily A1 Traditional,40,186,0.21505376344086022
+Workflow automation or dashboard,Primarily A2 LCNC,37,186,0.1989247311827957
+Workflow automation or dashboard,Context-dependent,26,186,0.13978494623655913
+Workflow automation or dashboard,H1: Traditional development + GenAI,24,186,0.12903225806451613
+Workflow automation or dashboard,H2: Traditional development + LCNC,8,186,0.043010752688172046
+Workflow automation or dashboard,H3: LCNC + GenAI,5,186,0.026881720430107527
+Workflow automation or dashboard,Cannot assess,4,186,0.021505376344086023
+Workflow automation or dashboard,H4: Traditional development + LCNC + GenAI,1,186,0.005376344086021506

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.95952pt" height="334.55952pt" viewBox="0 0 510.95952 334.55952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>survey-reproducibility-SK</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.55952 
+L 510.95952 334.55952 
+L 510.95952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 154.495234 306.17952 
+L 499.653153 306.17952 
+L 499.653153 2.88 
+L 154.495234 2.88 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 154.495234 306.17952 
+L 154.495234 2.88 
+" clip-path="url(#p9130bd72ef)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m24b9950172" d="M 0 0 
+L 0 2.5 
+" style="stroke: #d8dee5; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m24b9950172" x="154.495234" y="306.17952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="154.495234" y="317.30452" transform="rotate(-0 154.495234 317.30452)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 223.526818 306.17952 
+L 223.526818 2.88 
+" clip-path="url(#p9130bd72ef)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m24b9950172" x="223.526818" y="306.17952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="223.526818" y="317.30452" transform="rotate(-0 223.526818 317.30452)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 292.558402 306.17952 
+L 292.558402 2.88 
+" clip-path="url(#p9130bd72ef)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m24b9950172" x="292.558402" y="306.17952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="292.558402" y="317.30452" transform="rotate(-0 292.558402 317.30452)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 361.589985 306.17952 
+L 361.589985 2.88 
+" clip-path="url(#p9130bd72ef)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m24b9950172" x="361.589985" y="306.17952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="361.589985" y="317.30452" transform="rotate(-0 361.589985 317.30452)">60%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 430.621569 306.17952 
+L 430.621569 2.88 
+" clip-path="url(#p9130bd72ef)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m24b9950172" x="430.621569" y="306.17952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="430.621569" y="317.30452" transform="rotate(-0 430.621569 317.30452)">80%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 499.653153 306.17952 
+L 499.653153 2.88 
+" clip-path="url(#p9130bd72ef)" style="fill: none; stroke: #d8dee5; stroke-opacity: 0.8; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m24b9950172" x="499.653153" y="306.17952" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="499.653153" y="317.30452" transform="rotate(-0 499.653153 317.30452)">100%</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: middle; fill: #17263a" x="327.074194" y="329.55452" transform="rotate(-0 327.074194 329.55452)">Agree or strongly agree</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="mf30c0c4cbb" d="M 0 0 
+L -2.5 0 
+" style="stroke: #d8dee5; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="282.181073" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="148.995234" y="284.993573" transform="rotate(-0 148.995234 284.993573)">GenAI improves developer productivity.</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="245.709269" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(6.0675 243.815519)">Automation can improve software-development</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(111.03 255.140519)">productivity.</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="209.237466" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(6.434297 207.343716)">Automation can improve collaboration between</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(47.590547 218.668716)">technical and non-technical users.</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="172.765662" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(26.615156 170.871912)">Human supervision remains essential for</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(67.198359 182.196912)">software quality and safety.</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="136.293858" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="148.995234" y="139.106358" transform="rotate(-0 148.995234 139.106358)">GenAI increases the need for verification.</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="99.822054" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(2.88 97.928304)">Automation can support learning and knowledge</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(127.962422 109.253304)">access.</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="63.350251" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: end; fill: #17263a" x="148.995234" y="66.162751" transform="rotate(-0 148.995234 66.162751)">GenAI outputs require human supervision.</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mf30c0c4cbb" x="154.495234" y="26.878447" style="fill: #d8dee5; stroke: #d8dee5; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(11.664375 24.984697)">GenAI is more useful as an assistant than as a</text>
+      <text style="font-size: 7.5px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; fill: #17263a" transform="translate(67.064766 36.309697)">full developer replacement.</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 154.495234 292.393178 
+L 397.617418 292.393178 
+L 397.617418 271.968968 
+L 154.495234 271.968968 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 154.495234 255.921374 
+L 399.635801 255.921374 
+L 399.635801 235.497164 
+L 154.495234 235.497164 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 154.495234 219.449571 
+L 399.635801 219.449571 
+L 399.635801 199.025361 
+L 154.495234 199.025361 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 154.495234 182.977767 
+L 403.558051 182.977767 
+L 403.558051 162.553557 
+L 154.495234 162.553557 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 154.495234 146.505963 
+L 408.954722 146.505963 
+L 408.954722 126.081753 
+L 154.495234 126.081753 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 154.495234 110.034159 
+L 410.421986 110.034159 
+L 410.421986 89.609949 
+L 154.495234 89.609949 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 154.495234 73.562356 
+L 417.772625 73.562356 
+L 417.772625 53.138146 
+L 154.495234 53.138146 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 154.495234 37.090552 
+L 425.330827 37.090552 
+L 425.330827 16.666342 
+L 154.495234 16.666342 
+z
+" clip-path="url(#p9130bd72ef)" style="fill: #61a66f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 154.495234 306.17952 
+L 499.653153 306.17952 
+" style="fill: none; stroke: #d8dee5; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="402.794787" y="283.881073" transform="rotate(-0 402.794787 283.881073)">70.4%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="404.81317" y="247.409269" transform="rotate(-0 404.81317 247.409269)">71.0%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="404.81317" y="210.937466" transform="rotate(-0 404.81317 210.937466)">71.0%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="408.735419" y="174.465662" transform="rotate(-0 408.735419 174.465662)">72.2%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="414.13209" y="137.993858" transform="rotate(-0 414.13209 137.993858)">73.7%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="415.599355" y="101.522054" transform="rotate(-0 415.599355 101.522054)">74.1%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="422.949993" y="65.050251" transform="rotate(-0 422.949993 65.050251)">76.3%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'STIX Two Text', 'STIXGeneral', 'DejaVu Serif', serif; text-anchor: start; fill: #17263a" x="430.508196" y="28.578447" transform="rotate(-0 430.508196 28.578447)">78.5%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9130bd72ef">
+   <rect x="154.495234" y="2.88" width="345.157918" height="303.29952"/>
+  </clipPath>
+ </defs>
+</svg>

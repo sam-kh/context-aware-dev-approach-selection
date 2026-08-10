@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "primary_dimension_weights": {
+    "technical": 0.45,
+    "organisational": 0.35,
+    "validation_score": 0.20
+  },
+  "minimum_dimension_item_coverage": 0.70,
+  "minimum_overall_weight_coverage": 0.75,
+  "q90": {"minimum_weight_n": 30, "minimum_score_coverage": 0.75},
+  "dimension_weight_scenarios": {
+    "primary_45_35_20": [0.45, 0.35, 0.20],
+    "equal_dimensions": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333],
+    "technical_organisational_balance": [0.40, 0.40, 0.20],
+    "validation_emphasis": [0.30, 0.20, 0.50]
+  },
+  "reference_dimension_weights": {
+    "technical": 0.40,
+    "organisational": 0.30,
+    "governance_low_burden_score": 0.15,
+    "validation_score": 0.15
+  },
+  "coverage_sensitivity_scenarios": {
+    "reference_specification": {"definition":"reference","dimension_coverage":0.0,"overall_coverage":0.0},
+    "coverage_60_specification": {"definition":"primary","dimension_coverage":0.60,"overall_coverage":0.60},
+    "primary_coverage_specification": {"definition":"primary","dimension_coverage":0.70,"overall_coverage":0.75},
+    "coverage_80_specification": {"definition":"primary","dimension_coverage":0.80,"overall_coverage":0.80}
+  },
+  "fdr": {
+    "omnibus_family": "four_friedman_tests",
+    "posthoc_family": "six_contrasts_within_outcome"
+  }
+}

@@ -1,0 +1,12 @@
+﻿stage,n,share_of_collected,note
+Collected responses,398,1.0,Raw Google Forms export; not physically modified.
+Exact Retain responses,289,0.7261306532663316,Rows with no QC flag after the light QC policy.
+Retained with sensitivity flag,63,0.15829145728643215,Rows retained in primary analysis but flagged for sensitivity checks.
+Retained primary analytical dataset,352,0.8844221105527639,Rows where the QC sheet marks Primary inclusion = Yes.
+Ineligible routed to S19,20,0.05025125628140704,Respondents routed to the terminal ineligibility page; not part of the analytical dataset.
+QC-flagged non-primary not included in primary,23,0.05778894472361809,High-severity consistency/scope flags; used only in sensitivity scenarios.
+Exclusion candidates not included in primary,3,0.007537688442211055,Repeated attention-check or multiple high-severity consistency families.
+Non-primary total,46,0.11557788944723618,"Reported in methods/QC table, not in primary results."
+QC match method,respondent_id_exact,,Quality-control integration diagnostic.
+QC match rate,1.0,,Quality-control integration diagnostic.
+QC diagnostic columns detected,18,,Quality-control integration diagnostic.

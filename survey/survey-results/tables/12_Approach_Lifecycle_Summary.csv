@@ -1,0 +1,37 @@
+﻿approach,approach_label,category,n,denominator,share
+A1,A1 Traditional,Requirements engineering,85,304,0.27960526315789475
+A1,A1 Traditional,Design and architecture,114,304,0.375
+A1,A1 Traditional,Implementation or coding,194,304,0.6381578947368421
+A1,A1 Traditional,Testing or debugging,162,304,0.5328947368421053
+A1,A1 Traditional,Deployment or DevOps,107,304,0.3519736842105263
+A1,A1 Traditional,Maintenance or evolution,169,304,0.555921052631579
+A1,A1 Traditional,Documentation,73,304,0.24013157894736842
+A1,A1 Traditional,Project management or governance,64,304,0.21052631578947367
+A1,A1 Traditional,End-to-end lifecycle,4,304,0.013157894736842105
+A2,A2 LCNC,Requirements engineering,106,214,0.4953271028037383
+A2,A2 LCNC,Design and architecture,65,214,0.3037383177570093
+A2,A2 LCNC,Implementation or coding,106,214,0.4953271028037383
+A2,A2 LCNC,Testing or debugging,59,214,0.2757009345794392
+A2,A2 LCNC,Deployment or DevOps,51,214,0.2383177570093458
+A2,A2 LCNC,Maintenance or evolution,64,214,0.29906542056074764
+A2,A2 LCNC,Documentation,70,214,0.32710280373831774
+A2,A2 LCNC,Project management or governance,78,214,0.3644859813084112
+A2,A2 LCNC,End-to-end lifecycle,1,214,0.004672897196261682
+A3,A3 GenAI-assisted,Requirements engineering,74,274,0.27007299270072993
+A3,A3 GenAI-assisted,Design and architecture,101,274,0.3686131386861314
+A3,A3 GenAI-assisted,Implementation or coding,168,274,0.6131386861313869
+A3,A3 GenAI-assisted,Testing or debugging,147,274,0.5364963503649635
+A3,A3 GenAI-assisted,Deployment or DevOps,57,274,0.20802919708029197
+A3,A3 GenAI-assisted,Maintenance or evolution,103,274,0.3759124087591241
+A3,A3 GenAI-assisted,Documentation,125,274,0.4562043795620438
+A3,A3 GenAI-assisted,Project management or governance,54,274,0.19708029197080293
+A3,A3 GenAI-assisted,End-to-end lifecycle,2,274,0.0072992700729927005
+A4,A4 Hybrid (selected combination),Requirements engineering,114,305,0.3737704918032787
+A4,A4 Hybrid (selected combination),Design and architecture,117,305,0.3836065573770492
+A4,A4 Hybrid (selected combination),Implementation or coding,161,305,0.5278688524590164
+A4,A4 Hybrid (selected combination),Testing or debugging,132,305,0.43278688524590164
+A4,A4 Hybrid (selected combination),Deployment or DevOps,73,305,0.23934426229508196
+A4,A4 Hybrid (selected combination),Maintenance or evolution,84,305,0.2754098360655738
+A4,A4 Hybrid (selected combination),Documentation,72,305,0.2360655737704918
+A4,A4 Hybrid (selected combination),Project management or governance,83,305,0.2721311475409836
+A4,A4 Hybrid (selected combination),End-to-end lifecycle,2,305,0.006557377049180328

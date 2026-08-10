@@ -1,0 +1,12 @@
+﻿source_question,question_label,option,n,respondents_answering,share_of_answering
+Q93,Controls before automated artifacts are deployed,Architecture and human review,246,352,0.6988636363636364
+Q93,Controls before automated artifacts are deployed,Approved tools and access control,233,352,0.6619318181818182
+Q93,Controls before automated artifacts are deployed,Automated testing or static analysis,168,352,0.4772727272727273
+Q93,Controls before automated artifacts are deployed,"Security, privacy, or confidentiality review",152,352,0.4318181818181818
+Q93,Controls before automated artifacts are deployed,Performance or reliability testing,69,352,0.19602272727272727
+Q93,Controls before automated artifacts are deployed,"Audit logs, traceability, or documentation",44,352,0.125
+Q93,Controls before automated artifacts are deployed,Compliance approval and named accountability,35,352,0.09943181818181818
+Q93,Controls before automated artifacts are deployed,I do not know,4,352,0.011363636363636364
+Q93,Controls before automated artifacts are deployed,No formal control,1,352,0.002840909090909091
+Q93,Controls before automated artifacts are deployed,Not applicable,0,352,0.0
+Q93,Controls before automated artifacts are deployed,Other,0,352,0.0

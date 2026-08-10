@@ -1,0 +1,17 @@
+﻿analysis_scope,weighting_scenario,metric,approach,approach_label,n_with_score,mean,median,std,mean_weight_coverage,interpretation,rank
+all_primary_with_approach_scores,q90_empirical,q90_weighted_score,A1,A1 Traditional,303,3.709475779542188,3.711757099570334,0.3141983597398382,0.9704316182322742,Empirically informed Q90 criterion weighting,1.0
+all_primary_with_approach_scores,q90_empirical,q90_weighted_score,A2,A2 LCNC,205,3.4119913521301606,3.4255689440050783,0.3182293837831678,0.9133127239008783,Empirically informed Q90 criterion weighting,4.0
+all_primary_with_approach_scores,q90_empirical,q90_weighted_score,A3,A3 GenAI-assisted,269,3.440836175375137,3.450653249071175,0.2862868324665478,0.9520949415410914,Empirically informed Q90 criterion weighting,3.0
+all_primary_with_approach_scores,q90_empirical,q90_weighted_score,A4,A4 Hybrid,299,3.5292243620552552,3.5511380809367386,0.2770368159420717,0.9325424844452945,Empirically informed Q90 criterion weighting,2.0
+all_primary_with_approach_scores,equal_mapped_criteria,q90_equal_mapped_score,A1,A1 Traditional,303,3.68773835716905,3.7,0.3128642415299312,0.9704316182322742,Equal weighting over the same mapped criteria,1.0
+all_primary_with_approach_scores,equal_mapped_criteria,q90_equal_mapped_score,A2,A2 LCNC,205,3.4324932249322497,3.4444444444444446,0.3130180134564674,0.9133127239008783,Equal weighting over the same mapped criteria,4.0
+all_primary_with_approach_scores,equal_mapped_criteria,q90_equal_mapped_score,A3,A3 GenAI-assisted,269,3.470585501858736,3.5,0.28060539261556666,0.9520949415410914,Equal weighting over the same mapped criteria,3.0
+all_primary_with_approach_scores,equal_mapped_criteria,q90_equal_mapped_score,A4,A4 Hybrid,299,3.5457404310665184,3.5555555555555554,0.26958193202436076,0.9325424844452945,Equal weighting over the same mapped criteria,2.0
+q90_direct_comparison_eligible_only,q90_empirical,q90_weighted_score,A1,A1 Traditional,180,3.7019265000635264,3.7086417370257996,0.300325844959393,0.9770034797801618,Empirically informed Q90 criterion weighting,1.0
+q90_direct_comparison_eligible_only,q90_empirical,q90_weighted_score,A2,A2 LCNC,123,3.3893562548611955,3.39348979971009,0.3328592852836943,0.9319612510174773,Empirically informed Q90 criterion weighting,4.0
+q90_direct_comparison_eligible_only,q90_empirical,q90_weighted_score,A3,A3 GenAI-assisted,167,3.425577507073983,3.4317545619123657,0.29854305399604714,0.9633933344815238,Empirically informed Q90 criterion weighting,3.0
+q90_direct_comparison_eligible_only,q90_empirical,q90_weighted_score,A4,A4 Hybrid,184,3.5092300058829773,3.5320473052459778,0.2838987594893603,0.9525735144867781,Empirically informed Q90 criterion weighting,2.0
+q90_direct_comparison_eligible_only,equal_mapped_criteria,q90_equal_mapped_score,A1,A1 Traditional,180,3.678989197530864,3.6666666666666665,0.29974218576297873,0.9770034797801618,Equal weighting over the same mapped criteria,1.0
+q90_direct_comparison_eligible_only,equal_mapped_criteria,q90_equal_mapped_score,A2,A2 LCNC,123,3.4079268292682934,3.4,0.32514498325431995,0.9319612510174773,Equal weighting over the same mapped criteria,4.0
+q90_direct_comparison_eligible_only,equal_mapped_criteria,q90_equal_mapped_score,A3,A3 GenAI-assisted,167,3.456162674650698,3.45,0.2934316039961301,0.9633933344815238,Equal weighting over the same mapped criteria,3.0
+q90_direct_comparison_eligible_only,equal_mapped_criteria,q90_equal_mapped_score,A4,A4 Hybrid,184,3.527038043478261,3.55,0.2768303477783447,0.9525735144867781,Equal weighting over the same mapped criteria,2.0

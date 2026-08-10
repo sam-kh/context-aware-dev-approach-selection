@@ -1,0 +1,21 @@
+﻿selected_combination,reference_approach,n,n_eligible,n_reached_proxy,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+H1: Traditional development + GenAI,A1 Traditional development alone,69,134,134,134,0,131,3,0.5149253731343284,0.5149253731343284,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,A2 LCNC alone,0,134,134,134,0,131,3,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,A3 GenAI-assisted development alone,54,134,134,134,0,131,3,0.40298507462686567,0.40298507462686567,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,No single approach is an appropriate reference,8,134,134,134,0,131,3,0.05970149253731343,0.05970149253731343,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Unable to identify a reference,3,134,134,134,0,131,3,0.022388059701492536,0.022388059701492536,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,A1 Traditional development alone,42,77,77,77,0,76,1,0.5454545454545454,0.5454545454545454,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,A2 LCNC alone,31,77,77,77,0,76,1,0.4025974025974026,0.4025974025974026,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,A3 GenAI-assisted development alone,0,77,77,77,0,76,1,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,No single approach is an appropriate reference,3,77,77,77,0,76,1,0.03896103896103896,0.03896103896103896,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Unable to identify a reference,1,77,77,77,0,76,1,0.012987012987012988,0.012987012987012988,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,A1 Traditional development alone,0,67,67,67,0,65,2,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,A2 LCNC alone,31,67,67,67,0,65,2,0.4626865671641791,0.4626865671641791,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,A3 GenAI-assisted development alone,32,67,67,67,0,65,2,0.47761194029850745,0.47761194029850745,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,No single approach is an appropriate reference,2,67,67,67,0,65,2,0.029850746268656716,0.029850746268656716,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Unable to identify a reference,2,67,67,67,0,65,2,0.029850746268656716,0.029850746268656716,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,A1 Traditional development alone,18,27,27,27,0,27,0,0.6666666666666666,0.6666666666666666,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,A2 LCNC alone,4,27,27,27,0,27,0,0.14814814814814814,0.14814814814814814,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,A3 GenAI-assisted development alone,5,27,27,27,0,27,0,0.18518518518518517,0.18518518518518517,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,No single approach is an appropriate reference,0,27,27,27,0,27,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Unable to identify a reference,0,27,27,27,0,27,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible

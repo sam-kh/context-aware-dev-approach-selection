@@ -1,0 +1,19 @@
+﻿qc_flag_column,flagged_rows,flagged_share,flag_total_or_nonempty
+Soft/scope flag families,38,0.09547738693467336,44.0
+Duration/maturity plausibility warnings,30,0.07537688442211055,30.0
+Pattern flag families,25,0.06281407035175879,25.0
+Suspicious response-pattern flags,25,0.06281407035175879,25.0
+Hard flag families,24,0.06030150753768844,28.0
+Validation frequency/practices contradictions,17,0.04271356783919598,17.0
+Failed-check detail,16,0.04020100502512563,16.0
+Attention checks failed,16,0.04020100502512563,18.0
+Hybrid base-approach scope warnings,7,0.017587939698492462,7.0
+Exclusive-option contradictions,7,0.017587939698492462,7.0
+Governance/policy plausibility warnings,5,0.01256281407035176,5.0
+Direct-comparison content violations,3,0.007537688442211055,3.0
+Comparison eligibility violations,1,0.002512562814070352,1.0
+Recommendation scope warnings,1,0.002512562814070352,1.0
+Profile/involvement plausibility warnings,1,0.002512562814070352,1.0
+Hybrid-combination consistency violations,0,0.0,0.0
+Hybrid reference/contribution scope violations,0,0.0,0.0
+Excessive unable-to-assess warnings,0,0.0,0.0

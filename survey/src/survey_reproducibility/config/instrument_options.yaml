@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "experience_states": {
+    "I have personally used it during the last 12 months": "used_recent",
+    "I have personally used it, but not during the last 12 months": "used_past",
+    "I have closely observed its use in my team or organisation": "observed",
+    "I only have theoretical or general familiarity with it": "theoretical",
+    "I have no familiarity or experience with it": "none"
+  },
+  "experience_rank": {
+    "No professional experience, but practical academic/project experience": 0.5,
+    "Less than 1 year": 1,
+    "1 to 2 years": 2,
+    "3 to 5 years": 3,
+    "6 to 10 years": 4,
+    "More than 10 years": 5,
+    "Prefer not to say": null
+  },
+  "programming_depth": {
+    "Mainly management, research, education, or governance background": 1,
+    "Mainly LCNC, no-code, or business-user background": 1.5,
+    "Basic programming knowledge": 2,
+    "Moderate programming background": 3,
+    "Strong programming background": 4,
+    "Prefer not to say": null
+  },
+  "regulated_sectors": [
+    "Banking, finance, or insurance", "Healthcare or pharmaceutical",
+    "Public sector or administration", "Transport, logistics, energy, or utilities"
+  ],
+  "large_organisation_labels": ["Large: 250 to 4,999", "Very large: 5,000 or more"],
+  "project_contexts": [
+    "Prototype, MVP, or proof of concept", "Internal business application or workflow",
+    "Enterprise system", "Critical or safety-sensitive system",
+    "Security-sensitive or regulated system", "Web or mobile application",
+    "Data-driven or AI-based application", "Educational or training context",
+    "Workflow automation or dashboard", "Legacy-system modernisation",
+    "Open-source or collaborative development",
+    "General software engineering without a specific context"
+  ],
+  "sdlc_phases": [
+    "Requirements engineering", "Design and architecture", "Implementation or coding",
+    "Testing or debugging", "Deployment or DevOps", "Maintenance or evolution",
+    "Documentation", "Project management or governance", "End-to-end lifecycle"
+  ],
+  "motivations": [
+    "Faster delivery", "Improved productivity", "Better quality or correctness",
+    "Lower development or maintenance cost", "Available team skills",
+    "Easier learning or accessibility", "Greater flexibility or customisation",
+    "Better integration with existing systems", "Performance or scalability requirements",
+    "Security or compliance requirements", "Maximum technical control",
+    "Long-term maintainability and ownership", "Organisational strategy or innovation",
+    "Client or user requirements", "Prototyping before production",
+    "The approach was imposed by the organisation or project", "Other"
+  ],
+  "hybrid_motivations": [
+    "Faster delivery", "Improved productivity", "Prototyping before production",
+    "Need for technical control", "Available team skills",
+    "Better integration with existing systems", "Security or compliance requirements",
+    "Lower development or maintenance cost", "Business-user participation",
+    "Organisational strategy or innovation", "Not used or not observed", "Other"
+  ],
+  "sensitive_information_options": [
+    "Such data is prohibited in external tools", "Only approved enterprise tools may be used",
+    "Data is anonymised or minimised before use", "Access controls and contractual safeguards are applied",
+    "Locally hosted or private models/platforms are used", "Use is evaluated case by case",
+    "No formal rule exists", "I do not know", "Not applicable", "Other"
+  ],
+  "validation_practice_options": [
+    "Manual code or configuration review", "Peer review", "Automated testing", "Static analysis",
+    "Security testing", "Performance testing",
+    "Comparison with official documentation or specifications", "Expert validation",
+    "User acceptance testing", "No formal validation", "I do not know", "Other"
+  ],
+  "hybrid_combinations": [
+    "H1: Traditional development + GenAI", "H2: Traditional development + LCNC",
+    "H3: LCNC + GenAI", "H4: Traditional development + LCNC + GenAI"
+  ],
+  "importance_scores": {"Not important":0,"Slightly important":1,"Moderately important":2,"Important":3,"Very important":4,"Unable to assess":null},
+  "effect_scores": {"Much worse":-2,"Slightly worse":-1,"No meaningful difference":0,"Slightly better":1,"Much better":2,"Unable to assess":null}
+}

@@ -1,0 +1,121 @@
+﻿subgroup_variable,subgroup,approach,approach_label,n_with_score,mean_overall_balanced_score,median_overall_balanced_score,small_cell_suppressed,minimum_cell_n,analysis_status
+experience,1 to 2 years,A1,A1 Traditional,50,3.5458876262626258,3.568472222222222,False,1,exploratory_descriptive_not_pre_specified
+experience,3 to 5 years,A1,A1 Traditional,76,3.6125169457735256,3.5827651515151517,False,1,exploratory_descriptive_not_pre_specified
+experience,6 to 10 years,A1,A1 Traditional,78,3.6082059780497278,3.5961616161616163,False,1,exploratory_descriptive_not_pre_specified
+experience,Less than 1 year,A1,A1 Traditional,22,3.5869410009182734,3.6486111111111112,False,1,exploratory_descriptive_not_pre_specified
+experience,More than 10 years,A1,A1 Traditional,60,3.5905738636363633,3.58875,False,1,exploratory_descriptive_not_pre_specified
+experience,"No professional experience, but practical academic/project experience",A1,A1 Traditional,6,3.6425925925925924,3.5774999999999997,False,1,exploratory_descriptive_not_pre_specified
+experience,1 to 2 years,A2,A2 LCNC,32,3.4702456202651515,3.50875,False,1,exploratory_descriptive_not_pre_specified
+experience,3 to 5 years,A2,A2 LCNC,44,3.510578799357208,3.5525,False,1,exploratory_descriptive_not_pre_specified
+experience,6 to 10 years,A2,A2 LCNC,50,3.451705555555555,3.4246212121212123,False,1,exploratory_descriptive_not_pre_specified
+experience,Less than 1 year,A2,A2 LCNC,16,3.370915404040404,3.4104166666666664,False,1,exploratory_descriptive_not_pre_specified
+experience,More than 10 years,A2,A2 LCNC,40,3.492147095959596,3.5154545454545456,False,1,exploratory_descriptive_not_pre_specified
+experience,"No professional experience, but practical academic/project experience",A2,A2 LCNC,5,3.4231818181818183,3.375,False,1,exploratory_descriptive_not_pre_specified
+experience,1 to 2 years,A3,A3 GenAI-assisted,48,3.5141803451178455,3.5304166666666665,False,1,exploratory_descriptive_not_pre_specified
+experience,3 to 5 years,A3,A3 GenAI-assisted,60,3.540709595959596,3.513333333333333,False,1,exploratory_descriptive_not_pre_specified
+experience,6 to 10 years,A3,A3 GenAI-assisted,74,3.5416446560196553,3.54875,False,1,exploratory_descriptive_not_pre_specified
+experience,Less than 1 year,A3,A3 GenAI-assisted,21,3.448748797498798,3.4601010101010106,False,1,exploratory_descriptive_not_pre_specified
+experience,More than 10 years,A3,A3 GenAI-assisted,51,3.5231764334521682,3.5170454545454546,False,1,exploratory_descriptive_not_pre_specified
+experience,"No professional experience, but practical academic/project experience",A3,A3 GenAI-assisted,4,3.567013888888889,3.565138888888889,False,1,exploratory_descriptive_not_pre_specified
+experience,1 to 2 years,A4,A4 Hybrid,47,3.5850975177304965,3.603282828282828,False,1,exploratory_descriptive_not_pre_specified
+experience,3 to 5 years,A4,A4 Hybrid,63,3.5478383036716368,3.5622727272727275,False,1,exploratory_descriptive_not_pre_specified
+experience,6 to 10 years,A4,A4 Hybrid,73,3.5814324321986986,3.583181818181818,False,1,exploratory_descriptive_not_pre_specified
+experience,Less than 1 year,A4,A4 Hybrid,20,3.4625170454545455,3.4730176767676766,False,1,exploratory_descriptive_not_pre_specified
+experience,More than 10 years,A4,A4 Hybrid,61,3.5529516993707566,3.575,False,1,exploratory_descriptive_not_pre_specified
+experience,"No professional experience, but practical academic/project experience",A4,A4 Hybrid,6,3.5223905723905724,3.5225,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Basic programming knowledge,A1,A1 Traditional,28,3.618623737373737,3.6470454545454545,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly LCNC, no-code, or business-user background",A1,A1 Traditional,13,3.4000291375291374,3.4699999999999998,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly management, research, education, or governance background",A1,A1 Traditional,11,3.467046602387511,3.5125,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Moderate programming background,A1,A1 Traditional,86,3.6208025384660556,3.584861111111111,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Strong programming background,A1,A1 Traditional,154,3.600260068214614,3.604861111111111,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Basic programming knowledge,A2,A2 LCNC,16,3.5131123737373735,3.4859722222222222,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly LCNC, no-code, or business-user background",A2,A2 LCNC,16,3.5317041508838383,3.5386363636363636,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly management, research, education, or governance background",A2,A2 LCNC,15,3.5432525252525258,3.5805555555555557,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Moderate programming background,A2,A2 LCNC,55,3.4537532139577602,3.4601010101010106,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Strong programming background,A2,A2 LCNC,85,3.4472090017825314,3.4579545454545455,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Basic programming knowledge,A3,A3 GenAI-assisted,22,3.503363177226814,3.4925,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly LCNC, no-code, or business-user background",A3,A3 GenAI-assisted,19,3.491602206273259,3.5011363636363635,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly management, research, education, or governance background",A3,A3 GenAI-assisted,9,3.4223204264870932,3.368055555555556,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Moderate programming background,A3,A3 GenAI-assisted,75,3.509147138047138,3.508333333333333,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Strong programming background,A3,A3 GenAI-assisted,133,3.550205746373509,3.5488888888888885,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Basic programming knowledge,A4,A4 Hybrid,24,3.4963078703703707,3.4955050505050504,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly LCNC, no-code, or business-user background",A4,A4 Hybrid,16,3.5717945075757576,3.584217171717172,False,1,exploratory_descriptive_not_pre_specified
+programming_background,"Mainly management, research, education, or governance background",A4,A4 Hybrid,10,3.6562976641414138,3.6110353535353537,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Moderate programming background,A4,A4 Hybrid,79,3.5622954225802324,3.583181818181818,False,1,exploratory_descriptive_not_pre_specified
+programming_background,Strong programming background,A4,A4 Hybrid,141,3.5569381984741026,3.5622727272727275,False,1,exploratory_descriptive_not_pre_specified
+sector,"Banking, finance, or insurance",A1,A1 Traditional,26,3.5815481740481734,3.607121212121212,False,1,exploratory_descriptive_not_pre_specified
+sector,Education or research,A1,A1 Traditional,37,3.573559923559924,3.577777777777778,False,1,exploratory_descriptive_not_pre_specified
+sector,Healthcare or pharmaceutical,A1,A1 Traditional,8,3.3139078282828285,3.3806818181818183,False,1,exploratory_descriptive_not_pre_specified
+sector,"Manufacturing, automotive, or aerospace",A1,A1 Traditional,15,3.6257365319865316,3.7024999999999997,False,1,exploratory_descriptive_not_pre_specified
+sector,Professional services or consulting,A1,A1 Traditional,43,3.5811290227859995,3.5749999999999997,False,1,exploratory_descriptive_not_pre_specified
+sector,Public sector or administration,A1,A1 Traditional,24,3.682623632154882,3.672215909090909,False,1,exploratory_descriptive_not_pre_specified
+sector,"Retail, or e-commerce",A1,A1 Traditional,18,3.6922320426487096,3.6686111111111113,False,1,exploratory_descriptive_not_pre_specified
+sector,"Technology, software, or telecommunications",A1,A1 Traditional,109,3.5988813884255397,3.584722222222222,False,1,exploratory_descriptive_not_pre_specified
+sector,"Transport, logistics, energy, or utilities",A1,A1 Traditional,12,3.511615109427609,3.618434343434344,False,1,exploratory_descriptive_not_pre_specified
+sector,"Banking, finance, or insurance",A2,A2 LCNC,16,3.4912803819444442,3.4654040404040405,False,1,exploratory_descriptive_not_pre_specified
+sector,Education or research,A2,A2 LCNC,26,3.3631398115773115,3.3710227272727273,False,1,exploratory_descriptive_not_pre_specified
+sector,Healthcare or pharmaceutical,A2,A2 LCNC,7,3.565706168831169,3.5838068181818183,False,1,exploratory_descriptive_not_pre_specified
+sector,"Manufacturing, automotive, or aerospace",A2,A2 LCNC,11,3.5280107897153354,3.5455555555555556,False,1,exploratory_descriptive_not_pre_specified
+sector,Professional services or consulting,A2,A2 LCNC,25,3.529016666666667,3.5174999999999996,False,1,exploratory_descriptive_not_pre_specified
+sector,Public sector or administration,A2,A2 LCNC,14,3.41590909090909,3.4310606060606057,False,1,exploratory_descriptive_not_pre_specified
+sector,"Retail, or e-commerce",A2,A2 LCNC,13,3.5637820512820517,3.575454545454545,False,1,exploratory_descriptive_not_pre_specified
+sector,"Technology, software, or telecommunications",A2,A2 LCNC,66,3.4582698194061834,3.444823232323232,False,1,exploratory_descriptive_not_pre_specified
+sector,"Transport, logistics, energy, or utilities",A2,A2 LCNC,9,3.4601936026936024,3.48,False,1,exploratory_descriptive_not_pre_specified
+sector,"Banking, finance, or insurance",A3,A3 GenAI-assisted,19,3.579564061669325,3.5275,False,1,exploratory_descriptive_not_pre_specified
+sector,Education or research,A3,A3 GenAI-assisted,39,3.553863312613312,3.5375,False,1,exploratory_descriptive_not_pre_specified
+sector,Healthcare or pharmaceutical,A3,A3 GenAI-assisted,7,3.349348845598846,3.365277777777778,False,1,exploratory_descriptive_not_pre_specified
+sector,"Manufacturing, automotive, or aerospace",A3,A3 GenAI-assisted,17,3.496827837195484,3.533333333333333,False,1,exploratory_descriptive_not_pre_specified
+sector,Professional services or consulting,A3,A3 GenAI-assisted,39,3.517354312354312,3.542045454545455,False,1,exploratory_descriptive_not_pre_specified
+sector,Public sector or administration,A3,A3 GenAI-assisted,22,3.490965909090909,3.4833522727272728,False,1,exploratory_descriptive_not_pre_specified
+sector,"Retail, or e-commerce",A3,A3 GenAI-assisted,13,3.4410178710178707,3.455,False,1,exploratory_descriptive_not_pre_specified
+sector,"Technology, software, or telecommunications",A3,A3 GenAI-assisted,93,3.5356107106006305,3.55,False,1,exploratory_descriptive_not_pre_specified
+sector,"Transport, logistics, energy, or utilities",A3,A3 GenAI-assisted,9,3.61685746352413,3.525,False,1,exploratory_descriptive_not_pre_specified
+sector,"Banking, finance, or insurance",A4,A4 Hybrid,24,3.5657312710437714,3.5613636363636365,False,1,exploratory_descriptive_not_pre_specified
+sector,Education or research,A4,A4 Hybrid,37,3.517862066612066,3.5300000000000002,False,1,exploratory_descriptive_not_pre_specified
+sector,Healthcare or pharmaceutical,A4,A4 Hybrid,7,3.6206020021645022,3.5920454545454543,False,1,exploratory_descriptive_not_pre_specified
+sector,"Manufacturing, automotive, or aerospace",A4,A4 Hybrid,16,3.6372952178030302,3.58125,False,1,exploratory_descriptive_not_pre_specified
+sector,Professional services or consulting,A4,A4 Hybrid,38,3.530663543328017,3.53875,False,1,exploratory_descriptive_not_pre_specified
+sector,Public sector or administration,A4,A4 Hybrid,22,3.654546028466483,3.6702777777777778,False,1,exploratory_descriptive_not_pre_specified
+sector,"Retail, or e-commerce",A4,A4 Hybrid,18,3.607536300505051,3.614141414141414,False,1,exploratory_descriptive_not_pre_specified
+sector,"Technology, software, or telecommunications",A4,A4 Hybrid,99,3.533976762575247,3.55,False,1,exploratory_descriptive_not_pre_specified
+sector,"Transport, logistics, energy, or utilities",A4,A4 Hybrid,9,3.547637485970819,3.528636363636364,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Independent or micro-organisation: 1 to 9 people,A1,A1 Traditional,32,3.590419823232323,3.619090909090909,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Large: 250 to 4,999",A1,A1 Traditional,109,3.5984495181169494,3.588636363636364,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Medium: 50 to 249,A1,A1 Traditional,72,3.563110313201459,3.544513888888889,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Small: 10 to 49,A1,A1 Traditional,39,3.673976948976949,3.663181818181818,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Very large: 5,000 or more",A1,A1 Traditional,40,3.5633737373737375,3.5844065656565656,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Independent or micro-organisation: 1 to 9 people,A2,A2 LCNC,20,3.526577335858586,3.4978535353535354,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Large: 250 to 4,999",A2,A2 LCNC,67,3.452428199909543,3.442171717171717,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Medium: 50 to 249,A2,A2 LCNC,48,3.4390976167929295,3.461287878787879,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Small: 10 to 49,A2,A2 LCNC,21,3.521080447330447,3.5058080808080803,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Very large: 5,000 or more",A2,A2 LCNC,31,3.4829494542196158,3.4674999999999994,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Independent or micro-organisation: 1 to 9 people,A3,A3 GenAI-assisted,27,3.5791825664047883,3.525,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Large: 250 to 4,999",A3,A3 GenAI-assisted,100,3.525480303030303,3.5120833333333334,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Medium: 50 to 249,A3,A3 GenAI-assisted,64,3.5209203361742425,3.51125,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Small: 10 to 49,A3,A3 GenAI-assisted,36,3.501724537037037,3.5562500000000004,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Very large: 5,000 or more",A3,A3 GenAI-assisted,31,3.5158635752688165,3.5475000000000003,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Independent or micro-organisation: 1 to 9 people,A4,A4 Hybrid,29,3.5311989507140376,3.513888888888889,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Large: 250 to 4,999",A4,A4 Hybrid,107,3.569377183045407,3.5825,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Medium: 50 to 249,A4,A4 Hybrid,65,3.5192904526029527,3.5250000000000004,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,Small: 10 to 49,A4,A4 Hybrid,32,3.5970896464646467,3.6247727272727275,False,1,exploratory_descriptive_not_pre_specified
+organisation_size,"Very large: 5,000 or more",A4,A4 Hybrid,37,3.5779412366912364,3.615,False,1,exploratory_descriptive_not_pre_specified
+region,Africa,A1,A1 Traditional,118,3.607634314543743,3.5949999999999998,False,1,exploratory_descriptive_not_pre_specified
+region,Asia,A1,A1 Traditional,54,3.578071922933034,3.570972222222222,False,1,exploratory_descriptive_not_pre_specified
+region,Europe,A1,A1 Traditional,71,3.564333653435767,3.5749999999999997,False,1,exploratory_descriptive_not_pre_specified
+region,North America,A1,A1 Traditional,38,3.5976518474215844,3.6452020202020208,False,1,exploratory_descriptive_not_pre_specified
+region,Oceania,A1,A1 Traditional,11,3.7084756657483924,3.8699999999999997,False,1,exploratory_descriptive_not_pre_specified
+region,Africa,A2,A2 LCNC,68,3.487029021836007,3.5130681818181815,False,1,exploratory_descriptive_not_pre_specified
+region,Asia,A2,A2 LCNC,42,3.481934523809524,3.448737373737374,False,1,exploratory_descriptive_not_pre_specified
+region,Europe,A2,A2 LCNC,41,3.442719881744272,3.4844444444444447,False,1,exploratory_descriptive_not_pre_specified
+region,North America,A2,A2 LCNC,26,3.4502398989898992,3.4544318181818183,False,1,exploratory_descriptive_not_pre_specified
+region,Oceania,A2,A2 LCNC,10,3.461806818181818,3.3941761363636362,False,1,exploratory_descriptive_not_pre_specified
+region,Africa,A3,A3 GenAI-assisted,106,3.5222687071183536,3.5079166666666666,False,1,exploratory_descriptive_not_pre_specified
+region,Asia,A3,A3 GenAI-assisted,50,3.5300489898989893,3.5351641414141413,False,1,exploratory_descriptive_not_pre_specified
+region,Europe,A3,A3 GenAI-assisted,53,3.5415492186011046,3.55,False,1,exploratory_descriptive_not_pre_specified
+region,North America,A3,A3 GenAI-assisted,38,3.5261915204678353,3.5213888888888887,False,1,exploratory_descriptive_not_pre_specified
+region,Oceania,A3,A3 GenAI-assisted,11,3.456217860422406,3.5238888888888886,False,1,exploratory_descriptive_not_pre_specified
+region,Africa,A4,A4 Hybrid,108,3.544238478535353,3.551477272727272,False,1,exploratory_descriptive_not_pre_specified
+region,Asia,A4,A4 Hybrid,51,3.5435940285204994,3.5555555555555554,False,1,exploratory_descriptive_not_pre_specified
+region,Europe,A4,A4 Hybrid,60,3.5684604377104376,3.6019444444444444,False,1,exploratory_descriptive_not_pre_specified
+region,North America,A4,A4 Hybrid,38,3.5529751461988304,3.5372222222222223,False,1,exploratory_descriptive_not_pre_specified
+region,Oceania,A4,A4 Hybrid,13,3.6885360819735813,3.69,False,1,exploratory_descriptive_not_pre_specified

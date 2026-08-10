@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "valid_verdict_prefix": "Retain",
+  "minimum_match_rate": 0.99,
+  "allow_no_qc": false,
+  "allow_order_fallback": false,
+  "adjudication_mode": "apply_documented_ledger",
+  "preserve_initial_flags": true
+}

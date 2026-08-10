@@ -1,0 +1,61 @@
+﻿scenario_id,scenario_label,scenario_n_responses,context,top_strategy,top_strategy_n,context_total,top_strategy_share
+S0_primary_strict,Primary retained by QC,352,Critical or safety-sensitive system,Primarily A1 Traditional,101,186,0.543010752688172
+S0_primary_strict,Primary retained by QC,352,Data-driven or AI-based application,Primarily A3 GenAI-assisted,61,186,0.3279569892473118
+S0_primary_strict,Primary retained by QC,352,Educational or training context,Primarily A3 GenAI-assisted,76,186,0.40860215053763443
+S0_primary_strict,Primary retained by QC,352,Enterprise system,Primarily A1 Traditional,98,186,0.5268817204301075
+S0_primary_strict,Primary retained by QC,352,General software engineering without a specific context,Context-dependent,49,186,0.26344086021505375
+S0_primary_strict,Primary retained by QC,352,Internal business application or workflow,Primarily A1 Traditional,38,186,0.20430107526881722
+S0_primary_strict,Primary retained by QC,352,Legacy-system modernisation,Primarily A1 Traditional,102,186,0.5483870967741935
+S0_primary_strict,Primary retained by QC,352,Open-source or collaborative development,Primarily A1 Traditional,64,186,0.34408602150537637
+S0_primary_strict,Primary retained by QC,352,"Prototype, MVP, or proof of concept",Primarily A3 GenAI-assisted,63,186,0.3387096774193548
+S0_primary_strict,Primary retained by QC,352,Security-sensitive or regulated system,Primarily A1 Traditional,110,186,0.5913978494623656
+S0_primary_strict,Primary retained by QC,352,Web or mobile application,Primarily A1 Traditional,66,186,0.3548387096774194
+S0_primary_strict,Primary retained by QC,352,Workflow automation or dashboard,Primarily A3 GenAI-assisted,41,186,0.22043010752688172
+S1_retain_exact_only,Retain exact only,289,Critical or safety-sensitive system,Primarily A1 Traditional,88,162,0.5432098765432098
+S1_retain_exact_only,Retain exact only,289,Data-driven or AI-based application,Primarily A3 GenAI-assisted,51,162,0.3148148148148148
+S1_retain_exact_only,Retain exact only,289,Educational or training context,Primarily A3 GenAI-assisted,63,162,0.3888888888888889
+S1_retain_exact_only,Retain exact only,289,Enterprise system,Primarily A1 Traditional,88,162,0.5432098765432098
+S1_retain_exact_only,Retain exact only,289,General software engineering without a specific context,Context-dependent,42,162,0.25925925925925924
+S1_retain_exact_only,Retain exact only,289,Internal business application or workflow,Primarily A1 Traditional,33,162,0.2037037037037037
+S1_retain_exact_only,Retain exact only,289,Legacy-system modernisation,Primarily A1 Traditional,86,162,0.5308641975308642
+S1_retain_exact_only,Retain exact only,289,Open-source or collaborative development,Primarily A1 Traditional,55,162,0.3395061728395062
+S1_retain_exact_only,Retain exact only,289,"Prototype, MVP, or proof of concept",Primarily A3 GenAI-assisted,54,162,0.3333333333333333
+S1_retain_exact_only,Retain exact only,289,Security-sensitive or regulated system,Primarily A1 Traditional,98,162,0.6049382716049383
+S1_retain_exact_only,Retain exact only,289,Web or mobile application,Primarily A1 Traditional,57,162,0.35185185185185186
+S1_retain_exact_only,Retain exact only,289,Workflow automation or dashboard,Primarily A2 LCNC,36,162,0.2222222222222222
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Critical or safety-sensitive system,Primarily A1 Traditional,98,183,0.5355191256830601
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Data-driven or AI-based application,Primarily A3 GenAI-assisted,59,183,0.3224043715846995
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Educational or training context,Primarily A3 GenAI-assisted,74,183,0.40437158469945356
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Enterprise system,Primarily A1 Traditional,97,183,0.5300546448087432
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,General software engineering without a specific context,Context-dependent,48,183,0.26229508196721313
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Internal business application or workflow,Primarily A1 Traditional,36,183,0.19672131147540983
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Legacy-system modernisation,Primarily A1 Traditional,100,183,0.546448087431694
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Open-source or collaborative development,Primarily A1 Traditional,63,183,0.3442622950819672
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,"Prototype, MVP, or proof of concept",Primarily A3 GenAI-assisted,61,183,0.3333333333333333
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Security-sensitive or regulated system,Primarily A1 Traditional,108,183,0.5901639344262295
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Web or mobile application,Primarily A1 Traditional,65,183,0.3551912568306011
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,Workflow automation or dashboard,Primarily A3 GenAI-assisted,41,183,0.22404371584699453
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Critical or safety-sensitive system,Primarily A1 Traditional,109,203,0.5369458128078818
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Data-driven or AI-based application,Primarily A3 GenAI-assisted,67,203,0.33004926108374383
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Educational or training context,Primarily A3 GenAI-assisted,81,203,0.39901477832512317
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Enterprise system,Primarily A1 Traditional,105,203,0.5172413793103449
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,General software engineering without a specific context,Context-dependent,51,203,0.2512315270935961
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Internal business application or workflow,Primarily A1 Traditional,40,203,0.19704433497536947
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Legacy-system modernisation,Primarily A1 Traditional,109,203,0.5369458128078818
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Open-source or collaborative development,Primarily A1 Traditional,67,203,0.33004926108374383
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,"Prototype, MVP, or proof of concept",Primarily A3 GenAI-assisted,68,203,0.33497536945812806
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Security-sensitive or regulated system,Primarily A1 Traditional,118,203,0.5812807881773399
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Web or mobile application,Primarily A1 Traditional,71,203,0.3497536945812808
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,Workflow automation or dashboard,Primarily A1 Traditional,46,203,0.22660098522167488
+S4_all_responses_stress_test,All responses stress test,398,Critical or safety-sensitive system,Primarily A1 Traditional,110,205,0.5365853658536586
+S4_all_responses_stress_test,All responses stress test,398,Data-driven or AI-based application,Primarily A3 GenAI-assisted,68,205,0.33170731707317075
+S4_all_responses_stress_test,All responses stress test,398,Educational or training context,Primarily A3 GenAI-assisted,81,205,0.3951219512195122
+S4_all_responses_stress_test,All responses stress test,398,Enterprise system,Primarily A1 Traditional,105,205,0.5121951219512195
+S4_all_responses_stress_test,All responses stress test,398,General software engineering without a specific context,Context-dependent,51,205,0.24878048780487805
+S4_all_responses_stress_test,All responses stress test,398,Internal business application or workflow,Primarily A1 Traditional,40,205,0.1951219512195122
+S4_all_responses_stress_test,All responses stress test,398,Legacy-system modernisation,Primarily A1 Traditional,110,205,0.5365853658536586
+S4_all_responses_stress_test,All responses stress test,398,Open-source or collaborative development,Primarily A1 Traditional,68,205,0.33170731707317075
+S4_all_responses_stress_test,All responses stress test,398,"Prototype, MVP, or proof of concept",Primarily A3 GenAI-assisted,69,205,0.33658536585365856
+S4_all_responses_stress_test,All responses stress test,398,Security-sensitive or regulated system,Primarily A1 Traditional,118,205,0.5756097560975609
+S4_all_responses_stress_test,All responses stress test,398,Web or mobile application,Primarily A1 Traditional,72,205,0.35121951219512193
+S4_all_responses_stress_test,All responses stress test,398,Workflow automation or dashboard,Primarily A1 Traditional,46,205,0.22439024390243903

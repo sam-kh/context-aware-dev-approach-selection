@@ -1,0 +1,49 @@
+﻿approach,approach_label,category,n,denominator,share
+A1,A1 Traditional,"Prototype, MVP, or proof of concept",118,304,0.3881578947368421
+A1,A1 Traditional,Internal business application or workflow,159,304,0.5230263157894737
+A1,A1 Traditional,Enterprise system,99,304,0.3256578947368421
+A1,A1 Traditional,Critical or safety-sensitive system,37,304,0.12171052631578948
+A1,A1 Traditional,Security-sensitive or regulated system,66,304,0.21710526315789475
+A1,A1 Traditional,Web or mobile application,87,304,0.28618421052631576
+A1,A1 Traditional,Data-driven or AI-based application,54,304,0.17763157894736842
+A1,A1 Traditional,Educational or training context,46,304,0.1513157894736842
+A1,A1 Traditional,Workflow automation or dashboard,40,304,0.13157894736842105
+A1,A1 Traditional,Legacy-system modernisation,104,304,0.34210526315789475
+A1,A1 Traditional,Open-source or collaborative development,75,304,0.24671052631578946
+A1,A1 Traditional,General software engineering without a specific context,73,304,0.24013157894736842
+A2,A2 LCNC,"Prototype, MVP, or proof of concept",125,214,0.5841121495327103
+A2,A2 LCNC,Internal business application or workflow,127,214,0.5934579439252337
+A2,A2 LCNC,Enterprise system,46,214,0.21495327102803738
+A2,A2 LCNC,Critical or safety-sensitive system,12,214,0.056074766355140186
+A2,A2 LCNC,Security-sensitive or regulated system,33,214,0.1542056074766355
+A2,A2 LCNC,Web or mobile application,62,214,0.2897196261682243
+A2,A2 LCNC,Data-driven or AI-based application,21,214,0.09813084112149532
+A2,A2 LCNC,Educational or training context,31,214,0.14485981308411214
+A2,A2 LCNC,Workflow automation or dashboard,91,214,0.4252336448598131
+A2,A2 LCNC,Legacy-system modernisation,42,214,0.19626168224299065
+A2,A2 LCNC,Open-source or collaborative development,28,214,0.1308411214953271
+A2,A2 LCNC,General software engineering without a specific context,47,214,0.21962616822429906
+A3,A3 GenAI-assisted,"Prototype, MVP, or proof of concept",137,274,0.5
+A3,A3 GenAI-assisted,Internal business application or workflow,116,274,0.4233576642335766
+A3,A3 GenAI-assisted,Enterprise system,54,274,0.19708029197080293
+A3,A3 GenAI-assisted,Critical or safety-sensitive system,11,274,0.040145985401459854
+A3,A3 GenAI-assisted,Security-sensitive or regulated system,42,274,0.15328467153284672
+A3,A3 GenAI-assisted,Web or mobile application,92,274,0.3357664233576642
+A3,A3 GenAI-assisted,Data-driven or AI-based application,110,274,0.40145985401459855
+A3,A3 GenAI-assisted,Educational or training context,53,274,0.19343065693430658
+A3,A3 GenAI-assisted,Workflow automation or dashboard,45,274,0.16423357664233576
+A3,A3 GenAI-assisted,Legacy-system modernisation,65,274,0.23722627737226276
+A3,A3 GenAI-assisted,Open-source or collaborative development,40,274,0.145985401459854
+A3,A3 GenAI-assisted,General software engineering without a specific context,60,274,0.21897810218978103
+A4,A4 Hybrid (selected combination),"Prototype, MVP, or proof of concept",147,305,0.4819672131147541
+A4,A4 Hybrid (selected combination),Internal business application or workflow,147,305,0.4819672131147541
+A4,A4 Hybrid (selected combination),Enterprise system,73,305,0.23934426229508196
+A4,A4 Hybrid (selected combination),Critical or safety-sensitive system,13,305,0.04262295081967213
+A4,A4 Hybrid (selected combination),Security-sensitive or regulated system,50,305,0.16393442622950818
+A4,A4 Hybrid (selected combination),Web or mobile application,99,305,0.32459016393442625
+A4,A4 Hybrid (selected combination),Data-driven or AI-based application,78,305,0.25573770491803277
+A4,A4 Hybrid (selected combination),Educational or training context,52,305,0.17049180327868851
+A4,A4 Hybrid (selected combination),Workflow automation or dashboard,94,305,0.3081967213114754
+A4,A4 Hybrid (selected combination),Legacy-system modernisation,79,305,0.25901639344262295
+A4,A4 Hybrid (selected combination),Open-source or collaborative development,33,305,0.10819672131147541
+A4,A4 Hybrid (selected combination),General software engineering without a specific context,67,305,0.21967213114754097

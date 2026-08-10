@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.tmp/
+sms-results/logs/
+
+# Local archives or temporary staging folders.
+*.zip

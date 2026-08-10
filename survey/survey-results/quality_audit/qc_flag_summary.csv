@@ -1,0 +1,19 @@
+﻿flag_column,flagged_rows,flagged_share,flag_total_or_nonempty
+Attention checks failed,16,0.0402,18.0
+Failed-check detail,16,0.0402,16.0
+Exclusive-option contradictions,7,0.0176,7.0
+Comparison eligibility violations,1,0.0025,1.0
+Direct-comparison content violations,3,0.0075,3.0
+Hybrid-combination consistency violations,0,0.0,0.0
+Hybrid reference/contribution scope violations,0,0.0,0.0
+Validation frequency/practices contradictions,17,0.0427,17.0
+Recommendation scope warnings,1,0.0025,1.0
+Hybrid base-approach scope warnings,7,0.0176,7.0
+Duration/maturity plausibility warnings,30,0.0754,30.0
+Governance/policy plausibility warnings,5,0.0126,5.0
+Profile/involvement plausibility warnings,1,0.0025,1.0
+Excessive unable-to-assess warnings,0,0.0,0.0
+Suspicious response-pattern flags,25,0.0628,25.0
+Hard flag families,24,0.0603,28.0
+Soft/scope flag families,38,0.0955,44.0
+Pattern flag families,25,0.0628,25.0

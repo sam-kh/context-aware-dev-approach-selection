@@ -1,0 +1,6 @@
+mapping_scope,alignment_status,reporting_treatment,inventory_rows,observed_rows
+article_reporting_dimension,article_reporting_only,Use for descriptive survey reporting; do not treat as an extracted SMS category.,28,20
+exact_sms,sms_aligned,Use for SMS-survey convergence/divergence analysis.,211,137
+near_sms,sms_near_match,Use as qualified near-SMS evidence; interpret the mapping boundary explicitly.,64,14
+not_mapped,not_mapped_or_excluded,Exclude from normalized counts; retain only for traceability of survey options.,22,12
+survey_specific,survey_practice_specific,Retain as a practice-side category and candidate practice-driven gap.,28,20

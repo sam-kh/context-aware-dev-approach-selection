@@ -1,0 +1,6 @@
+﻿scenario_id,scenario_label,scenario_n_responses,n_direct_cases,direct_case_share_of_scenario,n_direct_winner_cells,top_direct_winner_overall,top_direct_winner_share,n_context_recommendation_cells,top_context_strategy_overall,top_context_strategy_share
+S0_primary_strict,Primary retained by QC,352,186,0.5284090909090909,2604,A1 Traditional,0.4327956989247312,2232,Primarily A1 Traditional,0.34274193548387094
+S1_retain_exact_only,Retain exact only,289,162,0.5605536332179931,2268,A1 Traditional,0.42901234567901236,1944,Primarily A1 Traditional,0.3436213991769547
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,183,0.5273775216138329,2562,A1 Traditional,0.43208430913348944,2196,Primarily A1 Traditional,0.3406193078324226
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,203,0.5413333333333333,2842,A1 Traditional,0.4296270232230823,2436,Primarily A1 Traditional,0.33825944170771755
+S4_all_responses_stress_test,All responses stress test,398,205,0.5150753768844221,2870,A1 Traditional,0.42822299651567947,2460,Primarily A1 Traditional,0.3382113821138211

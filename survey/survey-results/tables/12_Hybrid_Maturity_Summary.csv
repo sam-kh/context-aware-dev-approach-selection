@@ -1,0 +1,27 @@
+﻿combination,category,n,denominator,share
+H1: Traditional development + GenAI,Pilot with a limited group,69,234,0.2948717948717949
+H1: Traditional development + GenAI,Limited use in production,58,234,0.24786324786324787
+H1: Traditional development + GenAI,Learning or demonstration only,42,234,0.1794871794871795
+H1: Traditional development + GenAI,Prototype or proof of concept,42,234,0.1794871794871795
+H1: Traditional development + GenAI,Regular use in production,17,234,0.07264957264957266
+H1: Traditional development + GenAI,Unable to determine,4,234,0.017094017094017096
+H1: Traditional development + GenAI,Production use for more than one year,2,234,0.008547008547008548
+H2: Traditional development + LCNC,Pilot with a limited group,55,184,0.29891304347826086
+H2: Traditional development + LCNC,Prototype or proof of concept,44,184,0.2391304347826087
+H2: Traditional development + LCNC,Limited use in production,42,184,0.22826086956521738
+H2: Traditional development + LCNC,Learning or demonstration only,36,184,0.1956521739130435
+H2: Traditional development + LCNC,Regular use in production,4,184,0.021739130434782608
+H2: Traditional development + LCNC,Unable to determine,3,184,0.016304347826086956
+H3: LCNC + GenAI,Prototype or proof of concept,47,159,0.29559748427672955
+H3: LCNC + GenAI,Pilot with a limited group,42,159,0.2641509433962264
+H3: LCNC + GenAI,Limited use in production,32,159,0.20125786163522014
+H3: LCNC + GenAI,Learning or demonstration only,30,159,0.18867924528301888
+H3: LCNC + GenAI,Regular use in production,6,159,0.03773584905660377
+H3: LCNC + GenAI,Production use for more than one year,1,159,0.006289308176100629
+H3: LCNC + GenAI,Unable to determine,1,159,0.006289308176100629
+H4: Traditional development + LCNC + GenAI,Pilot with a limited group,46,138,0.3333333333333333
+H4: Traditional development + LCNC + GenAI,Learning or demonstration only,33,138,0.2391304347826087
+H4: Traditional development + LCNC + GenAI,Prototype or proof of concept,27,138,0.1956521739130435
+H4: Traditional development + LCNC + GenAI,Limited use in production,27,138,0.1956521739130435
+H4: Traditional development + LCNC + GenAI,Regular use in production,3,138,0.021739130434782608
+H4: Traditional development + LCNC + GenAI,Unable to determine,2,138,0.014492753623188406

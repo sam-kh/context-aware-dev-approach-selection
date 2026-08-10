@@ -1,0 +1,72 @@
+﻿approach,approach_label,category,n,n_eligible,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+A1,A1 Traditional,Faster delivery,32,304,304,0,304,0,0.10526315789473684,0.10526315789473684,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Improved productivity,30,304,304,0,304,0,0.09868421052631579,0.09868421052631579,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Better quality or correctness,47,304,304,0,304,0,0.15460526315789475,0.15460526315789475,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Lower development or maintenance cost,14,304,304,0,304,0,0.046052631578947366,0.046052631578947366,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Available team skills,44,304,304,0,304,0,0.14473684210526316,0.14473684210526316,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Easier learning or accessibility,14,304,304,0,304,0,0.046052631578947366,0.046052631578947366,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Greater flexibility or customisation,42,304,304,0,304,0,0.13815789473684212,0.13815789473684212,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Better integration with existing systems,73,304,304,0,304,0,0.24013157894736842,0.24013157894736842,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Performance or scalability requirements,55,304,304,0,304,0,0.18092105263157895,0.18092105263157895,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Security or compliance requirements,93,304,304,0,304,0,0.3059210526315789,0.3059210526315789,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Maximum technical control,94,304,304,0,304,0,0.3092105263157895,0.3092105263157895,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Long-term maintainability and ownership,116,304,304,0,304,0,0.3815789473684211,0.3815789473684211,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Organisational strategy or innovation,24,304,304,0,304,0,0.07894736842105263,0.07894736842105263,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Client or user requirements,31,304,304,0,304,0,0.10197368421052631,0.10197368421052631,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Prototyping before production,28,304,304,0,304,0,0.09210526315789473,0.09210526315789473,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,The approach was imposed by the organisation or project,29,304,304,0,304,0,0.09539473684210527,0.09539473684210527,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Other,0,304,304,0,304,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Faster delivery,48,214,214,0,214,0,0.22429906542056074,0.22429906542056074,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Improved productivity,40,214,214,0,214,0,0.18691588785046728,0.18691588785046728,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Better quality or correctness,13,214,214,0,214,0,0.06074766355140187,0.06074766355140187,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Lower development or maintenance cost,42,214,214,0,214,0,0.19626168224299065,0.19626168224299065,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Available team skills,35,214,214,0,214,0,0.16355140186915887,0.16355140186915887,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Easier learning or accessibility,42,214,214,0,214,0,0.19626168224299065,0.19626168224299065,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Greater flexibility or customisation,9,214,214,0,214,0,0.04205607476635514,0.04205607476635514,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Better integration with existing systems,37,214,214,0,214,0,0.17289719626168223,0.17289719626168223,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Performance or scalability requirements,3,214,214,0,214,0,0.014018691588785047,0.014018691588785047,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Security or compliance requirements,21,214,214,0,214,0,0.09813084112149532,0.09813084112149532,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Maximum technical control,9,214,214,0,214,0,0.04205607476635514,0.04205607476635514,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Long-term maintainability and ownership,19,214,214,0,214,0,0.08878504672897196,0.08878504672897196,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Organisational strategy or innovation,27,214,214,0,214,0,0.1261682242990654,0.1261682242990654,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Client or user requirements,22,214,214,0,214,0,0.102803738317757,0.102803738317757,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Prototyping before production,64,214,214,0,214,0,0.29906542056074764,0.29906542056074764,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,The approach was imposed by the organisation or project,34,214,214,0,214,0,0.1588785046728972,0.1588785046728972,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Other,0,214,214,0,214,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Business-user participation,5,214,214,0,214,0,0.02336448598130841,0.02336448598130841,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Faster delivery,59,274,274,0,274,0,0.21532846715328466,0.21532846715328466,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Improved productivity,103,274,274,0,274,0,0.3759124087591241,0.3759124087591241,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Better quality or correctness,28,274,274,0,274,0,0.10218978102189781,0.10218978102189781,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Lower development or maintenance cost,17,274,274,0,274,0,0.06204379562043796,0.06204379562043796,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Available team skills,35,274,274,0,274,0,0.12773722627737227,0.12773722627737227,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Easier learning or accessibility,51,274,274,0,274,0,0.18613138686131386,0.18613138686131386,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Greater flexibility or customisation,9,274,274,0,274,0,0.032846715328467155,0.032846715328467155,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Better integration with existing systems,31,274,274,0,274,0,0.11313868613138686,0.11313868613138686,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Performance or scalability requirements,18,274,274,0,274,0,0.06569343065693431,0.06569343065693431,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Security or compliance requirements,23,274,274,0,274,0,0.08394160583941605,0.08394160583941605,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Maximum technical control,6,274,274,0,274,0,0.021897810218978103,0.021897810218978103,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Long-term maintainability and ownership,29,274,274,0,274,0,0.10583941605839416,0.10583941605839416,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Organisational strategy or innovation,40,274,274,0,274,0,0.145985401459854,0.145985401459854,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Client or user requirements,23,274,274,0,274,0,0.08394160583941605,0.08394160583941605,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Prototyping before production,83,274,274,0,274,0,0.3029197080291971,0.3029197080291971,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,The approach was imposed by the organisation or project,25,274,274,0,274,0,0.09124087591240876,0.09124087591240876,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Other,0,274,274,0,274,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Faster delivery,77,305,305,0,305,0,0.25245901639344265,0.25245901639344265,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Improved productivity,112,305,305,0,305,0,0.36721311475409835,0.36721311475409835,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Better quality or correctness,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Lower development or maintenance cost,39,305,305,0,305,0,0.12786885245901639,0.12786885245901639,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Available team skills,56,305,305,0,305,0,0.18360655737704917,0.18360655737704917,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Easier learning or accessibility,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Greater flexibility or customisation,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Better integration with existing systems,83,305,305,0,305,0,0.2721311475409836,0.2721311475409836,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Performance or scalability requirements,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Security or compliance requirements,69,305,305,0,305,0,0.2262295081967213,0.2262295081967213,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Maximum technical control,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Long-term maintainability and ownership,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Organisational strategy or innovation,58,305,305,0,305,0,0.1901639344262295,0.1901639344262295,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Client or user requirements,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Prototyping before production,95,305,305,0,305,0,0.3114754098360656,0.3114754098360656,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),The approach was imposed by the organisation or project,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Other,0,305,305,0,305,0,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Business-user participation,36,305,305,0,305,0,0.1180327868852459,0.1180327868852459,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Need for technical control,66,305,305,0,305,0,0.21639344262295082,0.21639344262295082,n_answered for share_of_answering; n_eligible for share_of_eligible

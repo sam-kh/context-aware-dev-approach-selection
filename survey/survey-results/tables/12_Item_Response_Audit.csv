@@ -1,0 +1,292 @@
+﻿question_id,item_type,item,n_eligible,n_reached_proxy,reach_basis,n_answered,n_missing,n_substantive,n_uncertain,n_not_applicable,n_scored,answer_rate_of_eligible,substantive_rate_of_eligible,percentage_denominator,scoring_basis
+Q01,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q02,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q03,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q04,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q05,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q06,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q07,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q08,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q09,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q10,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q11,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,301,3,0,,1.0,0.9901315789473685,n_eligible,not_applicable_to_item_type
+Q12,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,304,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q13,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,293,11,0,,1.0,0.9638157894736842,n_eligible,not_applicable_to_item_type
+Q14,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,300,4,0,,1.0,0.9868421052631579,n_eligible,not_applicable_to_item_type
+Q15,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,304,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q16,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,304,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q17,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,304,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q18,grid_row,Productivity,304,304,questionnaire_routing_eligibility_proxy,304,0,273,31,0,273.0,1.0,0.8980263157894737,n_eligible,rating_map
+Q18,grid_row,Development speed,304,304,questionnaire_routing_eligibility_proxy,304,0,274,30,0,274.0,1.0,0.9013157894736842,n_eligible,rating_map
+Q18,grid_row,Automation capability,304,304,questionnaire_routing_eligibility_proxy,304,0,263,41,0,263.0,1.0,0.8651315789473685,n_eligible,rating_map
+Q18,grid_row,Output quality,304,304,questionnaire_routing_eligibility_proxy,304,0,284,20,0,284.0,1.0,0.9342105263157895,n_eligible,rating_map
+Q18,grid_row,Correctness,304,304,questionnaire_routing_eligibility_proxy,304,0,278,26,0,278.0,1.0,0.9144736842105263,n_eligible,rating_map
+Q18,grid_row,Reliability,304,304,questionnaire_routing_eligibility_proxy,304,0,277,27,0,277.0,1.0,0.9111842105263158,n_eligible,rating_map
+Q18,grid_row,Maintainability,304,304,questionnaire_routing_eligibility_proxy,304,0,285,19,0,285.0,1.0,0.9375,n_eligible,rating_map
+Q18,grid_row,Scalability,304,304,questionnaire_routing_eligibility_proxy,304,0,282,22,0,282.0,1.0,0.9276315789473685,n_eligible,rating_map
+Q18,grid_row,Technical performance,304,304,questionnaire_routing_eligibility_proxy,304,0,286,18,0,286.0,1.0,0.9407894736842105,n_eligible,rating_map
+Q18,grid_row,Security,304,304,questionnaire_routing_eligibility_proxy,304,0,286,18,0,286.0,1.0,0.9407894736842105,n_eligible,rating_map
+Q18,grid_row,Integration with existing systems,304,304,questionnaire_routing_eligibility_proxy,304,0,289,15,0,289.0,1.0,0.9506578947368421,n_eligible,rating_map
+Q18,grid_row,Flexibility and customisation,304,304,questionnaire_routing_eligibility_proxy,304,0,289,15,0,289.0,1.0,0.9506578947368421,n_eligible,rating_map
+Q18,grid_row,"Attention check: for data-quality purposes, select ""Good"" for this row.",304,304,questionnaire_routing_eligibility_proxy,304,0,304,0,0,,1.0,1.0,n_eligible,attention_check_not_scored
+Q19,grid_row,Cost efficiency,304,304,questionnaire_routing_eligibility_proxy,304,0,283,21,0,283.0,1.0,0.930921052631579,n_eligible,rating_map
+Q19,grid_row,Accessibility for intended users,304,304,questionnaire_routing_eligibility_proxy,304,0,276,28,0,276.0,1.0,0.9078947368421053,n_eligible,rating_map
+Q19,grid_row,Fit with available team skills,304,304,questionnaire_routing_eligibility_proxy,304,0,277,27,0,277.0,1.0,0.9111842105263158,n_eligible,rating_map
+Q19,grid_row,Fit with organisational processes,304,304,questionnaire_routing_eligibility_proxy,304,0,281,23,0,281.0,1.0,0.9243421052631579,n_eligible,rating_map
+Q19,grid_row,Long-term ownership and control,304,304,questionnaire_routing_eligibility_proxy,304,0,289,15,0,289.0,1.0,0.9506578947368421,n_eligible,rating_map
+Q19,grid_row,Compliance with organisational requirements,304,304,questionnaire_routing_eligibility_proxy,304,0,292,12,0,292.0,1.0,0.9605263157894737,n_eligible,rating_map
+Q19,grid_row,Trust in the produced software artefacts,304,304,questionnaire_routing_eligibility_proxy,304,0,290,14,0,290.0,1.0,0.9539473684210527,n_eligible,rating_map
+Q19,grid_row,Support for learning and skill development,304,304,questionnaire_routing_eligibility_proxy,304,0,275,29,0,275.0,1.0,0.9046052631578947,n_eligible,rating_map
+Q19,grid_row,Collaboration between technical and non-technical roles,304,304,questionnaire_routing_eligibility_proxy,304,0,265,39,0,265.0,1.0,0.8717105263157895,n_eligible,rating_map
+Q19,grid_row,Developer or user satisfaction,304,304,questionnaire_routing_eligibility_proxy,304,0,279,25,0,279.0,1.0,0.9177631578947368,n_eligible,rating_map
+Q20,grid_row,Human review and supervision,304,304,questionnaire_routing_eligibility_proxy,304,0,289,15,0,289.0,1.0,0.9506578947368421,n_eligible,requirement_map
+Q20,grid_row,Formal governance and approval,304,304,questionnaire_routing_eligibility_proxy,304,0,283,21,0,283.0,1.0,0.930921052631579,n_eligible,requirement_map
+Q20,grid_row,Security and privacy controls,304,304,questionnaire_routing_eligibility_proxy,304,0,290,14,0,290.0,1.0,0.9539473684210527,n_eligible,requirement_map
+Q20,grid_row,Specialised training,304,304,questionnaire_routing_eligibility_proxy,304,0,287,17,0,287.0,1.0,0.944078947368421,n_eligible,requirement_map
+Q20,grid_row,Additional testing and validation,304,304,questionnaire_routing_eligibility_proxy,304,0,291,13,0,291.0,1.0,0.9572368421052632,n_eligible,requirement_map
+Q21,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,281,20,3,281.0,1.0,0.9243421052631579,n_eligible,validation_frequency_map
+Q22,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,290,14,0,290.0,1.0,0.9539473684210527,n_eligible,validation_practice_derived_score
+Q23,scalar,Overall item,304,304,questionnaire_routing_eligibility_proxy,304,0,304,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q24,scalar,Overall item,48,48,questionnaire_routing_eligibility_proxy,48,0,48,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q25,scalar,Overall item,48,48,questionnaire_routing_eligibility_proxy,48,0,37,11,0,,1.0,0.7708333333333334,n_eligible,not_applicable_to_item_type
+Q26,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q27,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,210,4,0,,1.0,0.9813084112149533,n_eligible,not_applicable_to_item_type
+Q28,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q29,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,202,12,0,,1.0,0.9439252336448598,n_eligible,not_applicable_to_item_type
+Q30,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,212,2,0,,1.0,0.9906542056074766,n_eligible,not_applicable_to_item_type
+Q31,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q32,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q33,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q34,grid_row,Productivity,214,214,questionnaire_routing_eligibility_proxy,214,0,195,19,0,195.0,1.0,0.9112149532710281,n_eligible,rating_map
+Q34,grid_row,Development speed,214,214,questionnaire_routing_eligibility_proxy,214,0,199,15,0,199.0,1.0,0.9299065420560748,n_eligible,rating_map
+Q34,grid_row,Automation capability,214,214,questionnaire_routing_eligibility_proxy,214,0,192,22,0,192.0,1.0,0.897196261682243,n_eligible,rating_map
+Q34,grid_row,Output quality,214,214,questionnaire_routing_eligibility_proxy,214,0,188,26,0,188.0,1.0,0.8785046728971962,n_eligible,rating_map
+Q34,grid_row,Correctness,214,214,questionnaire_routing_eligibility_proxy,214,0,195,19,0,195.0,1.0,0.9112149532710281,n_eligible,rating_map
+Q34,grid_row,Reliability,214,214,questionnaire_routing_eligibility_proxy,214,0,194,20,0,194.0,1.0,0.9065420560747663,n_eligible,rating_map
+Q34,grid_row,Maintainability,214,214,questionnaire_routing_eligibility_proxy,214,0,185,29,0,185.0,1.0,0.8644859813084113,n_eligible,rating_map
+Q34,grid_row,Scalability,214,214,questionnaire_routing_eligibility_proxy,214,0,185,29,0,185.0,1.0,0.8644859813084113,n_eligible,rating_map
+Q34,grid_row,Technical performance,214,214,questionnaire_routing_eligibility_proxy,214,0,183,31,0,183.0,1.0,0.8551401869158879,n_eligible,rating_map
+Q34,grid_row,Security,214,214,questionnaire_routing_eligibility_proxy,214,0,179,35,0,179.0,1.0,0.8364485981308412,n_eligible,rating_map
+Q34,grid_row,Integration with existing systems,214,214,questionnaire_routing_eligibility_proxy,214,0,172,42,0,172.0,1.0,0.8037383177570093,n_eligible,rating_map
+Q34,grid_row,Flexibility and customisation,214,214,questionnaire_routing_eligibility_proxy,214,0,180,34,0,180.0,1.0,0.8411214953271028,n_eligible,rating_map
+Q35,grid_row,Cost efficiency,214,214,questionnaire_routing_eligibility_proxy,214,0,190,24,0,190.0,1.0,0.8878504672897196,n_eligible,rating_map
+Q35,grid_row,Accessibility for intended users,214,214,questionnaire_routing_eligibility_proxy,214,0,195,19,0,195.0,1.0,0.9112149532710281,n_eligible,rating_map
+Q35,grid_row,Fit with available team skills,214,214,questionnaire_routing_eligibility_proxy,214,0,203,11,0,203.0,1.0,0.9485981308411215,n_eligible,rating_map
+Q35,grid_row,Fit with organisational processes,214,214,questionnaire_routing_eligibility_proxy,214,0,195,19,0,195.0,1.0,0.9112149532710281,n_eligible,rating_map
+Q35,grid_row,Long-term ownership and control,214,214,questionnaire_routing_eligibility_proxy,214,0,188,26,0,188.0,1.0,0.8785046728971962,n_eligible,rating_map
+Q35,grid_row,Compliance with organisational requirements,214,214,questionnaire_routing_eligibility_proxy,214,0,186,28,0,186.0,1.0,0.8691588785046729,n_eligible,rating_map
+Q35,grid_row,Trust in the produced software artefacts,214,214,questionnaire_routing_eligibility_proxy,214,0,185,29,0,185.0,1.0,0.8644859813084113,n_eligible,rating_map
+Q35,grid_row,Support for learning and skill development,214,214,questionnaire_routing_eligibility_proxy,214,0,188,26,0,188.0,1.0,0.8785046728971962,n_eligible,rating_map
+Q35,grid_row,Collaboration between technical and non-technical roles,214,214,questionnaire_routing_eligibility_proxy,214,0,194,20,0,194.0,1.0,0.9065420560747663,n_eligible,rating_map
+Q35,grid_row,Developer or user satisfaction,214,214,questionnaire_routing_eligibility_proxy,214,0,188,26,0,188.0,1.0,0.8785046728971962,n_eligible,rating_map
+Q35,grid_row,"Attention check: for data-quality purposes, select ""Acceptable"" for this row.",214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,attention_check_not_scored
+Q36,grid_row,Human review and supervision,214,214,questionnaire_routing_eligibility_proxy,214,0,193,21,0,193.0,1.0,0.9018691588785047,n_eligible,requirement_map
+Q36,grid_row,Formal governance and approval,214,214,questionnaire_routing_eligibility_proxy,214,0,192,22,0,192.0,1.0,0.897196261682243,n_eligible,requirement_map
+Q36,grid_row,Security and privacy controls,214,214,questionnaire_routing_eligibility_proxy,214,0,197,17,0,197.0,1.0,0.9205607476635514,n_eligible,requirement_map
+Q36,grid_row,Specialised training,214,214,questionnaire_routing_eligibility_proxy,214,0,191,23,0,191.0,1.0,0.8925233644859814,n_eligible,requirement_map
+Q36,grid_row,Additional testing and validation,214,214,questionnaire_routing_eligibility_proxy,214,0,197,17,0,197.0,1.0,0.9205607476635514,n_eligible,requirement_map
+Q37,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,172,35,7,172.0,1.0,0.8037383177570093,n_eligible,validation_frequency_map
+Q38,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,190,24,0,190.0,1.0,0.8878504672897196,n_eligible,validation_practice_derived_score
+Q39,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q40,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q41,scalar,Overall item,214,214,questionnaire_routing_eligibility_proxy,214,0,214,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q42,scalar,Overall item,138,138,questionnaire_routing_eligibility_proxy,138,0,138,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q43,scalar,Overall item,138,138,questionnaire_routing_eligibility_proxy,138,0,115,23,0,,1.0,0.8333333333333334,n_eligible,not_applicable_to_item_type
+Q44,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q45,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,266,8,0,,1.0,0.9708029197080292,n_eligible,not_applicable_to_item_type
+Q46,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,274,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q47,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,267,7,0,,1.0,0.9744525547445255,n_eligible,not_applicable_to_item_type
+Q48,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,269,5,0,,1.0,0.9817518248175182,n_eligible,not_applicable_to_item_type
+Q49,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,274,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q50,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,274,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q51,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,274,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q52,grid_row,Productivity,274,274,questionnaire_routing_eligibility_proxy,274,0,251,23,0,251.0,1.0,0.916058394160584,n_eligible,rating_map
+Q52,grid_row,Development speed,274,274,questionnaire_routing_eligibility_proxy,274,0,255,19,0,255.0,1.0,0.9306569343065694,n_eligible,rating_map
+Q52,grid_row,Automation capability,274,274,questionnaire_routing_eligibility_proxy,274,0,261,13,0,261.0,1.0,0.9525547445255474,n_eligible,rating_map
+Q52,grid_row,Output quality,274,274,questionnaire_routing_eligibility_proxy,274,0,239,35,0,239.0,1.0,0.8722627737226277,n_eligible,rating_map
+Q52,grid_row,Correctness,274,274,questionnaire_routing_eligibility_proxy,274,0,248,26,0,248.0,1.0,0.9051094890510949,n_eligible,rating_map
+Q52,grid_row,Reliability,274,274,questionnaire_routing_eligibility_proxy,274,0,239,35,0,239.0,1.0,0.8722627737226277,n_eligible,rating_map
+Q52,grid_row,Maintainability,274,274,questionnaire_routing_eligibility_proxy,274,0,240,34,0,240.0,1.0,0.8759124087591241,n_eligible,rating_map
+Q52,grid_row,Scalability,274,274,questionnaire_routing_eligibility_proxy,274,0,255,19,0,255.0,1.0,0.9306569343065694,n_eligible,rating_map
+Q52,grid_row,Technical performance,274,274,questionnaire_routing_eligibility_proxy,274,0,234,40,0,234.0,1.0,0.8540145985401459,n_eligible,rating_map
+Q52,grid_row,Security,274,274,questionnaire_routing_eligibility_proxy,274,0,252,22,0,252.0,1.0,0.9197080291970803,n_eligible,rating_map
+Q52,grid_row,Integration with existing systems,274,274,questionnaire_routing_eligibility_proxy,274,0,252,22,0,252.0,1.0,0.9197080291970803,n_eligible,rating_map
+Q52,grid_row,Flexibility and customisation,274,274,questionnaire_routing_eligibility_proxy,274,0,253,21,0,253.0,1.0,0.9233576642335767,n_eligible,rating_map
+Q53,grid_row,Cost efficiency,274,274,questionnaire_routing_eligibility_proxy,274,0,253,21,0,253.0,1.0,0.9233576642335767,n_eligible,rating_map
+Q53,grid_row,Accessibility for intended users,274,274,questionnaire_routing_eligibility_proxy,274,0,250,24,0,250.0,1.0,0.9124087591240876,n_eligible,rating_map
+Q53,grid_row,Fit with available team skills,274,274,questionnaire_routing_eligibility_proxy,274,0,242,32,0,242.0,1.0,0.8832116788321168,n_eligible,rating_map
+Q53,grid_row,Fit with organisational processes,274,274,questionnaire_routing_eligibility_proxy,274,0,246,28,0,246.0,1.0,0.8978102189781022,n_eligible,rating_map
+Q53,grid_row,Long-term ownership and control,274,274,questionnaire_routing_eligibility_proxy,274,0,242,32,0,242.0,1.0,0.8832116788321168,n_eligible,rating_map
+Q53,grid_row,Compliance with organisational requirements,274,274,questionnaire_routing_eligibility_proxy,274,0,241,33,0,241.0,1.0,0.8795620437956204,n_eligible,rating_map
+Q53,grid_row,Trust in the produced software artefacts,274,274,questionnaire_routing_eligibility_proxy,274,0,241,33,0,241.0,1.0,0.8795620437956204,n_eligible,rating_map
+Q53,grid_row,Support for learning and skill development,274,274,questionnaire_routing_eligibility_proxy,274,0,253,21,0,253.0,1.0,0.9233576642335767,n_eligible,rating_map
+Q53,grid_row,Collaboration between technical and non-technical roles,274,274,questionnaire_routing_eligibility_proxy,274,0,250,24,0,250.0,1.0,0.9124087591240876,n_eligible,rating_map
+Q53,grid_row,Developer or user satisfaction,274,274,questionnaire_routing_eligibility_proxy,274,0,254,20,0,254.0,1.0,0.927007299270073,n_eligible,rating_map
+Q54,grid_row,Human review and supervision,274,274,questionnaire_routing_eligibility_proxy,274,0,261,13,0,261.0,1.0,0.9525547445255474,n_eligible,requirement_map
+Q54,grid_row,Formal governance and approval,274,274,questionnaire_routing_eligibility_proxy,274,0,259,15,0,259.0,1.0,0.9452554744525548,n_eligible,requirement_map
+Q54,grid_row,Security and privacy controls,274,274,questionnaire_routing_eligibility_proxy,274,0,256,18,0,256.0,1.0,0.9343065693430657,n_eligible,requirement_map
+Q54,grid_row,Specialised training,274,274,questionnaire_routing_eligibility_proxy,274,0,246,28,0,246.0,1.0,0.8978102189781022,n_eligible,requirement_map
+Q54,grid_row,Additional testing and validation,274,274,questionnaire_routing_eligibility_proxy,274,0,256,18,0,256.0,1.0,0.9343065693430657,n_eligible,requirement_map
+Q55,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,274,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q56,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,240,28,6,240.0,1.0,0.8759124087591241,n_eligible,validation_frequency_map
+Q57,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,250,24,0,250.0,1.0,0.9124087591240876,n_eligible,validation_practice_derived_score
+Q58,scalar,Overall item,274,274,questionnaire_routing_eligibility_proxy,274,0,274,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q59,grid_row,GenAI improves developer productivity.,274,274,questionnaire_routing_eligibility_proxy,274,0,253,21,0,,1.0,0.9233576642335767,n_eligible,not_applicable_to_item_type
+Q59,grid_row,GenAI increases the need for verification.,274,274,questionnaire_routing_eligibility_proxy,274,0,257,17,0,,1.0,0.9379562043795621,n_eligible,not_applicable_to_item_type
+Q59,grid_row,GenAI outputs require human supervision.,274,274,questionnaire_routing_eligibility_proxy,274,0,255,19,0,,1.0,0.9306569343065694,n_eligible,not_applicable_to_item_type
+Q59,grid_row,GenAI can support learning and skill development.,274,274,questionnaire_routing_eligibility_proxy,274,0,254,20,0,,1.0,0.927007299270073,n_eligible,not_applicable_to_item_type
+Q59,grid_row,Frequent GenAI use may reduce independent problem-solving.,274,274,questionnaire_routing_eligibility_proxy,274,0,236,38,0,,1.0,0.8613138686131386,n_eligible,not_applicable_to_item_type
+Q59,grid_row,GenAI is more useful as an assistant than as a full developer replacement.,274,274,questionnaire_routing_eligibility_proxy,274,0,260,14,0,,1.0,0.948905109489051,n_eligible,not_applicable_to_item_type
+Q59,grid_row,GenAI can replace software developers in most professional software-development tasks.,274,274,questionnaire_routing_eligibility_proxy,274,0,252,22,0,,1.0,0.9197080291970803,n_eligible,not_applicable_to_item_type
+Q59,grid_row,"Attention check: for data-quality purposes, select ""Unable to assess"" for this row.",274,274,questionnaire_routing_eligibility_proxy,274,0,4,270,0,,1.0,0.014598540145985401,n_eligible,attention_check_not_scored
+Q60,scalar,Overall item,78,78,questionnaire_routing_eligibility_proxy,78,0,78,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q61,scalar,Overall item,78,78,questionnaire_routing_eligibility_proxy,78,0,66,12,0,,1.0,0.8461538461538461,n_eligible,not_applicable_to_item_type
+Q62,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q63,grid_row,H1: Traditional development + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,234,0,71,,1.0,0.7672131147540984,n_eligible,not_applicable_to_item_type
+Q63,grid_row,H2: Traditional development + LCNC,305,305,questionnaire_routing_eligibility_proxy,305,0,184,0,121,,1.0,0.6032786885245902,n_eligible,not_applicable_to_item_type
+Q63,grid_row,H3: LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,159,0,146,,1.0,0.521311475409836,n_eligible,not_applicable_to_item_type
+Q63,grid_row,H4: Traditional development + LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,138,0,167,,1.0,0.4524590163934426,n_eligible,not_applicable_to_item_type
+Q64,grid_row,H1: Traditional development + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,225,9,71,,1.0,0.7377049180327869,n_eligible,not_applicable_to_item_type
+Q64,grid_row,H2: Traditional development + LCNC,305,305,questionnaire_routing_eligibility_proxy,305,0,178,6,121,,1.0,0.5836065573770491,n_eligible,not_applicable_to_item_type
+Q64,grid_row,H3: LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,157,2,146,,1.0,0.5147540983606558,n_eligible,not_applicable_to_item_type
+Q64,grid_row,H4: Traditional development + LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,135,3,167,,1.0,0.4426229508196721,n_eligible,not_applicable_to_item_type
+Q65,grid_row,H1: Traditional development + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,230,4,71,,1.0,0.7540983606557377,n_eligible,not_applicable_to_item_type
+Q65,grid_row,H2: Traditional development + LCNC,305,305,questionnaire_routing_eligibility_proxy,305,0,181,3,121,,1.0,0.5934426229508196,n_eligible,not_applicable_to_item_type
+Q65,grid_row,H3: LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,158,1,146,,1.0,0.5180327868852459,n_eligible,not_applicable_to_item_type
+Q65,grid_row,H4: Traditional development + LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,136,2,167,,1.0,0.4459016393442623,n_eligible,not_applicable_to_item_type
+Q66,grid_row,H1: Traditional development + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,234,0,71,,1.0,0.7672131147540984,n_eligible,not_applicable_to_item_type
+Q66,grid_row,H2: Traditional development + LCNC,305,305,questionnaire_routing_eligibility_proxy,305,0,184,0,121,,1.0,0.6032786885245902,n_eligible,not_applicable_to_item_type
+Q66,grid_row,H3: LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,159,0,146,,1.0,0.521311475409836,n_eligible,not_applicable_to_item_type
+Q66,grid_row,H4: Traditional development + LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,138,0,167,,1.0,0.4524590163934426,n_eligible,not_applicable_to_item_type
+Q67,grid_row,H1: Traditional development + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,234,0,71,,1.0,0.7672131147540984,n_eligible,not_applicable_to_item_type
+Q67,grid_row,H2: Traditional development + LCNC,305,305,questionnaire_routing_eligibility_proxy,305,0,184,0,121,,1.0,0.6032786885245902,n_eligible,not_applicable_to_item_type
+Q67,grid_row,H3: LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,159,0,146,,1.0,0.521311475409836,n_eligible,not_applicable_to_item_type
+Q67,grid_row,H4: Traditional development + LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,138,0,167,,1.0,0.4524590163934426,n_eligible,not_applicable_to_item_type
+Q68,grid_row,H1: Traditional development + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,234,0,71,,1.0,0.7672131147540984,n_eligible,not_applicable_to_item_type
+Q68,grid_row,H2: Traditional development + LCNC,305,305,questionnaire_routing_eligibility_proxy,305,0,184,0,121,,1.0,0.6032786885245902,n_eligible,not_applicable_to_item_type
+Q68,grid_row,H3: LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,159,0,146,,1.0,0.521311475409836,n_eligible,not_applicable_to_item_type
+Q68,grid_row,H4: Traditional development + LCNC + GenAI,305,305,questionnaire_routing_eligibility_proxy,305,0,138,0,167,,1.0,0.4524590163934426,n_eligible,not_applicable_to_item_type
+Q69,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,305,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q70,grid_row,Productivity,305,305,questionnaire_routing_eligibility_proxy,305,0,277,28,0,277.0,1.0,0.9081967213114754,n_eligible,rating_map
+Q70,grid_row,Development speed,305,305,questionnaire_routing_eligibility_proxy,305,0,275,30,0,275.0,1.0,0.9016393442622951,n_eligible,rating_map
+Q70,grid_row,Automation capability,305,305,questionnaire_routing_eligibility_proxy,305,0,277,28,0,277.0,1.0,0.9081967213114754,n_eligible,rating_map
+Q70,grid_row,Output quality,305,305,questionnaire_routing_eligibility_proxy,305,0,272,33,0,272.0,1.0,0.8918032786885246,n_eligible,rating_map
+Q70,grid_row,Correctness,305,305,questionnaire_routing_eligibility_proxy,305,0,280,25,0,280.0,1.0,0.9180327868852459,n_eligible,rating_map
+Q70,grid_row,Reliability,305,305,questionnaire_routing_eligibility_proxy,305,0,262,43,0,262.0,1.0,0.8590163934426229,n_eligible,rating_map
+Q70,grid_row,Maintainability,305,305,questionnaire_routing_eligibility_proxy,305,0,248,57,0,248.0,1.0,0.8131147540983606,n_eligible,rating_map
+Q70,grid_row,Scalability,305,305,questionnaire_routing_eligibility_proxy,305,0,267,38,0,267.0,1.0,0.8754098360655738,n_eligible,rating_map
+Q70,grid_row,Technical performance,305,305,questionnaire_routing_eligibility_proxy,305,0,274,31,0,274.0,1.0,0.898360655737705,n_eligible,rating_map
+Q70,grid_row,Security,305,305,questionnaire_routing_eligibility_proxy,305,0,255,50,0,255.0,1.0,0.8360655737704918,n_eligible,rating_map
+Q70,grid_row,Integration with existing systems,305,305,questionnaire_routing_eligibility_proxy,305,0,262,43,0,262.0,1.0,0.8590163934426229,n_eligible,rating_map
+Q70,grid_row,Flexibility and customisation,305,305,questionnaire_routing_eligibility_proxy,305,0,275,30,0,275.0,1.0,0.9016393442622951,n_eligible,rating_map
+Q71,grid_row,Cost efficiency,305,305,questionnaire_routing_eligibility_proxy,305,0,275,30,0,275.0,1.0,0.9016393442622951,n_eligible,rating_map
+Q71,grid_row,Accessibility for intended users,305,305,questionnaire_routing_eligibility_proxy,305,0,277,28,0,277.0,1.0,0.9081967213114754,n_eligible,rating_map
+Q71,grid_row,Fit with available team skills,305,305,questionnaire_routing_eligibility_proxy,305,0,284,21,0,284.0,1.0,0.9311475409836065,n_eligible,rating_map
+Q71,grid_row,Fit with organisational processes,305,305,questionnaire_routing_eligibility_proxy,305,0,268,37,0,268.0,1.0,0.8786885245901639,n_eligible,rating_map
+Q71,grid_row,Long-term ownership and control,305,305,questionnaire_routing_eligibility_proxy,305,0,275,30,0,275.0,1.0,0.9016393442622951,n_eligible,rating_map
+Q71,grid_row,Compliance with organisational requirements,305,305,questionnaire_routing_eligibility_proxy,305,0,271,34,0,271.0,1.0,0.8885245901639345,n_eligible,rating_map
+Q71,grid_row,Trust in the produced software artefacts,305,305,questionnaire_routing_eligibility_proxy,305,0,255,50,0,255.0,1.0,0.8360655737704918,n_eligible,rating_map
+Q71,grid_row,Support for learning and skill development,305,305,questionnaire_routing_eligibility_proxy,305,0,277,28,0,277.0,1.0,0.9081967213114754,n_eligible,rating_map
+Q71,grid_row,Collaboration between technical and non-technical roles,305,305,questionnaire_routing_eligibility_proxy,305,0,272,33,0,272.0,1.0,0.8918032786885246,n_eligible,rating_map
+Q71,grid_row,Developer or user satisfaction,305,305,questionnaire_routing_eligibility_proxy,305,0,277,28,0,277.0,1.0,0.9081967213114754,n_eligible,rating_map
+Q71,grid_row,"Attention check: for data-quality purposes, select ""Poor"" for this row.",305,305,questionnaire_routing_eligibility_proxy,305,0,305,0,0,,1.0,1.0,n_eligible,attention_check_not_scored
+Q72,grid_row,Human review and supervision,305,305,questionnaire_routing_eligibility_proxy,305,0,286,19,0,286.0,1.0,0.9377049180327869,n_eligible,requirement_map
+Q72,grid_row,Formal governance and approval,305,305,questionnaire_routing_eligibility_proxy,305,0,271,34,0,271.0,1.0,0.8885245901639345,n_eligible,requirement_map
+Q72,grid_row,Security and privacy controls,305,305,questionnaire_routing_eligibility_proxy,305,0,288,17,0,288.0,1.0,0.9442622950819672,n_eligible,requirement_map
+Q72,grid_row,Specialised training,305,305,questionnaire_routing_eligibility_proxy,305,0,280,25,0,280.0,1.0,0.9180327868852459,n_eligible,requirement_map
+Q72,grid_row,Additional testing and validation,305,305,questionnaire_routing_eligibility_proxy,305,0,288,17,0,288.0,1.0,0.9442622950819672,n_eligible,requirement_map
+Q73,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,239,44,22,239.0,1.0,0.7836065573770492,n_eligible,validation_frequency_map
+Q74,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,273,32,0,273.0,1.0,0.8950819672131147,n_eligible,validation_practice_derived_score
+Q75,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,305,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q76,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,305,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q77,grid_row,Quality of the final software,305,305,questionnaire_routing_eligibility_proxy,305,0,296,9,0,296.0,1.0,0.9704918032786886,n_eligible,responsibility_clarity_map
+Q77,grid_row,Security of the final software,305,305,questionnaire_routing_eligibility_proxy,305,0,293,12,0,293.0,1.0,0.9606557377049181,n_eligible,responsibility_clarity_map
+Q77,grid_row,Long-term maintenance of the final software,305,305,questionnaire_routing_eligibility_proxy,305,0,290,15,0,290.0,1.0,0.9508196721311475,n_eligible,responsibility_clarity_map
+Q78,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,305,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q79,scalar,Overall item,305,305,questionnaire_routing_eligibility_proxy,305,0,299,6,0,,1.0,0.980327868852459,n_eligible,not_applicable_to_item_type
+Q80,grid_row,Delivery speed,305,305,questionnaire_routing_eligibility_proxy,305,0,249,56,0,249.0,1.0,0.8163934426229508,n_eligible,hybrid_effect_map
+Q80,grid_row,Productivity,305,305,questionnaire_routing_eligibility_proxy,305,0,257,48,0,257.0,1.0,0.8426229508196721,n_eligible,hybrid_effect_map
+Q80,grid_row,Output quality and correctness,305,305,questionnaire_routing_eligibility_proxy,305,0,244,61,0,244.0,1.0,0.8,n_eligible,hybrid_effect_map
+Q80,grid_row,Maintainability,305,305,questionnaire_routing_eligibility_proxy,305,0,245,60,0,245.0,1.0,0.8032786885245902,n_eligible,hybrid_effect_map
+Q80,grid_row,Performance and scalability,305,305,questionnaire_routing_eligibility_proxy,305,0,257,48,0,257.0,1.0,0.8426229508196721,n_eligible,hybrid_effect_map
+Q80,grid_row,Security and compliance,305,305,questionnaire_routing_eligibility_proxy,305,0,247,58,0,247.0,1.0,0.8098360655737705,n_eligible,hybrid_effect_map
+Q80,grid_row,Integration capability,305,305,questionnaire_routing_eligibility_proxy,305,0,255,50,0,255.0,1.0,0.8360655737704918,n_eligible,hybrid_effect_map
+Q80,grid_row,Flexibility and customisation,305,305,questionnaire_routing_eligibility_proxy,305,0,255,50,0,255.0,1.0,0.8360655737704918,n_eligible,hybrid_effect_map
+Q80,grid_row,Cost efficiency,305,305,questionnaire_routing_eligibility_proxy,305,0,228,77,0,228.0,1.0,0.7475409836065574,n_eligible,hybrid_effect_map
+Q80,grid_row,Learning and collaboration,305,305,questionnaire_routing_eligibility_proxy,305,0,243,62,0,243.0,1.0,0.7967213114754098,n_eligible,hybrid_effect_map
+Q80,grid_row,Governance and control,305,305,questionnaire_routing_eligibility_proxy,305,0,242,63,0,242.0,1.0,0.7934426229508197,n_eligible,hybrid_effect_map
+Q81,grid_row,Faster delivery and productivity,305,305,questionnaire_routing_eligibility_proxy,305,0,282,23,0,,1.0,0.9245901639344263,n_eligible,not_applicable_to_item_type
+Q81,grid_row,Better quality and correctness,305,305,questionnaire_routing_eligibility_proxy,305,0,282,23,0,,1.0,0.9245901639344263,n_eligible,not_applicable_to_item_type
+Q81,grid_row,Better maintainability,305,305,questionnaire_routing_eligibility_proxy,305,0,292,13,0,,1.0,0.9573770491803278,n_eligible,not_applicable_to_item_type
+Q81,grid_row,Better security or compliance,305,305,questionnaire_routing_eligibility_proxy,305,0,281,24,0,,1.0,0.921311475409836,n_eligible,not_applicable_to_item_type
+Q81,grid_row,Better integration and flexibility,305,305,questionnaire_routing_eligibility_proxy,305,0,282,23,0,,1.0,0.9245901639344263,n_eligible,not_applicable_to_item_type
+Q81,grid_row,"Better accessibility, learning, or collaboration",305,305,questionnaire_routing_eligibility_proxy,305,0,289,16,0,,1.0,0.9475409836065574,n_eligible,not_applicable_to_item_type
+Q81,grid_row,Better governance or technical control,305,305,questionnaire_routing_eligibility_proxy,305,0,287,18,0,,1.0,0.940983606557377,n_eligible,not_applicable_to_item_type
+Q82,scalar,Overall item,47,47,questionnaire_routing_eligibility_proxy,47,0,47,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q83,scalar,Overall item,47,47,questionnaire_routing_eligibility_proxy,47,0,41,6,0,,1.0,0.8723404255319149,n_eligible,not_applicable_to_item_type
+Q84,scalar,Overall item,47,47,questionnaire_routing_eligibility_proxy,47,0,42,5,0,,1.0,0.8936170212765957,n_eligible,not_applicable_to_item_type
+Q85,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q86,scalar,Overall item,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Productivity,186,186,questionnaire_routing_eligibility_proxy,186,0,153,33,0,,1.0,0.8225806451612904,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Development speed,186,186,questionnaire_routing_eligibility_proxy,186,0,161,25,0,,1.0,0.8655913978494624,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Automation capability,186,186,questionnaire_routing_eligibility_proxy,186,0,168,18,0,,1.0,0.9032258064516129,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Output quality,186,186,questionnaire_routing_eligibility_proxy,186,0,138,48,0,,1.0,0.7419354838709677,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Correctness,186,186,questionnaire_routing_eligibility_proxy,186,0,161,25,0,,1.0,0.8655913978494624,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Reliability,186,186,questionnaire_routing_eligibility_proxy,186,0,157,29,0,,1.0,0.8440860215053764,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Maintainability,186,186,questionnaire_routing_eligibility_proxy,186,0,163,23,0,,1.0,0.8763440860215054,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Scalability,186,186,questionnaire_routing_eligibility_proxy,186,0,137,49,0,,1.0,0.7365591397849462,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Technical performance,186,186,questionnaire_routing_eligibility_proxy,186,0,145,41,0,,1.0,0.7795698924731183,n_eligible,not_applicable_to_item_type
+Q87,grid_row,Security,186,186,questionnaire_routing_eligibility_proxy,186,0,156,30,0,,1.0,0.8387096774193549,n_eligible,not_applicable_to_item_type
+Q88,grid_row,Integration with existing systems,186,186,questionnaire_routing_eligibility_proxy,186,0,155,31,0,,1.0,0.8333333333333334,n_eligible,not_applicable_to_item_type
+Q88,grid_row,Cost efficiency,186,186,questionnaire_routing_eligibility_proxy,186,0,158,28,0,,1.0,0.8494623655913979,n_eligible,not_applicable_to_item_type
+Q88,grid_row,Flexibility and customisation,186,186,questionnaire_routing_eligibility_proxy,186,0,153,33,0,,1.0,0.8225806451612904,n_eligible,not_applicable_to_item_type
+Q88,grid_row,Long-term ownership and control,186,186,questionnaire_routing_eligibility_proxy,186,0,151,35,0,,1.0,0.8118279569892473,n_eligible,not_applicable_to_item_type
+Q89,grid_row,"Prototype, MVP, or proof of concept",186,186,questionnaire_routing_eligibility_proxy,186,0,160,26,0,,1.0,0.8602150537634409,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Internal business application or workflow,186,186,questionnaire_routing_eligibility_proxy,186,0,149,37,0,,1.0,0.8010752688172043,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Enterprise system,186,186,questionnaire_routing_eligibility_proxy,186,0,145,41,0,,1.0,0.7795698924731183,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Critical or safety-sensitive system,186,186,questionnaire_routing_eligibility_proxy,186,0,150,36,0,,1.0,0.8064516129032258,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Security-sensitive or regulated system,186,186,questionnaire_routing_eligibility_proxy,186,0,159,27,0,,1.0,0.8548387096774194,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Web or mobile application,186,186,questionnaire_routing_eligibility_proxy,186,0,166,20,0,,1.0,0.8924731182795699,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Data-driven or AI-based application,186,186,questionnaire_routing_eligibility_proxy,186,0,161,25,0,,1.0,0.8655913978494624,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Educational or training context,186,186,questionnaire_routing_eligibility_proxy,186,0,151,35,0,,1.0,0.8118279569892473,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Workflow automation or dashboard,186,186,questionnaire_routing_eligibility_proxy,186,0,156,30,0,,1.0,0.8387096774193549,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Legacy-system modernisation,186,186,questionnaire_routing_eligibility_proxy,186,0,164,22,0,,1.0,0.8817204301075269,n_eligible,not_applicable_to_item_type
+Q89,grid_row,Open-source or collaborative development,186,186,questionnaire_routing_eligibility_proxy,186,0,137,49,0,,1.0,0.7365591397849462,n_eligible,not_applicable_to_item_type
+Q89,grid_row,General software engineering without a specific context,186,186,questionnaire_routing_eligibility_proxy,186,0,126,60,0,,1.0,0.6774193548387096,n_eligible,not_applicable_to_item_type
+Q90,grid_row,Delivery speed and productivity,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,186.0,1.0,1.0,n_eligible,importance_map
+Q90,grid_row,Development and maintenance cost,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,186.0,1.0,1.0,n_eligible,importance_map
+Q90,grid_row,Output quality and correctness,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,186.0,1.0,1.0,n_eligible,importance_map
+Q90,grid_row,Maintainability and long-term ownership,186,186,questionnaire_routing_eligibility_proxy,186,0,185,1,0,185.0,1.0,0.9946236559139785,n_eligible,importance_map
+Q90,grid_row,Performance and scalability,186,186,questionnaire_routing_eligibility_proxy,186,0,185,1,0,185.0,1.0,0.9946236559139785,n_eligible,importance_map
+Q90,grid_row,Security and data protection,186,186,questionnaire_routing_eligibility_proxy,186,0,185,1,0,185.0,1.0,0.9946236559139785,n_eligible,importance_map
+Q90,grid_row,Compliance and governance,186,186,questionnaire_routing_eligibility_proxy,186,0,184,2,0,184.0,1.0,0.989247311827957,n_eligible,importance_map
+Q90,grid_row,Flexibility and customisation,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,186.0,1.0,1.0,n_eligible,importance_map
+Q90,grid_row,Integration with existing systems,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,186.0,1.0,1.0,n_eligible,importance_map
+Q90,grid_row,Available skills and learning effort,186,186,questionnaire_routing_eligibility_proxy,186,0,185,1,0,185.0,1.0,0.9946236559139785,n_eligible,importance_map
+Q90,grid_row,Required human supervision,186,186,questionnaire_routing_eligibility_proxy,186,0,185,1,0,185.0,1.0,0.9946236559139785,n_eligible,importance_map
+Q90,grid_row,Vendor or platform independence,186,186,questionnaire_routing_eligibility_proxy,186,0,181,5,0,181.0,1.0,0.9731182795698925,n_eligible,importance_map
+Q90,grid_row,"Attention check: for data-quality purposes, select ""Moderately important"" for this row.",186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,,1.0,1.0,n_eligible,attention_check_not_scored
+Q91,scalar,Overall item,186,186,questionnaire_routing_eligibility_proxy,186,0,186,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q92,grid_row,Traditional code-centric development,352,352,questionnaire_routing_eligibility_proxy,352,0,281,48,23,,1.0,0.7982954545454546,n_eligible,not_applicable_to_item_type
+Q92,grid_row,LCNC platforms,352,352,questionnaire_routing_eligibility_proxy,352,0,235,73,44,,1.0,0.6676136363636364,n_eligible,not_applicable_to_item_type
+Q92,grid_row,GenAI development tools,352,352,questionnaire_routing_eligibility_proxy,352,0,282,50,20,,1.0,0.8011363636363636,n_eligible,not_applicable_to_item_type
+Q92,grid_row,Hybrid development models,352,352,questionnaire_routing_eligibility_proxy,352,0,292,48,12,,1.0,0.8295454545454546,n_eligible,not_applicable_to_item_type
+Q93,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,348,4,0,,1.0,0.9886363636363636,n_eligible,not_applicable_to_item_type
+Q94,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,345,6,1,,1.0,0.9801136363636364,n_eligible,not_applicable_to_item_type
+Q95,grid_row,Automation can improve software-development productivity.,352,352,questionnaire_routing_eligibility_proxy,352,0,338,14,0,338.0,1.0,0.9602272727272727,n_eligible,agreement_map
+Q95,grid_row,Automation can support learning and knowledge access.,352,352,questionnaire_routing_eligibility_proxy,352,0,338,14,0,338.0,1.0,0.9602272727272727,n_eligible,agreement_map
+Q95,grid_row,Automation can improve collaboration between technical and non-technical users.,352,352,questionnaire_routing_eligibility_proxy,352,0,342,10,0,342.0,1.0,0.9715909090909091,n_eligible,agreement_map
+Q95,grid_row,Frequent automation may reduce independent problem-solving.,352,352,questionnaire_routing_eligibility_proxy,352,0,330,22,0,330.0,1.0,0.9375,n_eligible,agreement_map
+Q95,grid_row,Frequent automation may create overdependence on tools.,352,352,questionnaire_routing_eligibility_proxy,352,0,335,17,0,335.0,1.0,0.9517045454545454,n_eligible,agreement_map
+Q95,grid_row,Human supervision remains essential for software quality and safety.,352,352,questionnaire_routing_eligibility_proxy,352,0,339,13,0,339.0,1.0,0.9630681818181818,n_eligible,agreement_map
+Q95,grid_row,Hybrid models can balance delivery speed with technical control.,352,352,questionnaire_routing_eligibility_proxy,352,0,336,16,0,336.0,1.0,0.9545454545454546,n_eligible,agreement_map
+Q95,grid_row,Hybrid models can increase coordination and governance complexity.,352,352,questionnaire_routing_eligibility_proxy,352,0,334,18,0,334.0,1.0,0.9488636363636364,n_eligible,agreement_map
+Q95,grid_row,"Attention check: for data-quality purposes, select ""Agree"" for this row.",352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,attention_check_not_scored
+Q96,grid_row,A1 Traditional code-centric development,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q96,grid_row,A2 Low-Code/No-Code,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q96,grid_row,A3 GenAI-assisted development,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q96,grid_row,A4 Hybrid development strategy,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q97,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,not_applicable_to_item_type
+Q98,scalar,Overall item,352,352,questionnaire_routing_eligibility_proxy,352,0,322,30,0,,1.0,0.9147727272727273,n_eligible,not_applicable_to_item_type
+Q99,grid_row,"Overall, how confident are you in the answers you provided?",352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,352.0,1.0,1.0,n_eligible,confidence_map
+Q99,grid_row,"Attention check: for data-quality purposes, select ""Confident"" for this row.",352,352,questionnaire_routing_eligibility_proxy,352,0,352,0,0,,1.0,1.0,n_eligible,attention_check_not_scored

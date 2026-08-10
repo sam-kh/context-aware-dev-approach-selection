@@ -1,0 +1,30 @@
+﻿qid,question,substantive_columns,answered_rows,answered_cells,dominant_value,dominant_share,uncertain_or_cannot_share,straightline_rows,near_straightline_rows,high_uncertain_rows
+Q80,"Q80. Compared with the selected single-approach reference, how did the selected hybrid combination affect these outcomes?",11,328,3608,Slightly better,0.3451,0.184,19,0,19
+Q18,"Q18. Based on your experience or close observation, how would you rate this approach on these technical criteria?",12,325,3900,Good,0.3846,0.0759,5,0,0
+Q19,"Q19. Based on your experience or close observation, how would you rate its organisational and human impact?",10,325,3250,Good,0.3452,0.0738,5,0,0
+Q95,Q95. How much do you agree with these statements?,8,378,3024,Agree,0.4352,0.0466,5,0,0
+Q81,"Q81. For the selected hybrid combination, which component appeared to contribute most to each observed benefit?",7,328,2296,Mainly the combination itself,0.2557,0.0688,2,0,0
+Q89,Q89. Which development strategy is most suitable for each project context?,12,205,2460,Primarily A1 Traditional,0.3382,0.1858,0,0,0
+Q87,Q87. Which base approach performed best on each technical criterion?,10,205,2050,A1 Traditional,0.4215,0.1732,0,0,0
+Q88,Q88. Which base approach performed best on each cross-cutting criterion?,4,205,820,A1 Traditional,0.4451,0.1695,0,0,0
+Q92,Q92. What guidance does your organisation have for each approach or strategy?,4,378,1512,Partial or informal guidance,0.3439,0.1567,0,0,0
+Q34,"Q34. Based on your experience or close observation, how would you rate this approach on these technical criteria?",12,229,2748,Good,0.3297,0.1245,0,0,0
+Q70,"Q70. Based on the hybrid combination selected above, or on your overall hybrid experience if selected, how would you rate the hybrid strategy on these technical criteria?",12,328,3936,Good,0.3742,0.1176,0,0,0
+Q71,"Q71. Based on the hybrid combination selected above, or on your overall hybrid experience if selected, how would you rate its organisational and human impact?",10,328,3280,Good,0.3634,0.1046,0,0,0
+Q35,"Q35. Based on your experience or close observation, how would you rate its organisational and human impact?",10,229,2290,Good,0.3594,0.1044,0,0,0
+Q53,"Q53. Based on your experience or close observation, how would you rate its organisational and human impact?",10,298,2980,Good,0.3564,0.0977,0,0,0
+Q52,"Q52. Based on your experience or close observation, how would you rate this approach on these technical criteria?",12,298,3576,Good,0.3437,0.0937,0,0,0
+Q36,"Q36. Based on your experience or close observation, how much governance or supervision does this approach require?",5,229,1145,High,0.3712,0.0891,0,0,0
+Q59,Q59. How much do you agree with these statements about GenAI?,7,298,2086,Agree,0.3629,0.0777,0,0,0
+Q72,"Q72. Based on the hybrid combination selected above, or on your overall hybrid experience if selected, how much governance or supervision does this hybrid strategy require?",5,328,1640,High,0.4177,0.075,0,0,0
+Q54,"Q54. Based on your experience or close observation, how much governance or supervision does this approach require?",5,298,1490,High,0.4282,0.0678,0,0,0
+Q20,"Q20. Based on your experience or close observation, how much governance or supervision does this approach require?",5,325,1625,Moderate,0.3748,0.0529,0,0,0
+Q77,"Q77. In hybrid projects, how clear is responsibility for each of the following?",3,328,984,Clear,0.3486,0.0396,0,0,0
+Q64,Q64. For how long have you used or observed each hybrid combination?,4,328,1312,Not used or not observed,0.4146,0.016,0,0,0
+Q65,Q65. What is the most advanced use you have seen for each hybrid combination?,4,328,1312,Not used or not observed,0.4146,0.0091,0,0,0
+Q90,Q90. How important are these criteria when selecting an approach or strategy?,12,205,2460,Important,0.3593,0.0057,0,0,0
+Q63,"Q63. For each hybrid combination, how often have you used or observed it?",4,328,1312,Not used or not observed,0.4146,0.0,0,0,0
+Q66,Q66. In which project contexts have you used or observed each hybrid combination?,4,328,1312,Not used or not observed,0.4146,0.0,0,0,0
+Q67,Q67. In which software-lifecycle phases have you used or observed each hybrid combination?,4,328,1312,Not used or not observed,0.4146,0.0,0,0,0
+Q68,Q68. What mainly motivated the use of each hybrid combination?,4,328,1312,Not used or not observed,0.4146,0.0,0,0,0
+Q96,Q96. How will your use of each approach or strategy change over two years?,4,378,1512,Slightly increase,0.3022,0.0,0,0,0

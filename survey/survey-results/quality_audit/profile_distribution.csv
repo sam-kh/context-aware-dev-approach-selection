@@ -1,0 +1,117 @@
+﻿field,value,rows,share_all,retained_rows,share_retained_within_value
+role,Software developer or software engineer,83,0.2085,75,0.9036
+role,Researcher or educator,47,0.1181,44,0.9362
+role,"Data, AI, or machine-learning engineer",36,0.0905,32,0.8889
+role,Student with practical software-project experience,32,0.0804,30,0.9375
+role,"Technical lead, engineering manager, or IT manager",29,0.0729,27,0.931
+role,Software architect,25,0.0628,23,0.92
+role,"DevOps, platform, cloud, or site-reliability engineer",21,0.0528,20,0.9524
+role,Business analyst,21,0.0528,20,0.9524
+role,(blank),20,0.0503,0,0.0
+role,Project manager or Scrum Master,17,0.0427,16,0.9412
+role,Security engineer,15,0.0377,15,1.0
+role,Product owner or product manager,14,0.0352,14,1.0
+role,QA or test engineer,13,0.0327,13,1.0
+role,Citizen developer,13,0.0327,11,0.8462
+role,Consultant,12,0.0302,12,1.0
+experience,6 to 10 years,101,0.2538,96,0.9505
+experience,3 to 5 years,91,0.2286,88,0.967
+experience,More than 10 years,75,0.1884,70,0.9333
+experience,1 to 2 years,68,0.1709,62,0.9118
+experience,Less than 1 year,33,0.0829,28,0.8485
+experience,(blank),20,0.0503,0,0.0
+experience,"No professional experience, but practical academic/project experience",10,0.0251,8,0.8
+programming_background,Strong programming background,190,0.4774,176,0.9263
+programming_background,Moderate programming background,109,0.2739,100,0.9174
+programming_background,Basic programming knowledge,30,0.0754,29,0.9667
+programming_background,"Mainly LCNC, no-code, or business-user background",26,0.0653,25,0.9615
+programming_background,"Mainly management, research, education, or governance background",23,0.0578,22,0.9565
+programming_background,(blank),20,0.0503,0,0.0
+involvement,"I evaluate alternatives, I use selected approaches or tools",77,0.1935,73,0.9481
+involvement,"I recommend alternatives, I evaluate alternatives, I use selected approaches or tools",76,0.191,71,0.9342
+involvement,"I use selected approaches or tools, I observe or study these decisions",43,0.108,38,0.8837
+involvement,"I make the decision, I recommend alternatives, I evaluate alternatives, I use selected approaches or tools",29,0.0729,27,0.931
+involvement,I use selected approaches or tools,21,0.0528,17,0.8095
+involvement,(blank),20,0.0503,0,0.0
+involvement,"I approve the decision, I recommend alternatives, I evaluate alternatives, I use selected approaches or tools",19,0.0477,19,1.0
+involvement,"I recommend alternatives, I use selected approaches or tools",11,0.0276,11,1.0
+involvement,"I make the decision, I approve the decision, I recommend alternatives, I evaluate alternatives",9,0.0226,9,1.0
+involvement,"I make the decision, I approve the decision",9,0.0226,9,1.0
+involvement,I observe or study these decisions,9,0.0226,7,0.7778
+involvement,"I evaluate alternatives, I observe or study these decisions",8,0.0201,8,1.0
+involvement,"I recommend alternatives, I evaluate alternatives, I observe or study these decisions",6,0.0151,6,1.0
+involvement,"I make the decision, I approve the decision, I recommend alternatives",6,0.0151,6,1.0
+involvement,"I recommend alternatives, I evaluate alternatives, I use selected approaches or tools, I observe or study these decisions",5,0.0126,5,1.0
+involvement,"I make the decision, I approve the decision, I evaluate alternatives",5,0.0126,5,1.0
+involvement,"I recommend alternatives, I use selected approaches or tools, I observe or study these decisions",4,0.0101,3,0.75
+involvement,"I recommend alternatives, I observe or study these decisions",4,0.0101,4,1.0
+involvement,"I evaluate alternatives, I use selected approaches or tools, I observe or study these decisions",4,0.0101,3,0.75
+involvement,"I approve the decision, I use selected approaches or tools",3,0.0075,3,1.0
+involvement,"I approve the decision, I evaluate alternatives",3,0.0075,3,1.0
+involvement,"I make the decision, I evaluate alternatives",3,0.0075,1,0.3333
+involvement,"I make the decision, I recommend alternatives",3,0.0075,3,1.0
+involvement,"I make the decision, I use selected approaches or tools",2,0.005,2,1.0
+involvement,"I make the decision, I recommend alternatives, I use selected approaches or tools",2,0.005,2,1.0
+involvement,"I approve the decision, I recommend alternatives",2,0.005,2,1.0
+involvement,"I make the decision, I approve the decision, I evaluate alternatives, I use selected approaches or tools",2,0.005,2,1.0
+involvement,"I recommend alternatives, I evaluate alternatives",2,0.005,2,1.0
+involvement,"I approve the decision, I recommend alternatives, I evaluate alternatives, I observe or study these decisions",2,0.005,2,1.0
+involvement,"I approve the decision, I evaluate alternatives, I use selected approaches or tools",1,0.0025,1,1.0
+involvement,"I make the decision, I approve the decision, I use selected approaches or tools",1,0.0025,1,1.0
+involvement,"I approve the decision, I recommend alternatives, I use selected approaches or tools, I observe or study these decisions",1,0.0025,1,1.0
+involvement,"I approve the decision, I recommend alternatives, I evaluate alternatives",1,0.0025,1,1.0
+involvement,"I approve the decision, I recommend alternatives, I use selected approaches or tools",1,0.0025,1,1.0
+involvement,"I make the decision, I evaluate alternatives, I use selected approaches or tools",1,0.0025,1,1.0
+involvement,"I approve the decision, I evaluate alternatives, I observe or study these decisions",1,0.0025,1,1.0
+involvement,"I make the decision, I approve the decision, I recommend alternatives, I use selected approaches or tools",1,0.0025,1,1.0
+involvement,"I approve the decision, I use selected approaches or tools, I observe or study these decisions",1,0.0025,1,1.0
+sector,"Technology, software, or telecommunications",127,0.3191,120,0.9449
+sector,Education or research,55,0.1382,51,0.9273
+sector,Professional services or consulting,53,0.1332,50,0.9434
+sector,"Banking, finance, or insurance",35,0.0879,33,0.9429
+sector,Public sector or administration,33,0.0829,30,0.9091
+sector,"Manufacturing, automotive, or aerospace",24,0.0603,20,0.8333
+sector,"Retail, or e-commerce",21,0.0528,21,1.0
+sector,(blank),20,0.0503,0,0.0
+sector,"Transport, logistics, energy, or utilities",17,0.0427,15,0.8824
+sector,Healthcare or pharmaceutical,13,0.0327,12,0.9231
+organisation_size,"Large: 250 to 4,999",141,0.3543,135,0.9574
+organisation_size,Medium: 50 to 249,95,0.2387,89,0.9368
+organisation_size,"Very large: 5,000 or more",52,0.1307,48,0.9231
+organisation_size,Small: 10 to 49,52,0.1307,44,0.8462
+organisation_size,Independent or micro-organisation: 1 to 9 people,38,0.0955,36,0.9474
+organisation_size,(blank),20,0.0503,0,0.0
+region,Africa,146,0.3668,137,0.9384
+region,Europe,88,0.2211,81,0.9205
+region,Asia,75,0.1884,68,0.9067
+region,North America,51,0.1281,49,0.9608
+region,(blank),20,0.0503,0,0.0
+region,Oceania,18,0.0452,17,0.9444
+A1 Traditional_gateway,I have personally used it during the last 12 months,238,0.598,220,0.9244
+A1 Traditional_gateway,I have closely observed its use in my team or organisation,51,0.1281,51,1.0
+A1 Traditional_gateway,I only have theoretical or general familiarity with it,41,0.103,38,0.9268
+A1 Traditional_gateway,"I have personally used it, but not during the last 12 months",36,0.0905,33,0.9167
+A1 Traditional_gateway,(blank),20,0.0503,0,0.0
+A1 Traditional_gateway,I have no familiarity or experience with it,12,0.0302,10,0.8333
+A2 LCNC_gateway,I only have theoretical or general familiarity with it,120,0.3015,112,0.9333
+A2 LCNC_gateway,I have closely observed its use in my team or organisation,100,0.2513,96,0.96
+A2 LCNC_gateway,I have personally used it during the last 12 months,88,0.2211,80,0.9091
+A2 LCNC_gateway,"I have personally used it, but not during the last 12 months",41,0.103,38,0.9268
+A2 LCNC_gateway,I have no familiarity or experience with it,29,0.0729,26,0.8966
+A2 LCNC_gateway,(blank),20,0.0503,0,0.0
+A3 GenAI-assisted_gateway,I have personally used it during the last 12 months,191,0.4799,174,0.911
+A3 GenAI-assisted_gateway,I have closely observed its use in my team or organisation,85,0.2136,80,0.9412
+A3 GenAI-assisted_gateway,I only have theoretical or general familiarity with it,61,0.1533,59,0.9672
+A3 GenAI-assisted_gateway,"I have personally used it, but not during the last 12 months",22,0.0553,20,0.9091
+A3 GenAI-assisted_gateway,(blank),20,0.0503,0,0.0
+A3 GenAI-assisted_gateway,I have no familiarity or experience with it,19,0.0477,19,1.0
+A4 Hybrid_gateway,I have personally used it during the last 12 months,162,0.407,147,0.9074
+A4 Hybrid_gateway,I have closely observed its use in my team or organisation,137,0.3442,129,0.9416
+A4 Hybrid_gateway,"I have personally used it, but not during the last 12 months",29,0.0729,29,1.0
+A4 Hybrid_gateway,I only have theoretical or general familiarity with it,26,0.0653,24,0.9231
+A4 Hybrid_gateway,I have no familiarity or experience with it,24,0.0603,23,0.9583
+A4 Hybrid_gateway,(blank),20,0.0503,0,0.0
+Direct comparison_gateway,Yes,205,0.5151,186,0.9073
+Direct comparison_gateway,No,116,0.2915,112,0.9655
+Direct comparison_gateway,Unsure,57,0.1432,54,0.9474
+Direct comparison_gateway,(blank),20,0.0503,0,0.0

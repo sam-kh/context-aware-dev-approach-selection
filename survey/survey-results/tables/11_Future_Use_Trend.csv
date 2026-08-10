@@ -1,0 +1,28 @@
+﻿source_question,approach,expected_change,n,total_answered,share
+Q96,A1 Traditional code-centric development,Slightly increase,121,352,0.34375
+Q96,A1 Traditional code-centric development,Remain stable,101,352,0.2869318181818182
+Q96,A1 Traditional code-centric development,Unable to predict,39,352,0.11079545454545454
+Q96,A1 Traditional code-centric development,Strongly increase,37,352,0.10511363636363637
+Q96,A1 Traditional code-centric development,I do not use it and do not expect to,29,352,0.08238636363636363
+Q96,A1 Traditional code-centric development,Slightly decrease,17,352,0.048295454545454544
+Q96,A1 Traditional code-centric development,Strongly decrease,8,352,0.022727272727272728
+Q96,A2 Low-Code/No-Code,Unable to predict,97,352,0.2755681818181818
+Q96,A2 Low-Code/No-Code,Slightly increase,90,352,0.2556818181818182
+Q96,A2 Low-Code/No-Code,I do not use it and do not expect to,68,352,0.19318181818181818
+Q96,A2 Low-Code/No-Code,Remain stable,65,352,0.1846590909090909
+Q96,A2 Low-Code/No-Code,Strongly increase,18,352,0.05113636363636364
+Q96,A2 Low-Code/No-Code,Slightly decrease,14,352,0.03977272727272727
+Q96,A3 GenAI-assisted development,Slightly increase,101,352,0.2869318181818182
+Q96,A3 GenAI-assisted development,Remain stable,98,352,0.2784090909090909
+Q96,A3 GenAI-assisted development,Unable to predict,62,352,0.17613636363636365
+Q96,A3 GenAI-assisted development,I do not use it and do not expect to,53,352,0.15056818181818182
+Q96,A3 GenAI-assisted development,Strongly increase,24,352,0.06818181818181818
+Q96,A3 GenAI-assisted development,Slightly decrease,10,352,0.028409090909090908
+Q96,A3 GenAI-assisted development,Strongly decrease,4,352,0.011363636363636364
+Q96,A4 Hybrid development strategy,Slightly increase,112,352,0.3181818181818182
+Q96,A4 Hybrid development strategy,Remain stable,76,352,0.2159090909090909
+Q96,A4 Hybrid development strategy,Unable to predict,72,352,0.20454545454545456
+Q96,A4 Hybrid development strategy,I do not use it and do not expect to,49,352,0.13920454545454544
+Q96,A4 Hybrid development strategy,Strongly increase,26,352,0.07386363636363637
+Q96,A4 Hybrid development strategy,Slightly decrease,13,352,0.036931818181818184
+Q96,A4 Hybrid development strategy,Strongly decrease,4,352,0.011363636363636364

@@ -1,0 +1,6 @@
+﻿scenario_id,scenario_label,scenario_n_responses,primary_rank_order,scenario_rank_order,overall_rank_order_same_as_primary,max_abs_overall_mean_delta_vs_primary,max_abs_hybrid_usage_share_delta_vs_primary,direct_case_count,direct_case_count_delta_vs_primary,top_context_strategy_changes_vs_primary,comparable_contexts,sensitivity_interpretation
+S0_primary_strict,Primary retained by QC,352,A1 > A4 > A3 > A2,A1 > A4 > A3 > A2,True,0.0,0.0,186,0,0,12,Stable against primary
+S1_retain_exact_only,Retain exact only,289,A1 > A4 > A3 > A2,A1 > A4 > A3 > A2,True,0.014243881231457589,0.014076753696130817,162,-24,1,12,Stable against primary
+S2_primary_without_pattern_flags,Primary without retained pattern flags,347,A1 > A4 > A3 > A2,A1 > A4 > A3 > A2,True,0.007911819535686426,0.006508711029604375,183,-3,0,12,Stable against primary
+S3_primary_plus_qc_flagged_non_primary,Primary + QC-flagged non-primary,375,A1 > A4 > A3 > A2,A1 > A4 > A3 > A2,True,0.008984845502496785,0.007227272727272749,203,17,1,12,Stable against primary
+S4_all_responses_stress_test,All responses stress test,398,A1 > A4 > A3 > A2,A1 > A4 > A3 > A2,True,0.009291196939469781,0.0327775239835541,205,19,1,12,Stable against primary

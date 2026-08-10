@@ -1,0 +1,11 @@
+﻿source_question,question_label,option,n,respondents_answering,share_of_answering
+Q94,Sensitive-information safeguards,Data is anonymised or minimised before use,220,352,0.625
+Q94,Sensitive-information safeguards,Such data is prohibited in external tools,203,352,0.5767045454545454
+Q94,Sensitive-information safeguards,Only approved enterprise tools may be used,196,352,0.5568181818181818
+Q94,Sensitive-information safeguards,Access controls and contractual safeguards are applied,97,352,0.2755681818181818
+Q94,Sensitive-information safeguards,Locally hosted or private models/platforms are used,58,352,0.16477272727272727
+Q94,Sensitive-information safeguards,Use is evaluated case by case,47,352,0.13352272727272727
+Q94,Sensitive-information safeguards,No formal rule exists,6,352,0.017045454545454544
+Q94,Sensitive-information safeguards,I do not know,6,352,0.017045454545454544
+Q94,Sensitive-information safeguards,Not applicable,1,352,0.002840909090909091
+Q94,Sensitive-information safeguards,Other,0,352,0.0

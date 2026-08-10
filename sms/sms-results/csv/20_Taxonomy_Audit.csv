@@ -1,0 +1,21 @@
+﻿taxonomy_area,entries,mode
+A1 Subcategory,11,multi-label
+A2 Subcategory,16,multi-label
+A3 Subcategory,13,multi-label
+A4 Subcategory,10,multi-label
+Automation Level,6,single-choice
+Benefits,23,multi-label
+Contribution Type,10,multi-label with one dominant label
+Evidence Gaps,20,multi-label
+Governance/Risk Criteria,18,multi-label
+Human Criteria,17,multi-label
+Hybrid Type,4,single-choice
+Limitations,20,multi-label
+Mechanism Tags,20,multi-label
+Organizational Criteria,15,multi-label
+Primary Approach,4,single-choice
+Project Context,16,multi-label
+Research Method,10,primary label + optional secondary labels
+Risks,23,multi-label
+SDLC Phase,9,multi-label
+Technical Criteria,22,multi-label

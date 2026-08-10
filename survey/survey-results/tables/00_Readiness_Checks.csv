@@ -1,0 +1,17 @@
+﻿check,status,detail
+primary_dataset_nonempty,PASS,Primary retained respondents: 352
+attention_checks_excluded_from_scores,PASS,Attention-check score rows: 0
+profile_primary_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+exposure_primary_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+score_long_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+score_wide_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+q90_criterion_long_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+q90_score_wide_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+direct_cases_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+direct_winners_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+direct_context_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+direct_importance_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+hybrid_usage_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+hybrid_effects_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+hybrid_contribution_contains_only_primary_respondents,PASS,Non-primary respondent ids in table: 0
+reported_primary_n_matches_profile,PASS,Methods flow retained n=352; profile retained n=352

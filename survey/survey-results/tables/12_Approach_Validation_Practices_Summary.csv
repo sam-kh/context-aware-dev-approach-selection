@@ -1,0 +1,49 @@
+﻿approach,approach_label,category,n,denominator,share
+A1,A1 Traditional,Manual code or configuration review,73,304,0.24013157894736842
+A1,A1 Traditional,Peer review,123,304,0.40460526315789475
+A1,A1 Traditional,Automated testing,146,304,0.48026315789473684
+A1,A1 Traditional,Static analysis,85,304,0.27960526315789475
+A1,A1 Traditional,Security testing,118,304,0.3881578947368421
+A1,A1 Traditional,Performance testing,29,304,0.09539473684210527
+A1,A1 Traditional,Comparison with official documentation or specifications,56,304,0.18421052631578946
+A1,A1 Traditional,Expert validation,35,304,0.11513157894736842
+A1,A1 Traditional,User acceptance testing,37,304,0.12171052631578948
+A1,A1 Traditional,No formal validation,3,304,0.009868421052631578
+A1,A1 Traditional,I do not know,14,304,0.046052631578947366
+A1,A1 Traditional,Other,0,304,0.0
+A2,A2 LCNC,Manual code or configuration review,88,214,0.411214953271028
+A2,A2 LCNC,Peer review,56,214,0.2616822429906542
+A2,A2 LCNC,Automated testing,48,214,0.22429906542056074
+A2,A2 LCNC,Static analysis,38,214,0.17757009345794392
+A2,A2 LCNC,Security testing,63,214,0.29439252336448596
+A2,A2 LCNC,Performance testing,23,214,0.10747663551401869
+A2,A2 LCNC,Comparison with official documentation or specifications,28,214,0.1308411214953271
+A2,A2 LCNC,Expert validation,28,214,0.1308411214953271
+A2,A2 LCNC,User acceptance testing,46,214,0.21495327102803738
+A2,A2 LCNC,No formal validation,2,214,0.009345794392523364
+A2,A2 LCNC,I do not know,24,214,0.11214953271028037
+A2,A2 LCNC,Other,0,214,0.0
+A3,A3 GenAI-assisted,Manual code or configuration review,104,274,0.3795620437956204
+A3,A3 GenAI-assisted,Peer review,99,274,0.3613138686131387
+A3,A3 GenAI-assisted,Automated testing,64,274,0.23357664233576642
+A3,A3 GenAI-assisted,Static analysis,51,274,0.18613138686131386
+A3,A3 GenAI-assisted,Security testing,104,274,0.3795620437956204
+A3,A3 GenAI-assisted,Performance testing,29,274,0.10583941605839416
+A3,A3 GenAI-assisted,Comparison with official documentation or specifications,67,274,0.24452554744525548
+A3,A3 GenAI-assisted,Expert validation,34,274,0.12408759124087591
+A3,A3 GenAI-assisted,User acceptance testing,30,274,0.10948905109489052
+A3,A3 GenAI-assisted,No formal validation,1,274,0.0036496350364963502
+A3,A3 GenAI-assisted,I do not know,24,274,0.08759124087591241
+A3,A3 GenAI-assisted,Other,0,274,0.0
+A4,A4 Hybrid (selected combination),Manual code or configuration review,94,305,0.3081967213114754
+A4,A4 Hybrid (selected combination),Peer review,97,305,0.3180327868852459
+A4,A4 Hybrid (selected combination),Automated testing,84,305,0.2754098360655738
+A4,A4 Hybrid (selected combination),Static analysis,51,305,0.16721311475409836
+A4,A4 Hybrid (selected combination),Security testing,119,305,0.3901639344262295
+A4,A4 Hybrid (selected combination),Performance testing,37,305,0.12131147540983607
+A4,A4 Hybrid (selected combination),Comparison with official documentation or specifications,51,305,0.16721311475409836
+A4,A4 Hybrid (selected combination),Expert validation,39,305,0.12786885245901639
+A4,A4 Hybrid (selected combination),User acceptance testing,51,305,0.16721311475409836
+A4,A4 Hybrid (selected combination),No formal validation,5,305,0.01639344262295082
+A4,A4 Hybrid (selected combination),I do not know,32,305,0.10491803278688525
+A4,A4 Hybrid (selected combination),Other,0,305,0.0

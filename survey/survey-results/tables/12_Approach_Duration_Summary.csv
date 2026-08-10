@@ -1,0 +1,25 @@
+﻿approach,approach_label,category,n,n_eligible,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+A1,A1 Traditional,Less than 3 months,16,304,304,0,293,11,0.05263157894736842,0.05263157894736842,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,3 to 11 months,40,304,304,0,293,11,0.13157894736842105,0.13157894736842105,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,1 to 2 years,89,304,304,0,293,11,0.29276315789473684,0.29276315789473684,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,3 to 5 years,82,304,304,0,293,11,0.26973684210526316,0.26973684210526316,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,More than 5 years,66,304,304,0,293,11,0.21710526315789475,0.21710526315789475,n_answered for share_of_answering; n_eligible for share_of_eligible
+A1,A1 Traditional,Unable to determine,11,304,304,0,293,11,0.03618421052631579,0.03618421052631579,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Less than 3 months,25,214,214,0,202,12,0.11682242990654206,0.11682242990654206,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,3 to 11 months,44,214,214,0,202,12,0.205607476635514,0.205607476635514,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,1 to 2 years,75,214,214,0,202,12,0.35046728971962615,0.35046728971962615,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,3 to 5 years,48,214,214,0,202,12,0.22429906542056074,0.22429906542056074,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,More than 5 years,10,214,214,0,202,12,0.04672897196261682,0.04672897196261682,n_answered for share_of_answering; n_eligible for share_of_eligible
+A2,A2 LCNC,Unable to determine,12,214,214,0,202,12,0.056074766355140186,0.056074766355140186,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Less than 3 months,49,274,274,0,267,7,0.17883211678832117,0.17883211678832117,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,3 to 11 months,79,274,274,0,267,7,0.28832116788321166,0.28832116788321166,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,1 to 2 years,108,274,274,0,267,7,0.39416058394160586,0.39416058394160586,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,3 to 5 years,31,274,274,0,267,7,0.11313868613138686,0.11313868613138686,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,More than 5 years,0,274,274,0,267,7,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A3,A3 GenAI-assisted,Unable to determine,7,274,274,0,267,7,0.025547445255474453,0.025547445255474453,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Less than 3 months,33,305,305,0,298,7,0.10819672131147541,0.10819672131147541,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),3 to 11 months,80,305,305,0,298,7,0.26229508196721313,0.26229508196721313,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),1 to 2 years,109,305,305,0,298,7,0.35737704918032787,0.35737704918032787,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),3 to 5 years,76,305,305,0,298,7,0.24918032786885247,0.24918032786885247,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),More than 5 years,0,305,305,0,298,7,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+A4,A4 Hybrid (selected combination),Unable to determine,7,305,305,0,298,7,0.022950819672131147,0.022950819672131147,n_answered for share_of_answering; n_eligible for share_of_eligible

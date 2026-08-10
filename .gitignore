@@ -1,0 +1,26 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.pytest_cache/
+*.egg-info/
+
+# OS/editor debris
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Generated execution logs
+**/logs/
+*.log
+
+# Restricted survey inputs and respondent-level outputs
+survey/data/*
+!survey/data/README.md
+survey/survey-results/private/*
+!survey/survey-results/private/.gitkeep
+
+# Local archives
+*.zip

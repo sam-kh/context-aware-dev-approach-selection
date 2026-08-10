@@ -1,0 +1,7 @@
+﻿profile_variable,n_reference_complete,chi_square,degrees_of_freedom,p_value,cramers_v,minimum_expected_frequency,fraction_expected_below_five,chi_square_assumptions_met,interpretation,p_value_fdr_bh,significant_fdr_0_05
+experience,140,5.879782457507731,5,0.31809295272798216,0.20493522421744687,0.5428571428571428,0.25,False,Descriptive only: sparse expected counts weaken the chi-square approximation,0.6361859054559643,False
+region,140,6.540250605075983,4,0.1622718715614692,0.21613901950028075,1.9,0.2,True,Exploratory comparison of retained versus coverage-excluded reference cases,0.6361859054559643,False
+sector,140,9.431377401645362,8,0.3072214430288123,0.25955150055494575,0.8142857142857143,0.5555555555555556,False,Descriptive only: sparse expected counts weaken the chi-square approximation,0.6361859054559643,False
+organisation_size,140,2.384664183780441,4,0.665400454397031,0.13051174505933066,4.614285714285714,0.1,True,Exploratory comparison of retained versus coverage-excluded reference cases,0.7984805452764372,False
+programming_background,140,2.75590308098048,4,0.5994683375375214,0.14030332143967023,1.0857142857142856,0.4,False,Descriptive only: sparse expected counts weaken the chi-square approximation,0.7984805452764372,False
+profile_segment,140,3.0997279294492914,7,0.8756258071309109,0.14879823178311177,1.3571428571428572,0.3125,False,Descriptive only: sparse expected counts weaken the chi-square approximation,0.8756258071309109,False

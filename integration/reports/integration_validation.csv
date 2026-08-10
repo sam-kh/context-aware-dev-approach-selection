@@ -1,0 +1,20 @@
+﻿check,status,details
+six_article_themes,pass,rows=6
+unique_matrix_ids,pass,unique=6
+coding_id_coverage,pass,coding_rows=6
+controlled_matrix_outcomes,pass,invalid=[]
+both_streams_per_theme,pass,missing=[]
+source_files_exist,pass,missing_count=0
+sms_approach_counts,pass,"{'A1': 53, 'A2': 62, 'A3': 167, 'A4': 64}"
+survey_exposure_counts,pass,"{'A1': (253, 352), 'A2': (118, 352), 'A3': (194, 352), 'A4': (176, 352)}"
+survey_hybrid_counts,pass,"{'H1': (234, 352, 134), 'H2': (184, 352, 77), 'H3': (159, 352, 67), 'H4': (138, 352, 27)}"
+direct_comparison_denominator,pass,totals=[186]
+direct_comparison_ledger,pass,186 direct-comparison cases vary by context; context-dependent=95/352
+context_recommendation_count,pass,"{'recommendation': 'The appropriate strategy depends entirely on the project context', 'n': '95', 'total_answered': '352', 'share': '0.26988636363636365'}"
+supervision_count,pass,"{'source_question': 'Q59', 'scope_label': 'GenAI-experience respondents', 'statement': 'GenAI outputs require human supervision.', 'n_answered': '274', 'n_scored': '255', 'mean_agreement_score': '4.1647058823529415', 'strongly_agree_n': '91', 'agree_or_strongly_agree_n': '209', 'agree_or_strongly_agree_share_answered': '0.7627737226277372', 'agree_or_strongly_agree_share_substantive': '0.8196078431372549', 'neutral_n': '43', 'disagree_or_strongly_disagree_n': '3', 'disagree_or_strongly_disagree_share_answered': '0.010948905109489052', 'unable_to_assess_n': '19', 'substantive_n': '255'}"
+reviewer_1_complete,pass,missing=[]
+reviewer_2_complete,pass,missing=[]
+controlled_coder_outcomes,pass,invalid=[]
+pre_adjudication_agreement,pass,n=6; raw_agreement=1.000; cohen_kappa=1.000
+all_disagreements_resolved,pass,unresolved=[]
+release_gate,pass,validated

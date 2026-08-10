@@ -1,0 +1,16 @@
+﻿source_question,scope_label,statement,n_answered,n_scored,mean_agreement_score,strongly_agree_n,agree_or_strongly_agree_n,agree_or_strongly_agree_share_answered,agree_or_strongly_agree_share_substantive,neutral_n,disagree_or_strongly_disagree_n,disagree_or_strongly_disagree_share_answered,unable_to_assess_n,substantive_n
+Q59,GenAI-experience respondents,GenAI improves developer productivity.,274,253,3.9762845849802373,64,193,0.7043795620437956,0.7628458498023716,50,10,0.0364963503649635,21,253
+Q59,GenAI-experience respondents,GenAI increases the need for verification.,274,257,4.093385214007782,87,202,0.7372262773722628,0.7859922178988327,47,8,0.029197080291970802,17,257
+Q59,GenAI-experience respondents,GenAI outputs require human supervision.,274,255,4.1647058823529415,91,209,0.7627737226277372,0.8196078431372549,43,3,0.010948905109489052,19,255
+Q59,GenAI-experience respondents,GenAI can support learning and skill development.,274,254,3.874015748031496,57,180,0.656934306569343,0.7086614173228346,59,15,0.05474452554744526,20,254
+Q59,GenAI-experience respondents,Frequent GenAI use may reduce independent problem-solving.,274,236,3.330508474576271,30,106,0.38686131386861317,0.4491525423728814,72,58,0.2116788321167883,38,236
+Q59,GenAI-experience respondents,GenAI is more useful as an assistant than as a full developer replacement.,274,260,4.130769230769231,89,215,0.7846715328467153,0.8269230769230769,35,10,0.0364963503649635,14,260
+Q59,GenAI-experience respondents,GenAI can replace software developers in most professional software-development tasks.,274,252,1.992063492063492,2,15,0.05474452554744526,0.05952380952380952,52,185,0.6751824817518248,22,252
+Q95,Post-eligibility primary sample,Automation can improve software-development productivity.,352,338,3.896449704142012,87,250,0.7102272727272727,0.7396449704142012,60,28,0.07954545454545454,14,338
+Q95,Post-eligibility primary sample,Automation can support learning and knowledge access.,352,338,3.899408284023669,79,261,0.7414772727272727,0.772189349112426,47,30,0.08522727272727272,14,338
+Q95,Post-eligibility primary sample,Automation can improve collaboration between technical and non-technical users.,352,342,3.8508771929824563,77,250,0.7102272727272727,0.7309941520467836,66,26,0.07386363636363637,10,342
+Q95,Post-eligibility primary sample,Frequent automation may reduce independent problem-solving.,352,330,3.16969696969697,38,132,0.375,0.4,114,84,0.23863636363636365,22,330
+Q95,Post-eligibility primary sample,Frequent automation may create overdependence on tools.,352,335,3.1104477611940298,25,131,0.3721590909090909,0.39104477611940297,119,85,0.24147727272727273,17,335
+Q95,Post-eligibility primary sample,Human supervision remains essential for software quality and safety.,352,339,3.9026548672566372,78,254,0.7215909090909091,0.7492625368731564,63,22,0.0625,13,339
+Q95,Post-eligibility primary sample,Hybrid models can balance delivery speed with technical control.,352,336,3.7589285714285716,65,232,0.6590909090909091,0.6904761904761905,73,31,0.08806818181818182,16,336
+Q95,Post-eligibility primary sample,Hybrid models can increase coordination and governance complexity.,352,334,3.8592814371257487,79,243,0.6903409090909091,0.7275449101796407,61,30,0.08522727272727272,18,334

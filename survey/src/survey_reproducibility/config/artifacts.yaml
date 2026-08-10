@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "defaults": {
+    "kind": "table",
+    "public_status": "public_aggregate",
+    "destinations": [
+      "tables"
+    ],
+    "required": true
+  },
+  "artifacts": {
+    "00_Methods_Flow": {
+      "required_columns": [
+        "stage",
+        "n",
+        "share_of_collected",
+        "note"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "00_QC_Flag_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "00_QC_Verdicts": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "00_Readiness_Checks": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "01_Profile_Summary": {
+      "required_columns": [
+        "variable",
+        "category",
+        "n",
+        "share"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "02_Exposure_Summary": {
+      "required_columns": [
+        "approach",
+        "approach_label",
+        "experience_state",
+        "n",
+        "total",
+        "share"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "03_Criterion_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "03_Q90_Weighted_Score_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "03_Score_Summary": {
+      "required_columns": [
+        "approach",
+        "approach_label",
+        "metric",
+        "metric_interpretation",
+        "n_respondents_with_score",
+        "mean",
+        "mean_ci95_low_bootstrap",
+        "mean_ci95_high_bootstrap",
+        "median",
+        "std",
+        "min",
+        "max",
+        "mean_weight_coverage"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "04_Direct_Context_Share": {
+      "required_columns": [
+        "context",
+        "recommended_strategy",
+        "n",
+        "total",
+        "share"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "04_Direct_Winner_Share": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "04_Direct_Winner_Top": {
+      "required_columns": [
+        "dimension",
+        "criterion",
+        "top_winner",
+        "top_n",
+        "total",
+        "top_share",
+        "second_winner",
+        "second_share",
+        "top_margin"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "04_Q90_Empirical_Weights": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "05_Hybrid_Contribution_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "05_Hybrid_Effects_By_Reference": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "05_Hybrid_Effects_Summary": {
+      "required_columns": [
+        "selected_combination",
+        "outcome",
+        "n_answered",
+        "n_scored",
+        "mean_effect_score",
+        "median_effect_score",
+        "better_n",
+        "no_meaningful_difference_n",
+        "worse_n",
+        "better_share_scored",
+        "no_meaningful_difference_share_scored",
+        "worse_share_scored",
+        "unable_to_assess_n"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "05_Hybrid_Reference_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "05_Hybrid_Usage_Summary": {
+      "required_columns": [
+        "combination",
+        "n_primary_respondents",
+        "used_or_observed_n",
+        "used_or_observed_share",
+        "selected_for_detailed_evaluation_n",
+        "most_common_frequency"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Exploratory_Statistics": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Index_Posthoc_Stability": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Index_Weighting_Sensitivity": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Score_Coverage_Attrition": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Score_Coverage_Excluded_Profile": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Score_Coverage_Sensitivity": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Score_Coverage_Transition": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "06_Score_Coverage_Transition_Tests": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "08_Candidate_Context_Rules": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Q90_Weighting_Sensitivity": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Conclusion": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Direct_Comparison": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Direct_Context": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Hybrid_Usage": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Inclusion_Flow": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Score_Delta": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "10_Sensitivity_Score_Summary": {
+      "required_columns": [
+        "scenario_id",
+        "scenario_label",
+        "scenario_n_responses",
+        "approach",
+        "approach_label",
+        "metric",
+        "metric_interpretation",
+        "n_respondents_with_score",
+        "mean",
+        "mean_ci95_low_bootstrap",
+        "mean_ci95_high_bootstrap",
+        "median",
+        "std",
+        "min",
+        "max",
+        "mean_weight_coverage"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Attitude_Agreement_Summary": {
+      "required_columns": [
+        "source_question",
+        "scope_label",
+        "statement",
+        "n_answered",
+        "n_scored",
+        "mean_agreement_score",
+        "strongly_agree_n",
+        "agree_or_strongly_agree_n",
+        "agree_or_strongly_agree_share_answered",
+        "agree_or_strongly_agree_share_substantive",
+        "neutral_n",
+        "disagree_or_strongly_disagree_n",
+        "disagree_or_strongly_disagree_share_answered",
+        "unable_to_assess_n",
+        "substantive_n"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Confidence_By_Exposure": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Confidence_Score_Sensitivity": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Confidence_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Direct_Evidence_Basis": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Future_Use_Trend": {
+      "required_columns": [
+        "source_question",
+        "approach",
+        "expected_change",
+        "n",
+        "total_answered",
+        "share"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Governance_Policy_Summary": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Hybrid_Responsibility_Clarity": {
+      "required_columns": [
+        "source_question",
+        "responsibility_area",
+        "n_answered",
+        "n_scored",
+        "mean_clarity_score",
+        "clear_or_very_clear_n",
+        "clear_or_very_clear_share_answered",
+        "clear_or_very_clear_share_substantive",
+        "moderately_clear_n",
+        "unclear_or_very_unclear_n",
+        "unclear_or_very_unclear_share_answered",
+        "unable_to_assess_n",
+        "substantive_n"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "11_Overall_Recommendation": {
+      "required_columns": [
+        "recommendation",
+        "n",
+        "total_answered",
+        "share"
+      ],
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "12_Adoption_Conditions_Summary": {},
+    "12_Approach_Context_Summary": {
+      "required_columns": [
+        "approach",
+        "approach_label",
+        "category",
+        "n",
+        "denominator",
+        "share"
+      ]
+    },
+    "12_Approach_Duration_Summary": {},
+    "12_Approach_Frequency_Summary": {},
+    "12_Approach_Lifecycle_Summary": {
+      "required_columns": [
+        "approach",
+        "approach_label",
+        "category",
+        "n",
+        "denominator",
+        "share"
+      ]
+    },
+    "12_Approach_Maturity_Summary": {},
+    "12_Approach_Motivation_Summary": {},
+    "12_Approach_Validation_Practices_Summary": {},
+    "12_Direct_Importance_Summary": {},
+    "12_Exploratory_Heterogeneity": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "12_Future_Hybrid_Combination": {},
+    "12_Future_Intention_By_Exposure": {},
+    "12_Governance_Controls_Summary": {
+      "required_columns": [
+        "source_question",
+        "question_label",
+        "option",
+        "n",
+        "respondents_answering",
+        "share_of_answering"
+      ]
+    },
+    "12_Hybrid_Context_Summary": {},
+    "12_Hybrid_Duration_Summary": {},
+    "12_Hybrid_Frequency_Summary": {},
+    "12_Hybrid_Lifecycle_Summary": {},
+    "12_Hybrid_Maturity_Summary": {},
+    "12_Hybrid_Motivation_Summary": {},
+    "12_Item_Response_Audit": {
+      "destinations": [
+        "tables",
+        "article_workbook"
+      ]
+    },
+    "12_NonUse_Barriers_Summary": {},
+    "12_Sensitive_Info_Summary": {},
+    "12_Tool_Environment_Summary": {},
+    "13_Selected_Checkbox_Summary": {}
+  }
+}

@@ -1,0 +1,116 @@
+﻿transition_status,profile_variable,category,n,denominator,share_within_transition
+complete_in_both,__overall__,__all__,102,102,1.0
+complete_in_both,profile_segment,architect_or_lead,21,102,0.20588235294117646
+complete_in_both,profile_segment,business_or_citizen,10,102,0.09803921568627451
+complete_in_both,profile_segment,consultant_governance_manager,4,102,0.0392156862745098
+complete_in_both,profile_segment,data_ai_engineer,15,102,0.14705882352941177
+complete_in_both,profile_segment,developer,20,102,0.19607843137254902
+complete_in_both,profile_segment,educator_researcher,11,102,0.10784313725490197
+complete_in_both,profile_segment,qa_devops_security,13,102,0.12745098039215685
+complete_in_both,profile_segment,student,8,102,0.0784313725490196
+complete_in_both,experience,1 to 2 years,15,102,0.14705882352941177
+complete_in_both,experience,3 to 5 years,21,102,0.20588235294117646
+complete_in_both,experience,6 to 10 years,30,102,0.29411764705882354
+complete_in_both,experience,Less than 1 year,12,102,0.11764705882352941
+complete_in_both,experience,More than 10 years,22,102,0.21568627450980393
+complete_in_both,experience,"No professional experience, but practical academic/project experience",2,102,0.0196078431372549
+complete_in_both,programming_background,Basic programming knowledge,11,102,0.10784313725490197
+complete_in_both,programming_background,"Mainly LCNC, no-code, or business-user background",5,102,0.049019607843137254
+complete_in_both,programming_background,"Mainly management, research, education, or governance background",3,102,0.029411764705882353
+complete_in_both,programming_background,Moderate programming background,29,102,0.28431372549019607
+complete_in_both,programming_background,Strong programming background,54,102,0.5294117647058824
+complete_in_both,sector,"Banking, finance, or insurance",5,102,0.049019607843137254
+complete_in_both,sector,Education or research,12,102,0.11764705882352941
+complete_in_both,sector,Healthcare or pharmaceutical,2,102,0.0196078431372549
+complete_in_both,sector,"Manufacturing, automotive, or aerospace",6,102,0.058823529411764705
+complete_in_both,sector,Professional services or consulting,11,102,0.10784313725490197
+complete_in_both,sector,Public sector or administration,8,102,0.0784313725490196
+complete_in_both,sector,"Retail, or e-commerce",5,102,0.049019607843137254
+complete_in_both,sector,"Technology, software, or telecommunications",47,102,0.46078431372549017
+complete_in_both,sector,"Transport, logistics, energy, or utilities",6,102,0.058823529411764705
+complete_in_both,organisation_size,Independent or micro-organisation: 1 to 9 people,11,102,0.10784313725490197
+complete_in_both,organisation_size,"Large: 250 to 4,999",38,102,0.37254901960784315
+complete_in_both,organisation_size,Medium: 50 to 249,26,102,0.2549019607843137
+complete_in_both,organisation_size,Small: 10 to 49,12,102,0.11764705882352941
+complete_in_both,organisation_size,"Very large: 5,000 or more",15,102,0.14705882352941177
+complete_in_both,region,Africa,38,102,0.37254901960784315
+complete_in_both,region,Asia,21,102,0.20588235294117646
+complete_in_both,region,Europe,24,102,0.23529411764705882
+complete_in_both,region,North America,15,102,0.14705882352941177
+complete_in_both,region,Oceania,4,102,0.0392156862745098
+excluded_by_primary_coverage_rule,__overall__,__all__,38,38,1.0
+excluded_by_primary_coverage_rule,profile_segment,architect_or_lead,6,38,0.15789473684210525
+excluded_by_primary_coverage_rule,profile_segment,business_or_citizen,6,38,0.15789473684210525
+excluded_by_primary_coverage_rule,profile_segment,consultant_governance_manager,1,38,0.02631578947368421
+excluded_by_primary_coverage_rule,profile_segment,data_ai_engineer,7,38,0.18421052631578946
+excluded_by_primary_coverage_rule,profile_segment,developer,5,38,0.13157894736842105
+excluded_by_primary_coverage_rule,profile_segment,educator_researcher,4,38,0.10526315789473684
+excluded_by_primary_coverage_rule,profile_segment,qa_devops_security,7,38,0.18421052631578946
+excluded_by_primary_coverage_rule,profile_segment,student,2,38,0.05263157894736842
+excluded_by_primary_coverage_rule,experience,1 to 2 years,7,38,0.18421052631578946
+excluded_by_primary_coverage_rule,experience,3 to 5 years,12,38,0.3157894736842105
+excluded_by_primary_coverage_rule,experience,6 to 10 years,8,38,0.21052631578947367
+excluded_by_primary_coverage_rule,experience,Less than 1 year,1,38,0.02631578947368421
+excluded_by_primary_coverage_rule,experience,More than 10 years,10,38,0.2631578947368421
+excluded_by_primary_coverage_rule,programming_background,Basic programming knowledge,2,38,0.05263157894736842
+excluded_by_primary_coverage_rule,programming_background,"Mainly LCNC, no-code, or business-user background",4,38,0.10526315789473684
+excluded_by_primary_coverage_rule,programming_background,"Mainly management, research, education, or governance background",1,38,0.02631578947368421
+excluded_by_primary_coverage_rule,programming_background,Moderate programming background,13,38,0.34210526315789475
+excluded_by_primary_coverage_rule,programming_background,Strong programming background,18,38,0.47368421052631576
+excluded_by_primary_coverage_rule,sector,"Banking, finance, or insurance",3,38,0.07894736842105263
+excluded_by_primary_coverage_rule,sector,Education or research,6,38,0.15789473684210525
+excluded_by_primary_coverage_rule,sector,Healthcare or pharmaceutical,1,38,0.02631578947368421
+excluded_by_primary_coverage_rule,sector,"Manufacturing, automotive, or aerospace",4,38,0.10526315789473684
+excluded_by_primary_coverage_rule,sector,Professional services or consulting,9,38,0.23684210526315788
+excluded_by_primary_coverage_rule,sector,Public sector or administration,3,38,0.07894736842105263
+excluded_by_primary_coverage_rule,sector,"Retail, or e-commerce",1,38,0.02631578947368421
+excluded_by_primary_coverage_rule,sector,"Technology, software, or telecommunications",11,38,0.2894736842105263
+excluded_by_primary_coverage_rule,organisation_size,Independent or micro-organisation: 1 to 9 people,6,38,0.15789473684210525
+excluded_by_primary_coverage_rule,organisation_size,"Large: 250 to 4,999",11,38,0.2894736842105263
+excluded_by_primary_coverage_rule,organisation_size,Medium: 50 to 249,10,38,0.2631578947368421
+excluded_by_primary_coverage_rule,organisation_size,Small: 10 to 49,7,38,0.18421052631578946
+excluded_by_primary_coverage_rule,organisation_size,"Very large: 5,000 or more",4,38,0.10526315789473684
+excluded_by_primary_coverage_rule,region,Africa,21,38,0.5526315789473685
+excluded_by_primary_coverage_rule,region,Asia,7,38,0.18421052631578946
+excluded_by_primary_coverage_rule,region,Europe,5,38,0.13157894736842105
+excluded_by_primary_coverage_rule,region,North America,2,38,0.05263157894736842
+excluded_by_primary_coverage_rule,region,Oceania,3,38,0.07894736842105263
+not_complete_under_reference,__overall__,__all__,212,212,1.0
+not_complete_under_reference,profile_segment,architect_or_lead,23,212,0.10849056603773585
+not_complete_under_reference,profile_segment,business_or_citizen,45,212,0.21226415094339623
+not_complete_under_reference,profile_segment,consultant_governance_manager,7,212,0.0330188679245283
+not_complete_under_reference,profile_segment,data_ai_engineer,10,212,0.04716981132075472
+not_complete_under_reference,profile_segment,developer,50,212,0.2358490566037736
+not_complete_under_reference,profile_segment,educator_researcher,29,212,0.13679245283018868
+not_complete_under_reference,profile_segment,qa_devops_security,28,212,0.1320754716981132
+not_complete_under_reference,profile_segment,student,20,212,0.09433962264150944
+not_complete_under_reference,experience,1 to 2 years,40,212,0.18867924528301888
+not_complete_under_reference,experience,3 to 5 years,55,212,0.25943396226415094
+not_complete_under_reference,experience,6 to 10 years,58,212,0.27358490566037735
+not_complete_under_reference,experience,Less than 1 year,15,212,0.07075471698113207
+not_complete_under_reference,experience,More than 10 years,38,212,0.1792452830188679
+not_complete_under_reference,experience,"No professional experience, but practical academic/project experience",6,212,0.02830188679245283
+not_complete_under_reference,programming_background,Basic programming knowledge,16,212,0.07547169811320754
+not_complete_under_reference,programming_background,"Mainly LCNC, no-code, or business-user background",16,212,0.07547169811320754
+not_complete_under_reference,programming_background,"Mainly management, research, education, or governance background",18,212,0.08490566037735849
+not_complete_under_reference,programming_background,Moderate programming background,58,212,0.27358490566037735
+not_complete_under_reference,programming_background,Strong programming background,104,212,0.49056603773584906
+not_complete_under_reference,sector,"Banking, finance, or insurance",25,212,0.1179245283018868
+not_complete_under_reference,sector,Education or research,33,212,0.15566037735849056
+not_complete_under_reference,sector,Healthcare or pharmaceutical,9,212,0.04245283018867924
+not_complete_under_reference,sector,"Manufacturing, automotive, or aerospace",10,212,0.04716981132075472
+not_complete_under_reference,sector,Professional services or consulting,30,212,0.14150943396226415
+not_complete_under_reference,sector,Public sector or administration,19,212,0.08962264150943396
+not_complete_under_reference,sector,"Retail, or e-commerce",15,212,0.07075471698113207
+not_complete_under_reference,sector,"Technology, software, or telecommunications",62,212,0.29245283018867924
+not_complete_under_reference,sector,"Transport, logistics, energy, or utilities",9,212,0.04245283018867924
+not_complete_under_reference,organisation_size,Independent or micro-organisation: 1 to 9 people,19,212,0.08962264150943396
+not_complete_under_reference,organisation_size,"Large: 250 to 4,999",86,212,0.4056603773584906
+not_complete_under_reference,organisation_size,Medium: 50 to 249,53,212,0.25
+not_complete_under_reference,organisation_size,Small: 10 to 49,25,212,0.1179245283018868
+not_complete_under_reference,organisation_size,"Very large: 5,000 or more",29,212,0.13679245283018868
+not_complete_under_reference,region,Africa,78,212,0.36792452830188677
+not_complete_under_reference,region,Asia,40,212,0.18867924528301888
+not_complete_under_reference,region,Europe,52,212,0.24528301886792453
+not_complete_under_reference,region,North America,32,212,0.1509433962264151
+not_complete_under_reference,region,Oceania,10,212,0.04716981132075472

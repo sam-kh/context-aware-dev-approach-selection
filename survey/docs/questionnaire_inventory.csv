@@ -1,0 +1,100 @@
+﻿question_id,section_id,section_title,question_type,title,n_options,n_rows,n_columns,analytical_scope,public_reporting_status
+Q01,S00,Comparative Evaluation of Software Development Approaches and Hybrid Strategies,mc,I have read the information above and voluntarily agree to participate in this study.,2,0,0,included_q01_q99,aggregate_reporting_only
+Q02,S01,S01. Eligibility,mc,"Are you involved in software development or in related technology decisions, research, or education?",2,0,0,included_q01_q99,aggregate_reporting_only
+Q03,S02,S02. Respondent Profile,mc,Which option best describes your primary role?,16,0,0,included_q01_q99,aggregate_reporting_only
+Q04,S02,S02. Respondent Profile,mc,How much practical software-development experience do you have?,7,0,0,included_q01_q99,aggregate_reporting_only
+Q05,S02,S02. Respondent Profile,mc,How would you describe your programming background?,6,0,0,included_q01_q99,aggregate_reporting_only
+Q06,S02,S02. Respondent Profile,checkbox,How are you involved with software-development approaches or tools?,9,0,0,included_q01_q99,aggregate_reporting_only
+Q07,S02,S02. Respondent Profile,mc,In which sector do you mainly work or study?,11,0,0,included_q01_q99,aggregate_reporting_only
+Q08,S02,S02. Respondent Profile,mc,What is the approximate size of your main organisation?,7,0,0,included_q01_q99,aggregate_reporting_only
+Q09,S02,S02. Respondent Profile,mc,What is your geographic region?,7,0,0,included_q01_q99,aggregate_reporting_only
+Q10,S03,S03. A1 Traditional Code-Centric Development,mc,What is your experience with A1 Traditional?,5,0,0,included_q01_q99,aggregate_reporting_only
+Q11,S04,S04. A1 Detailed Experience with traditional code-centric development,checkbox,"Which traditional-development tools, environments, or internal solutions have you used, observed, or built?",18,0,0,included_q01_q99,aggregate_reporting_only
+Q12,S04,S04. A1 Detailed Experience with traditional code-centric development,mc,Use or observation frequency,6,0,0,included_q01_q99,aggregate_reporting_only
+Q13,S04,S04. A1 Detailed Experience with traditional code-centric development,mc,Use or observation duration,6,0,0,included_q01_q99,aggregate_reporting_only
+Q14,S04,S04. A1 Detailed Experience with traditional code-centric development,mc,Most advanced observed use,7,0,0,included_q01_q99,aggregate_reporting_only
+Q15,S04,S04. A1 Detailed Experience with traditional code-centric development,checkbox,Project contexts,13,0,0,included_q01_q99,aggregate_reporting_only
+Q16,S04,S04. A1 Detailed Experience with traditional code-centric development,checkbox,Software lifecycle phases,9,0,0,included_q01_q99,aggregate_reporting_only
+Q17,S04,S04. A1 Detailed Experience with traditional code-centric development,checkbox,Motivations for use,17,0,0,included_q01_q99,aggregate_reporting_only
+Q18,S04,S04. A1 Detailed Experience with traditional code-centric development,grid,Technical evaluation ratings,0,13,6,included_q01_q99,aggregate_reporting_only
+Q19,S04,S04. A1 Detailed Experience with traditional code-centric development,grid,Organizational and human evaluation ratings,0,10,6,included_q01_q99,aggregate_reporting_only
+Q20,S04,S04. A1 Detailed Experience with traditional code-centric development,grid,Governance or supervision burden,0,5,6,included_q01_q99,aggregate_reporting_only
+Q21,S04,S04. A1 Detailed Experience with traditional code-centric development,mc,Validation frequency,7,0,0,included_q01_q99,aggregate_reporting_only
+Q22,S04,S04. A1 Detailed Experience with traditional code-centric development,checkbox,Validation practices,12,0,0,included_q01_q99,aggregate_reporting_only
+Q23,S04,S04. A1 Detailed Experience with traditional code-centric development,checkbox,Which main challenges have you encountered or observed?,11,0,0,included_q01_q99,aggregate_reporting_only
+Q24,S05,S05. A1 Non-Use or Limited Familiarity with traditional code-centric development,checkbox,What has limited your use of this approach?,12,0,0,included_q01_q99,aggregate_reporting_only
+Q25,S05,S05. A1 Non-Use or Limited Familiarity with traditional code-centric development,mc,Future-use intention,4,0,0,included_q01_q99,aggregate_reporting_only
+Q26,S06,S06. A2 Low-Code/No-Code,mc,What is your experience with A2 LCNC?,5,0,0,included_q01_q99,aggregate_reporting_only
+Q27,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,"Which type of LCNC environment have you used, observed, or built internally?",13,0,0,included_q01_q99,aggregate_reporting_only
+Q28,S07,S07. A2 Detailed Experience with Low-Code/No-Code,mc,Use or observation frequency,6,0,0,included_q01_q99,aggregate_reporting_only
+Q29,S07,S07. A2 Detailed Experience with Low-Code/No-Code,mc,Use or observation duration,6,0,0,included_q01_q99,aggregate_reporting_only
+Q30,S07,S07. A2 Detailed Experience with Low-Code/No-Code,mc,Most advanced observed use,7,0,0,included_q01_q99,aggregate_reporting_only
+Q31,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,Project contexts,13,0,0,included_q01_q99,aggregate_reporting_only
+Q32,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,Software lifecycle phases,9,0,0,included_q01_q99,aggregate_reporting_only
+Q33,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,Motivations for use,17,0,0,included_q01_q99,aggregate_reporting_only
+Q34,S07,S07. A2 Detailed Experience with Low-Code/No-Code,grid,Technical evaluation ratings,0,12,6,included_q01_q99,aggregate_reporting_only
+Q35,S07,S07. A2 Detailed Experience with Low-Code/No-Code,grid,Organizational and human evaluation ratings,0,11,6,included_q01_q99,aggregate_reporting_only
+Q36,S07,S07. A2 Detailed Experience with Low-Code/No-Code,grid,Governance or supervision burden,0,5,6,included_q01_q99,aggregate_reporting_only
+Q37,S07,S07. A2 Detailed Experience with Low-Code/No-Code,mc,Validation frequency,7,0,0,included_q01_q99,aggregate_reporting_only
+Q38,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,Validation practices,12,0,0,included_q01_q99,aggregate_reporting_only
+Q39,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,Which LCNC-specific benefits have you observed?,9,0,0,included_q01_q99,aggregate_reporting_only
+Q40,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,Which LCNC-specific limitations or risks have you observed?,14,0,0,included_q01_q99,aggregate_reporting_only
+Q41,S07,S07. A2 Detailed Experience with Low-Code/No-Code,checkbox,What is needed before an LCNC application enters production?,9,0,0,included_q01_q99,aggregate_reporting_only
+Q42,S08,S08. A2 Non-Use or Limited Familiarity,checkbox,What has limited your use of LCNC development?,13,0,0,included_q01_q99,aggregate_reporting_only
+Q43,S08,S08. A2 Non-Use or Limited Familiarity,mc,Future-use intention,4,0,0,included_q01_q99,aggregate_reporting_only
+Q44,S09,S09. A3 GenAI-Assisted Development,mc,What is your experience with A3 GenAI-assisted?,5,0,0,included_q01_q99,aggregate_reporting_only
+Q45,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,"Which type of GenAI development tool have you used, observed, or built internally?",13,0,0,included_q01_q99,aggregate_reporting_only
+Q46,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,mc,Use or observation frequency,6,0,0,included_q01_q99,aggregate_reporting_only
+Q47,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,mc,Use or observation duration,6,0,0,included_q01_q99,aggregate_reporting_only
+Q48,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,mc,Most advanced observed use,7,0,0,included_q01_q99,aggregate_reporting_only
+Q49,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,Project contexts,13,0,0,included_q01_q99,aggregate_reporting_only
+Q50,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,Software lifecycle phases,9,0,0,included_q01_q99,aggregate_reporting_only
+Q51,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,Motivations for use,17,0,0,included_q01_q99,aggregate_reporting_only
+Q52,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,grid,Technical evaluation ratings,0,12,6,included_q01_q99,aggregate_reporting_only
+Q53,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,grid,Organizational and human evaluation ratings,0,10,6,included_q01_q99,aggregate_reporting_only
+Q54,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,grid,Governance or supervision burden,0,5,6,included_q01_q99,aggregate_reporting_only
+Q55,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,Which activities have you used or observed GenAI supporting?,13,0,0,included_q01_q99,aggregate_reporting_only
+Q56,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,mc,Validation frequency,7,0,0,included_q01_q99,aggregate_reporting_only
+Q57,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,Validation practices,12,0,0,included_q01_q99,aggregate_reporting_only
+Q58,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,checkbox,Which GenAI-specific risks or challenges have you observed?,15,0,0,included_q01_q99,aggregate_reporting_only
+Q59,S10,S10. A3 Detailed Experience with GenAI-Assisted Development,grid,How much do you agree with these statements about GenAI?,0,8,6,included_q01_q99,aggregate_reporting_only
+Q60,S11,S11. A3 Non-Use or Limited Familiarity,checkbox,What has limited your use of GenAI-assisted development?,12,0,0,included_q01_q99,aggregate_reporting_only
+Q61,S11,S11. A3 Non-Use or Limited Familiarity,mc,Future-use intention,4,0,0,included_q01_q99,aggregate_reporting_only
+Q62,S12,S12. A4 Hybrid Development Strategy,mc,What is your experience with A4 Hybrid?,5,0,0,included_q01_q99,aggregate_reporting_only
+Q63,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"For each hybrid combination, how often have you used or observed it?",0,4,8,included_q01_q99,aggregate_reporting_only
+Q64,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,For how long have you used or observed each hybrid combination?,0,4,7,included_q01_q99,aggregate_reporting_only
+Q65,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,What is the most advanced use you have seen for each hybrid combination?,0,4,8,included_q01_q99,aggregate_reporting_only
+Q66,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkboxGrid,In which project contexts have you used or observed each hybrid combination?,0,4,14,included_q01_q99,aggregate_reporting_only
+Q67,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkboxGrid,In which software-lifecycle phases have you used or observed each hybrid combination?,0,4,10,included_q01_q99,aggregate_reporting_only
+Q68,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkboxGrid,What mainly motivated the use of each hybrid combination?,0,4,12,included_q01_q99,aggregate_reporting_only
+Q69,S13,S13. A4 Detailed Experience with a Hybrid Strategy,mc,Which hybrid combination should your following detailed evaluation mainly refer to?,6,0,0,included_q01_q99,aggregate_reporting_only
+Q70,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"Based on the hybrid combination selected above, or on your overall hybrid experience if selected, how would you rate the hybrid strategy on these technical criteria?",0,12,6,included_q01_q99,aggregate_reporting_only
+Q71,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"Based on the hybrid combination selected above, or on your overall hybrid experience if selected, how would you rate its organisational and human impact?",0,11,6,included_q01_q99,aggregate_reporting_only
+Q72,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"Based on the hybrid combination selected above, or on your overall hybrid experience if selected, how much governance or supervision does this hybrid strategy require?",0,5,6,included_q01_q99,aggregate_reporting_only
+Q73,S13,S13. A4 Detailed Experience with a Hybrid Strategy,mc,"Based on the hybrid combination selected above, how often are artefacts produced through this hybrid strategy reviewed or tested before deployment?",7,0,0,included_q01_q99,aggregate_reporting_only
+Q74,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkbox,"Based on the hybrid combination selected above, how are artefacts produced through this hybrid strategy validated?",12,0,0,included_q01_q99,aggregate_reporting_only
+Q75,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkbox,"For the hybrid combinations you used or observed, how were the approaches combined?",8,0,0,included_q01_q99,aggregate_reporting_only
+Q76,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkbox,Where did teams switch between or combine approaches?,9,0,0,included_q01_q99,aggregate_reporting_only
+Q77,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"In hybrid projects, how clear is responsibility for each of the following?",0,3,6,included_q01_q99,aggregate_reporting_only
+Q78,S13,S13. A4 Detailed Experience with a Hybrid Strategy,checkbox,Which hybrid-specific challenges have you observed?,13,0,0,included_q01_q99,aggregate_reporting_only
+Q79,S13,S13. A4 Detailed Experience with a Hybrid Strategy,mc,"For the hybrid combination selected above, which single-approach alternative is the most appropriate reference?",5,0,0,included_q01_q99,aggregate_reporting_only
+Q80,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"Compared with the selected single-approach reference, how did the selected hybrid combination affect these outcomes?",0,11,6,included_q01_q99,aggregate_reporting_only
+Q81,S13,S13. A4 Detailed Experience with a Hybrid Strategy,grid,"For the selected hybrid combination, which component appeared to contribute most to each observed benefit?",0,7,5,included_q01_q99,aggregate_reporting_only
+Q82,S14,S14. A4 Non-Use or Limited Familiarity with Hybrid Strategies,checkbox,What has limited your use of hybrid development?,11,0,0,included_q01_q99,aggregate_reporting_only
+Q83,S14,S14. A4 Non-Use or Limited Familiarity with Hybrid Strategies,mc,Future-use intention for hybrid development,4,0,0,included_q01_q99,aggregate_reporting_only
+Q84,S14,S14. A4 Non-Use or Limited Familiarity with Hybrid Strategies,mc,Which future hybrid combination seems most plausible?,7,0,0,included_q01_q99,aggregate_reporting_only
+Q85,S15,S15. Base-Approach Comparison Eligibility,mc,Have you personally used at least two base approaches in the same project or in comparable project contexts?,3,0,0,included_q01_q99,aggregate_reporting_only
+Q86,S16,S16. Direct Comparison of Base Approaches,checkbox,Which base approaches can you compare from your own direct use?,3,0,0,included_q01_q99,aggregate_reporting_only
+Q87,S16,S16. Direct Comparison of Base Approaches,grid,Which base approach performed best on each technical criterion?,0,0,6,included_q01_q99,aggregate_reporting_only
+Q88,S16,S16. Direct Comparison of Base Approaches,grid,Which base approach performed best on each cross-cutting criterion?,0,4,6,included_q01_q99,aggregate_reporting_only
+Q89,S16,S16. Direct Comparison of Base Approaches,grid,Which development strategy is most suitable for each project context?,0,13,9,included_q01_q99,aggregate_reporting_only
+Q90,S16,S16. Direct Comparison of Base Approaches,grid,How important are these criteria when selecting an approach or strategy?,0,13,6,included_q01_q99,aggregate_reporting_only
+Q91,S16,S16. Direct Comparison of Base Approaches,checkbox,What evidence supports your comparison or strategy selection?,8,0,0,included_q01_q99,aggregate_reporting_only
+Q92,S17,"S17. Governance, Human Factors, and Future Use",grid,What guidance does your organisation have for each approach or strategy?,0,4,5,included_q01_q99,aggregate_reporting_only
+Q93,S17,"S17. Governance, Human Factors, and Future Use",checkbox,Which controls are used before automated artefacts are deployed?,11,0,0,included_q01_q99,aggregate_reporting_only
+Q94,S17,"S17. Governance, Human Factors, and Future Use",checkbox,How is sensitive information protected when using LCNC or GenAI?,10,0,0,included_q01_q99,aggregate_reporting_only
+Q95,S17,"S17. Governance, Human Factors, and Future Use",grid,How much do you agree with these statements?,0,9,6,included_q01_q99,aggregate_reporting_only
+Q96,S17,"S17. Governance, Human Factors, and Future Use",grid,How will your use of each approach or strategy change over two years?,0,4,7,included_q01_q99,aggregate_reporting_only
+Q97,S17,"S17. Governance, Human Factors, and Future Use",checkbox,"What would most increase adoption of LCNC, GenAI, or hybrid development?",12,0,0,included_q01_q99,aggregate_reporting_only
+Q98,S17,"S17. Governance, Human Factors, and Future Use",mc,Which recommendation best reflects your current view?,9,0,0,included_q01_q99,aggregate_reporting_only
+Q99,S18,S18. Final Confidence and Open Feedback,grid,Please answer both rows.,0,2,5,included_q01_q99,aggregate_reporting_only

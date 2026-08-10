@@ -1,0 +1,8 @@
+﻿source_question,analysis_population,category,n,n_eligible,n_reached_proxy,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+Q84,A4 non-use or limited-familiarity route,H1: Traditional development + GenAI,9,47,47,47,0,42,5,0.19148936170212766,0.19148936170212766,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q84,A4 non-use or limited-familiarity route,H2: Traditional development + LCNC,4,47,47,47,0,42,5,0.0851063829787234,0.0851063829787234,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q84,A4 non-use or limited-familiarity route,H3: LCNC + GenAI,10,47,47,47,0,42,5,0.2127659574468085,0.2127659574468085,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q84,A4 non-use or limited-familiarity route,H4: Traditional development + LCNC + GenAI,8,47,47,47,0,42,5,0.1702127659574468,0.1702127659574468,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q84,A4 non-use or limited-familiarity route,Other,0,47,47,47,0,42,5,0.0,0.0,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q84,A4 non-use or limited-familiarity route,I do not expect to use a hybrid strategy,11,47,47,47,0,42,5,0.23404255319148937,0.23404255319148937,n_answered for share_of_answering; n_eligible for share_of_eligible
+Q84,A4 non-use or limited-familiarity route,I do not know,5,47,47,47,0,42,5,0.10638297872340426,0.10638297872340426,n_answered for share_of_answering; n_eligible for share_of_eligible

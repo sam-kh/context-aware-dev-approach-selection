@@ -1,0 +1,46 @@
+{
+  "approaches": {
+    "A1": "A1 Traditional code-centric development",
+    "A2": "A2 LCNC development",
+    "A3": "A3 GenAI-assisted development",
+    "A4": "A4 Hybrid development"
+  },
+  "approach_labels": {
+    "A1 Traditional": ["A1", "A1"],
+    "A2 LCNC": ["A2", "A2"],
+    "A3 GenAI-assisted": ["A3", "A3"],
+    "A3 GenAI": ["A3", "A3"],
+    "A4 Hybrid": ["A4", "A4"],
+    "Primarily A1 Traditional": ["A1", "A1"],
+    "Primarily A1 Traditional development": ["A1", "A1"],
+    "Primarily A2 LCNC": ["A2", "A2"],
+    "Primarily A3 GenAI-assisted": ["A3", "A3"],
+    "Primarily A3 GenAI-assisted development": ["A3", "A3"]
+  },
+  "hybrids": {
+    "H1: Traditional development + GenAI": ["H1", "H1 Traditional + GenAI", "A4 Hybrid development"],
+    "H2: Traditional development + LCNC": ["H2", "H2 Traditional + LCNC", "A4 Hybrid development"],
+    "H3: LCNC + GenAI": ["H3", "H3 LCNC + GenAI", "A4 Hybrid development"],
+    "H4: Traditional development + LCNC + GenAI": ["H4", "H4 Traditional + LCNC + GenAI", "A4 Hybrid development"]
+  },
+  "contexts": {
+    "Prototype, MVP, or proof of concept": "C1 Prototype / MVP / proof of concept",
+    "Internal business application or workflow": "C2 Internal business application or workflow",
+    "Enterprise system": "C3 Enterprise system",
+    "Critical or safety-sensitive system": "C4 Critical / safety-sensitive system",
+    "Security-sensitive or regulated system": "C5 Security-sensitive or regulated system",
+    "Web or mobile application": "C6 Web or mobile application",
+    "Data-driven or AI-based application": "C7 Data-driven or AI-based application",
+    "Educational or training context": "C8 Educational or training context",
+    "Workflow automation or dashboard": "C9 Workflow automation or dashboard",
+    "Legacy-system modernisation": "C10 Legacy modernization",
+    "Open-source or collaborative development": "C11 Open-source or collaborative development",
+    "General software engineering without a specific context": "C0 General software engineering / no dominant application domain"
+  },
+  "strategy_special": {
+    "Context-dependent": ["CTX", "Context-dependent recommendation"],
+    "Cannot assess": ["NA", "Cannot assess"],
+    "No meaningful difference": ["EQ", "No meaningful difference"],
+    "Cannot compare": ["NA", "Cannot compare"]
+  }
+}

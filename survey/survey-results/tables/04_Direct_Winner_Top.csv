@@ -1,0 +1,15 @@
+﻿dimension,criterion,top_winner,top_n,total,top_share,second_winner,second_share,top_margin
+cross_cutting_best,Cost efficiency,A3 GenAI,83,186,0.44623655913978494,A2 LCNC,0.22580645161290322,0.22043010752688172
+cross_cutting_best,Flexibility and customisation,A1 Traditional,89,186,0.478494623655914,A3 GenAI,0.27419354838709675,0.20430107526881724
+cross_cutting_best,Integration with existing systems,A1 Traditional,100,186,0.5376344086021505,Context-dependent,0.16129032258064516,0.3763440860215054
+cross_cutting_best,Long-term ownership and control,A1 Traditional,120,186,0.6451612903225806,Context-dependent,0.1774193548387097,0.46774193548387094
+technical_best,Automation capability,A3 GenAI,105,186,0.5645161290322581,A2 LCNC,0.20967741935483872,0.3548387096774194
+technical_best,Correctness,A1 Traditional,107,186,0.5752688172043011,A3 GenAI,0.16129032258064516,0.413978494623656
+technical_best,Development speed,A3 GenAI,92,186,0.4946236559139785,A2 LCNC,0.22043010752688172,0.27419354838709675
+technical_best,Maintainability,A1 Traditional,118,186,0.6344086021505376,A2 LCNC,0.11827956989247312,0.5161290322580645
+technical_best,Output quality,A1 Traditional,70,186,0.3763440860215054,Context-dependent,0.24193548387096775,0.13440860215053763
+technical_best,Productivity,A3 GenAI,87,186,0.46774193548387094,A2 LCNC,0.16666666666666666,0.30107526881720426
+technical_best,Reliability,A1 Traditional,124,186,0.6666666666666666,Context-dependent,0.13440860215053763,0.532258064516129
+technical_best,Scalability,A1 Traditional,89,186,0.478494623655914,Context-dependent,0.24731182795698925,0.23118279569892475
+technical_best,Security,A1 Traditional,116,186,0.6236559139784946,Context-dependent,0.15053763440860216,0.4731182795698925
+technical_best,Technical performance,A1 Traditional,105,186,0.5645161290322581,Context-dependent,0.20967741935483872,0.3548387096774194

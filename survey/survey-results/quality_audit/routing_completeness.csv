@@ -1,0 +1,6 @@
+﻿section,gateway_qid,expected_detail_rows,detail_answered_rows,fallback_answered_rows,missing_detail_section_rows,unexpected_detail_section_rows,missing_fallback_section_rows,unexpected_fallback_section_rows,not_reached_or_ineligible_rows,missing_cells_in_expected_detail
+A1 Traditional,Q10,325,325,53,0,0,0,0,20,0
+A2 LCNC,Q26,229,229,149,0,0,0,0,20,0
+A3 GenAI-assisted,Q44,298,298,80,0,0,0,0,20,0
+A4 Hybrid,Q62,328,328,50,0,0,0,0,20,0
+Direct comparison,Q85,205,205,0,0,0,,,20,0

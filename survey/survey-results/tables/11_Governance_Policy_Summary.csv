@@ -1,0 +1,21 @@
+﻿source_question,approach_or_strategy,policy_state,n,total_answered,share
+Q92,Traditional code-centric development,Partial or informal guidance,139,352,0.39488636363636365
+Q92,Traditional code-centric development,No policy,76,352,0.2159090909090909
+Q92,Traditional code-centric development,Clear formal policies,66,352,0.1875
+Q92,Traditional code-centric development,I do not know,48,352,0.13636363636363635
+Q92,Traditional code-centric development,Not applicable,23,352,0.06534090909090909
+Q92,LCNC platforms,Partial or informal guidance,92,352,0.26136363636363635
+Q92,LCNC platforms,Clear formal policies,91,352,0.2585227272727273
+Q92,LCNC platforms,I do not know,73,352,0.20738636363636365
+Q92,LCNC platforms,No policy,52,352,0.14772727272727273
+Q92,LCNC platforms,Not applicable,44,352,0.125
+Q92,GenAI development tools,Partial or informal guidance,123,352,0.3494318181818182
+Q92,GenAI development tools,Clear formal policies,113,352,0.3210227272727273
+Q92,GenAI development tools,I do not know,50,352,0.14204545454545456
+Q92,GenAI development tools,No policy,46,352,0.13068181818181818
+Q92,GenAI development tools,Not applicable,20,352,0.056818181818181816
+Q92,Hybrid development models,Partial or informal guidance,128,352,0.36363636363636365
+Q92,Hybrid development models,Clear formal policies,107,352,0.3039772727272727
+Q92,Hybrid development models,No policy,57,352,0.16193181818181818
+Q92,Hybrid development models,I do not know,48,352,0.13636363636363635
+Q92,Hybrid development models,Not applicable,12,352,0.03409090909090909

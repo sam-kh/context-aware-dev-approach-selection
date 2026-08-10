@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "default_status": "public_aggregate",
+  "restricted_tables": {
+    "00_Excluded_Responses": {
+      "status": "restricted_sensitive",
+      "reason": "Non-primary or excluded respondent-level audit rows may contain detailed QC patterns.",
+      "replacement": "00_Methods_Flow; 00_QC_Verdicts; 00_QC_Flag_Summary"
+    },
+    "00_Excluded_NotPrimary": {
+      "status": "restricted_sensitive",
+      "reason": "Non-primary respondent-level audit rows may contain detailed QC patterns.",
+      "replacement": "00_Methods_Flow; 00_QC_Verdicts; 00_QC_Flag_Summary"
+    },
+    "01_All_Respondent_Profile": {
+      "status": "restricted_microdata",
+      "reason": "Individual respondent profiles are linkable through role, sector, region, experience, and organization size.",
+      "replacement": "01_Profile_Summary"
+    },
+    "01_Respondent_Profile": {
+      "status": "restricted_microdata",
+      "reason": "Individual respondent profiles are linkable through role, sector, region, experience, and organization size.",
+      "replacement": "01_Profile_Summary"
+    },
+    "01_Primary_Profile": {
+      "status": "restricted_microdata",
+      "reason": "Primary respondent profiles include individual profile variables and QC flag columns.",
+      "replacement": "01_Profile_Summary"
+    },
+    "02_Approach_Exposure": {
+      "status": "restricted_microdata",
+      "reason": "Approach exposure rows are respondent-level analytical records.",
+      "replacement": "02_Exposure_Summary; 12_Approach_*_Summary"
+    },
+    "02_Primary_Exposure": {
+      "status": "restricted_microdata",
+      "reason": "Primary exposure rows are respondent-by-approach analytical records.",
+      "replacement": "02_Exposure_Summary; 12_Approach_*_Summary"
+    },
+    "03_Score_Long": {
+      "status": "restricted_microdata",
+      "reason": "Long score rows are respondent-by-approach-by-criterion analytical records.",
+      "replacement": "03_Score_Summary; 03_Criterion_Summary; 10_Sensitivity_*"
+    },
+    "03_Score_Wide": {
+      "status": "restricted_microdata",
+      "reason": "Wide score rows are respondent-by-approach analytical records.",
+      "replacement": "03_Score_Summary; 10_Sensitivity_Score_Summary"
+    },
+    "03_Primary_Score_Long": {
+      "status": "restricted_microdata",
+      "reason": "Primary long score rows are respondent-by-approach-by-criterion analytical records.",
+      "replacement": "03_Score_Summary; 03_Criterion_Summary"
+    },
+    "03_Primary_Score_Dimension": {
+      "status": "restricted_microdata",
+      "reason": "Dimension score rows are respondent-by-approach analytical records.",
+      "replacement": "03_Score_Summary"
+    },
+    "03_Primary_Score_Wide": {
+      "status": "restricted_microdata",
+      "reason": "Wide primary score rows are respondent-by-approach analytical records.",
+      "replacement": "03_Score_Summary"
+    },
+    "03_Q90_Criterion_Score_Long": {
+      "status": "restricted_microdata",
+      "reason": "Q90-mapped criterion rows are respondent-by-approach analytical records.",
+      "replacement": "03_Q90_Weighted_Score_Summary; 04_Q90_Empirical_Weights"
+    },
+    "03_Q90_Weighted_Score_Wide": {
+      "status": "restricted_microdata",
+      "reason": "Q90-weighted score rows are respondent-by-approach analytical records.",
+      "replacement": "03_Q90_Weighted_Score_Summary; 10_Q90_Weighting_Sensitivity"
+    },
+    "04_Direct_Cases": {
+      "status": "restricted_microdata",
+      "reason": "Direct-comparison cases represent respondent-level comparison eligibility and evidence patterns.",
+      "replacement": "11_Direct_Evidence_Basis; 04_Direct_Winner_Top"
+    },
+    "04_Direct_Winners": {
+      "status": "restricted_microdata",
+      "reason": "Direct winner rows are answer-level microdata, even when direct identifiers are removed.",
+      "replacement": "04_Direct_Winner_Top; 04_Direct_Winner_Share"
+    },
+    "04_Direct_Context": {
+      "status": "restricted_microdata",
+      "reason": "Context recommendation rows are answer-level microdata.",
+      "replacement": "04_Direct_Context_Share"
+    },
+    "04_Direct_Importance": {
+      "status": "restricted_microdata",
+      "reason": "Criterion-importance rows are answer-level microdata.",
+      "replacement": "12_Direct_Importance_Summary"
+    },
+    "05_Hybrid_Usage": {
+      "status": "restricted_microdata",
+      "reason": "Hybrid usage rows are respondent-by-combination analytical records.",
+      "replacement": "05_Hybrid_Usage_Summary; 12_Hybrid_*_Summary"
+    },
+    "05_Hybrid_Effects": {
+      "status": "restricted_microdata",
+      "reason": "Hybrid effect rows are answer-level microdata.",
+      "replacement": "05_Hybrid_Effects_Summary; 05_Hybrid_Effects_By_Reference"
+    },
+    "05_Hybrid_Contribution": {
+      "status": "restricted_microdata",
+      "reason": "Hybrid contribution rows are answer-level microdata.",
+      "replacement": "05_Hybrid_Contribution_Summary"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+﻿combination,category,n,n_eligible,n_answered,n_missing,n_substantive,n_uncertain,share_of_eligible,share_of_answering,percentage_denominator
+H1: Traditional development + GenAI,Daily,26,234,234,0,234,0,0.1111111111111111,0.1111111111111111,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Weekly,44,234,234,0,234,0,0.18803418803418803,0.18803418803418803,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Monthly,31,234,234,0,234,0,0.13247863247863248,0.13247863247863248,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,A few times per year,19,234,234,0,234,0,0.0811965811965812,0.0811965811965812,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Only once or twice,7,234,234,0,234,0,0.029914529914529916,0.029914529914529916,n_answered for share_of_answering; n_eligible for share_of_eligible
+H1: Traditional development + GenAI,Observation only,107,234,234,0,234,0,0.45726495726495725,0.45726495726495725,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Daily,4,184,184,0,184,0,0.021739130434782608,0.021739130434782608,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Weekly,20,184,184,0,184,0,0.10869565217391304,0.10869565217391304,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Monthly,30,184,184,0,184,0,0.16304347826086957,0.16304347826086957,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,A few times per year,28,184,184,0,184,0,0.15217391304347827,0.15217391304347827,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Only once or twice,15,184,184,0,184,0,0.08152173913043478,0.08152173913043478,n_answered for share_of_answering; n_eligible for share_of_eligible
+H2: Traditional development + LCNC,Observation only,87,184,184,0,184,0,0.47282608695652173,0.47282608695652173,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Daily,2,159,159,0,159,0,0.012578616352201259,0.012578616352201259,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Weekly,15,159,159,0,159,0,0.09433962264150944,0.09433962264150944,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Monthly,17,159,159,0,159,0,0.1069182389937107,0.1069182389937107,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,A few times per year,29,159,159,0,159,0,0.18238993710691823,0.18238993710691823,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Only once or twice,16,159,159,0,159,0,0.10062893081761007,0.10062893081761007,n_answered for share_of_answering; n_eligible for share_of_eligible
+H3: LCNC + GenAI,Observation only,80,159,159,0,159,0,0.5031446540880503,0.5031446540880503,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Daily,2,138,138,0,138,0,0.014492753623188406,0.014492753623188406,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Weekly,5,138,138,0,138,0,0.036231884057971016,0.036231884057971016,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Monthly,24,138,138,0,138,0,0.17391304347826086,0.17391304347826086,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,A few times per year,18,138,138,0,138,0,0.13043478260869565,0.13043478260869565,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Only once or twice,16,138,138,0,138,0,0.11594202898550725,0.11594202898550725,n_answered for share_of_answering; n_eligible for share_of_eligible
+H4: Traditional development + LCNC + GenAI,Observation only,73,138,138,0,138,0,0.5289855072463768,0.5289855072463768,n_answered for share_of_answering; n_eligible for share_of_eligible

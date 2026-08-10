@@ -1,0 +1,8 @@
+﻿qid,label,expected,displayed_rows,failed_rows,failure_share_displayed,wrong_values
+Q18,A1 technical,Good,325,4,0.0123,Poor=2 | Acceptable=1 | Unable to assess=1
+Q35,A2 organisational,Acceptable,229,1,0.0044,Poor=1
+Q59,A3 agreement,Unable to assess,298,5,0.0168,Agree=2 | Disagree=1 | Strongly disagree=1 | Neither agree nor disagree=1
+Q71,A4 organisational,Poor,328,4,0.0122,Good=2 | Unable to assess=1 | Excellent=1
+Q90,selection criteria,Moderately important,205,0,0.0,
+Q95,final agreement,Agree,378,4,0.0106,Strongly disagree=2 | Disagree=1 | Strongly agree=1
+Q99,confidence,Confident,378,0,0.0,

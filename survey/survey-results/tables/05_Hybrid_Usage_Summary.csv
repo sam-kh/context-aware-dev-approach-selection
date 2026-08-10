@@ -1,0 +1,5 @@
+﻿combination,n_primary_respondents,used_or_observed_n,used_or_observed_share,selected_for_detailed_evaluation_n,most_common_frequency
+H1: Traditional development + GenAI,352,234,0.6647727272727273,134,Observation only
+H2: Traditional development + LCNC,352,184,0.5227272727272727,77,Not used or not observed
+H3: LCNC + GenAI,352,159,0.45170454545454547,67,Not used or not observed
+H4: Traditional development + LCNC + GenAI,352,138,0.39204545454545453,27,Not used or not observed

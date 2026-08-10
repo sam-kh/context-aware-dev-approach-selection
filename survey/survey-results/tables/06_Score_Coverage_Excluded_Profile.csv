@@ -1,0 +1,305 @@
+﻿scenario,score_definition,inclusion_status,profile_variable,category,n,denominator,share
+reference_specification,reference,complete_four_approaches,profile_segment,architect_or_lead,27,140,0.19285714285714287
+reference_specification,reference,complete_four_approaches,profile_segment,business_or_citizen,16,140,0.11428571428571428
+reference_specification,reference,complete_four_approaches,profile_segment,consultant_governance_manager,5,140,0.03571428571428571
+reference_specification,reference,complete_four_approaches,profile_segment,data_ai_engineer,22,140,0.15714285714285714
+reference_specification,reference,complete_four_approaches,profile_segment,developer,25,140,0.17857142857142858
+reference_specification,reference,complete_four_approaches,profile_segment,educator_researcher,15,140,0.10714285714285714
+reference_specification,reference,complete_four_approaches,profile_segment,qa_devops_security,20,140,0.14285714285714285
+reference_specification,reference,complete_four_approaches,profile_segment,student,10,140,0.07142857142857142
+reference_specification,reference,not_complete_four_approaches,profile_segment,architect_or_lead,23,212,0.10849056603773585
+reference_specification,reference,not_complete_four_approaches,profile_segment,business_or_citizen,45,212,0.21226415094339623
+reference_specification,reference,not_complete_four_approaches,profile_segment,consultant_governance_manager,7,212,0.0330188679245283
+reference_specification,reference,not_complete_four_approaches,profile_segment,data_ai_engineer,10,212,0.04716981132075472
+reference_specification,reference,not_complete_four_approaches,profile_segment,developer,50,212,0.2358490566037736
+reference_specification,reference,not_complete_four_approaches,profile_segment,educator_researcher,29,212,0.13679245283018868
+reference_specification,reference,not_complete_four_approaches,profile_segment,qa_devops_security,28,212,0.1320754716981132
+reference_specification,reference,not_complete_four_approaches,profile_segment,student,20,212,0.09433962264150944
+reference_specification,reference,complete_four_approaches,experience,1 to 2 years,22,140,0.15714285714285714
+reference_specification,reference,complete_four_approaches,experience,3 to 5 years,33,140,0.2357142857142857
+reference_specification,reference,complete_four_approaches,experience,6 to 10 years,38,140,0.2714285714285714
+reference_specification,reference,complete_four_approaches,experience,Less than 1 year,13,140,0.09285714285714286
+reference_specification,reference,complete_four_approaches,experience,More than 10 years,32,140,0.22857142857142856
+reference_specification,reference,complete_four_approaches,experience,"No professional experience, but practical academic/project experience",2,140,0.014285714285714285
+reference_specification,reference,not_complete_four_approaches,experience,1 to 2 years,40,212,0.18867924528301888
+reference_specification,reference,not_complete_four_approaches,experience,3 to 5 years,55,212,0.25943396226415094
+reference_specification,reference,not_complete_four_approaches,experience,6 to 10 years,58,212,0.27358490566037735
+reference_specification,reference,not_complete_four_approaches,experience,Less than 1 year,15,212,0.07075471698113207
+reference_specification,reference,not_complete_four_approaches,experience,More than 10 years,38,212,0.1792452830188679
+reference_specification,reference,not_complete_four_approaches,experience,"No professional experience, but practical academic/project experience",6,212,0.02830188679245283
+reference_specification,reference,complete_four_approaches,programming_background,Basic programming knowledge,13,140,0.09285714285714286
+reference_specification,reference,complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",9,140,0.06428571428571428
+reference_specification,reference,complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",4,140,0.02857142857142857
+reference_specification,reference,complete_four_approaches,programming_background,Moderate programming background,42,140,0.3
+reference_specification,reference,complete_four_approaches,programming_background,Strong programming background,72,140,0.5142857142857142
+reference_specification,reference,not_complete_four_approaches,programming_background,Basic programming knowledge,16,212,0.07547169811320754
+reference_specification,reference,not_complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",16,212,0.07547169811320754
+reference_specification,reference,not_complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",18,212,0.08490566037735849
+reference_specification,reference,not_complete_four_approaches,programming_background,Moderate programming background,58,212,0.27358490566037735
+reference_specification,reference,not_complete_four_approaches,programming_background,Strong programming background,104,212,0.49056603773584906
+reference_specification,reference,complete_four_approaches,sector,"Banking, finance, or insurance",8,140,0.05714285714285714
+reference_specification,reference,complete_four_approaches,sector,Education or research,18,140,0.12857142857142856
+reference_specification,reference,complete_four_approaches,sector,Healthcare or pharmaceutical,3,140,0.02142857142857143
+reference_specification,reference,complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",10,140,0.07142857142857142
+reference_specification,reference,complete_four_approaches,sector,Professional services or consulting,20,140,0.14285714285714285
+reference_specification,reference,complete_four_approaches,sector,Public sector or administration,11,140,0.07857142857142857
+reference_specification,reference,complete_four_approaches,sector,"Retail, or e-commerce",6,140,0.04285714285714286
+reference_specification,reference,complete_four_approaches,sector,"Technology, software, or telecommunications",58,140,0.4142857142857143
+reference_specification,reference,complete_four_approaches,sector,"Transport, logistics, energy, or utilities",6,140,0.04285714285714286
+reference_specification,reference,not_complete_four_approaches,sector,"Banking, finance, or insurance",25,212,0.1179245283018868
+reference_specification,reference,not_complete_four_approaches,sector,Education or research,33,212,0.15566037735849056
+reference_specification,reference,not_complete_four_approaches,sector,Healthcare or pharmaceutical,9,212,0.04245283018867924
+reference_specification,reference,not_complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",10,212,0.04716981132075472
+reference_specification,reference,not_complete_four_approaches,sector,Professional services or consulting,30,212,0.14150943396226415
+reference_specification,reference,not_complete_four_approaches,sector,Public sector or administration,19,212,0.08962264150943396
+reference_specification,reference,not_complete_four_approaches,sector,"Retail, or e-commerce",15,212,0.07075471698113207
+reference_specification,reference,not_complete_four_approaches,sector,"Technology, software, or telecommunications",62,212,0.29245283018867924
+reference_specification,reference,not_complete_four_approaches,sector,"Transport, logistics, energy, or utilities",9,212,0.04245283018867924
+reference_specification,reference,complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,17,140,0.12142857142857143
+reference_specification,reference,complete_four_approaches,organisation_size,"Large: 250 to 4,999",49,140,0.35
+reference_specification,reference,complete_four_approaches,organisation_size,Medium: 50 to 249,36,140,0.2571428571428571
+reference_specification,reference,complete_four_approaches,organisation_size,Small: 10 to 49,19,140,0.1357142857142857
+reference_specification,reference,complete_four_approaches,organisation_size,"Very large: 5,000 or more",19,140,0.1357142857142857
+reference_specification,reference,not_complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,19,212,0.08962264150943396
+reference_specification,reference,not_complete_four_approaches,organisation_size,"Large: 250 to 4,999",86,212,0.4056603773584906
+reference_specification,reference,not_complete_four_approaches,organisation_size,Medium: 50 to 249,53,212,0.25
+reference_specification,reference,not_complete_four_approaches,organisation_size,Small: 10 to 49,25,212,0.1179245283018868
+reference_specification,reference,not_complete_four_approaches,organisation_size,"Very large: 5,000 or more",29,212,0.13679245283018868
+reference_specification,reference,complete_four_approaches,region,Africa,59,140,0.42142857142857143
+reference_specification,reference,complete_four_approaches,region,Asia,28,140,0.2
+reference_specification,reference,complete_four_approaches,region,Europe,29,140,0.20714285714285716
+reference_specification,reference,complete_four_approaches,region,North America,17,140,0.12142857142857143
+reference_specification,reference,complete_four_approaches,region,Oceania,7,140,0.05
+reference_specification,reference,not_complete_four_approaches,region,Africa,78,212,0.36792452830188677
+reference_specification,reference,not_complete_four_approaches,region,Asia,40,212,0.18867924528301888
+reference_specification,reference,not_complete_four_approaches,region,Europe,52,212,0.24528301886792453
+reference_specification,reference,not_complete_four_approaches,region,North America,32,212,0.1509433962264151
+reference_specification,reference,not_complete_four_approaches,region,Oceania,10,212,0.04716981132075472
+coverage_60_specification,primary,complete_four_approaches,profile_segment,architect_or_lead,26,131,0.1984732824427481
+coverage_60_specification,primary,complete_four_approaches,profile_segment,business_or_citizen,14,131,0.10687022900763359
+coverage_60_specification,primary,complete_four_approaches,profile_segment,consultant_governance_manager,5,131,0.03816793893129771
+coverage_60_specification,primary,complete_four_approaches,profile_segment,data_ai_engineer,20,131,0.15267175572519084
+coverage_60_specification,primary,complete_four_approaches,profile_segment,developer,24,131,0.183206106870229
+coverage_60_specification,primary,complete_four_approaches,profile_segment,educator_researcher,14,131,0.10687022900763359
+coverage_60_specification,primary,complete_four_approaches,profile_segment,qa_devops_security,18,131,0.13740458015267176
+coverage_60_specification,primary,complete_four_approaches,profile_segment,student,10,131,0.07633587786259542
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,architect_or_lead,24,221,0.1085972850678733
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,business_or_citizen,47,221,0.21266968325791855
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,consultant_governance_manager,7,221,0.03167420814479638
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,data_ai_engineer,12,221,0.05429864253393665
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,developer,51,221,0.23076923076923078
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,educator_researcher,30,221,0.13574660633484162
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,qa_devops_security,30,221,0.13574660633484162
+coverage_60_specification,primary,not_complete_four_approaches,profile_segment,student,20,221,0.09049773755656108
+coverage_60_specification,primary,complete_four_approaches,experience,1 to 2 years,20,131,0.15267175572519084
+coverage_60_specification,primary,complete_four_approaches,experience,3 to 5 years,28,131,0.21374045801526717
+coverage_60_specification,primary,complete_four_approaches,experience,6 to 10 years,37,131,0.2824427480916031
+coverage_60_specification,primary,complete_four_approaches,experience,Less than 1 year,13,131,0.09923664122137404
+coverage_60_specification,primary,complete_four_approaches,experience,More than 10 years,31,131,0.2366412213740458
+coverage_60_specification,primary,complete_four_approaches,experience,"No professional experience, but practical academic/project experience",2,131,0.015267175572519083
+coverage_60_specification,primary,not_complete_four_approaches,experience,1 to 2 years,42,221,0.19004524886877827
+coverage_60_specification,primary,not_complete_four_approaches,experience,3 to 5 years,60,221,0.27149321266968324
+coverage_60_specification,primary,not_complete_four_approaches,experience,6 to 10 years,59,221,0.2669683257918552
+coverage_60_specification,primary,not_complete_four_approaches,experience,Less than 1 year,15,221,0.06787330316742081
+coverage_60_specification,primary,not_complete_four_approaches,experience,More than 10 years,39,221,0.17647058823529413
+coverage_60_specification,primary,not_complete_four_approaches,experience,"No professional experience, but practical academic/project experience",6,221,0.027149321266968326
+coverage_60_specification,primary,complete_four_approaches,programming_background,Basic programming knowledge,13,131,0.09923664122137404
+coverage_60_specification,primary,complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",8,131,0.061068702290076333
+coverage_60_specification,primary,complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",4,131,0.030534351145038167
+coverage_60_specification,primary,complete_four_approaches,programming_background,Moderate programming background,39,131,0.29770992366412213
+coverage_60_specification,primary,complete_four_approaches,programming_background,Strong programming background,67,131,0.5114503816793893
+coverage_60_specification,primary,not_complete_four_approaches,programming_background,Basic programming knowledge,16,221,0.07239819004524888
+coverage_60_specification,primary,not_complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",17,221,0.07692307692307693
+coverage_60_specification,primary,not_complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",18,221,0.08144796380090498
+coverage_60_specification,primary,not_complete_four_approaches,programming_background,Moderate programming background,61,221,0.27601809954751133
+coverage_60_specification,primary,not_complete_four_approaches,programming_background,Strong programming background,109,221,0.49321266968325794
+coverage_60_specification,primary,complete_four_approaches,sector,"Banking, finance, or insurance",7,131,0.05343511450381679
+coverage_60_specification,primary,complete_four_approaches,sector,Education or research,17,131,0.1297709923664122
+coverage_60_specification,primary,complete_four_approaches,sector,Healthcare or pharmaceutical,3,131,0.022900763358778626
+coverage_60_specification,primary,complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",9,131,0.06870229007633588
+coverage_60_specification,primary,complete_four_approaches,sector,Professional services or consulting,17,131,0.1297709923664122
+coverage_60_specification,primary,complete_four_approaches,sector,Public sector or administration,11,131,0.08396946564885496
+coverage_60_specification,primary,complete_four_approaches,sector,"Retail, or e-commerce",5,131,0.03816793893129771
+coverage_60_specification,primary,complete_four_approaches,sector,"Technology, software, or telecommunications",56,131,0.42748091603053434
+coverage_60_specification,primary,complete_four_approaches,sector,"Transport, logistics, energy, or utilities",6,131,0.04580152671755725
+coverage_60_specification,primary,not_complete_four_approaches,sector,"Banking, finance, or insurance",26,221,0.11764705882352941
+coverage_60_specification,primary,not_complete_four_approaches,sector,Education or research,34,221,0.15384615384615385
+coverage_60_specification,primary,not_complete_four_approaches,sector,Healthcare or pharmaceutical,9,221,0.04072398190045249
+coverage_60_specification,primary,not_complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",11,221,0.049773755656108594
+coverage_60_specification,primary,not_complete_four_approaches,sector,Professional services or consulting,33,221,0.1493212669683258
+coverage_60_specification,primary,not_complete_four_approaches,sector,Public sector or administration,19,221,0.08597285067873303
+coverage_60_specification,primary,not_complete_four_approaches,sector,"Retail, or e-commerce",16,221,0.07239819004524888
+coverage_60_specification,primary,not_complete_four_approaches,sector,"Technology, software, or telecommunications",64,221,0.2895927601809955
+coverage_60_specification,primary,not_complete_four_approaches,sector,"Transport, logistics, energy, or utilities",9,221,0.04072398190045249
+coverage_60_specification,primary,complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,15,131,0.11450381679389313
+coverage_60_specification,primary,complete_four_approaches,organisation_size,"Large: 250 to 4,999",47,131,0.35877862595419846
+coverage_60_specification,primary,complete_four_approaches,organisation_size,Medium: 50 to 249,35,131,0.26717557251908397
+coverage_60_specification,primary,complete_four_approaches,organisation_size,Small: 10 to 49,17,131,0.1297709923664122
+coverage_60_specification,primary,complete_four_approaches,organisation_size,"Very large: 5,000 or more",17,131,0.1297709923664122
+coverage_60_specification,primary,not_complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,21,221,0.09502262443438914
+coverage_60_specification,primary,not_complete_four_approaches,organisation_size,"Large: 250 to 4,999",88,221,0.39819004524886875
+coverage_60_specification,primary,not_complete_four_approaches,organisation_size,Medium: 50 to 249,54,221,0.24434389140271492
+coverage_60_specification,primary,not_complete_four_approaches,organisation_size,Small: 10 to 49,27,221,0.12217194570135746
+coverage_60_specification,primary,not_complete_four_approaches,organisation_size,"Very large: 5,000 or more",31,221,0.14027149321266968
+coverage_60_specification,primary,complete_four_approaches,region,Africa,53,131,0.40458015267175573
+coverage_60_specification,primary,complete_four_approaches,region,Asia,27,131,0.20610687022900764
+coverage_60_specification,primary,complete_four_approaches,region,Europe,28,131,0.21374045801526717
+coverage_60_specification,primary,complete_four_approaches,region,North America,17,131,0.1297709923664122
+coverage_60_specification,primary,complete_four_approaches,region,Oceania,6,131,0.04580152671755725
+coverage_60_specification,primary,not_complete_four_approaches,region,Africa,84,221,0.38009049773755654
+coverage_60_specification,primary,not_complete_four_approaches,region,Asia,41,221,0.18552036199095023
+coverage_60_specification,primary,not_complete_four_approaches,region,Europe,53,221,0.2398190045248869
+coverage_60_specification,primary,not_complete_four_approaches,region,North America,32,221,0.14479638009049775
+coverage_60_specification,primary,not_complete_four_approaches,region,Oceania,11,221,0.049773755656108594
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,architect_or_lead,21,102,0.20588235294117646
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,business_or_citizen,10,102,0.09803921568627451
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,consultant_governance_manager,4,102,0.0392156862745098
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,data_ai_engineer,15,102,0.14705882352941177
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,developer,20,102,0.19607843137254902
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,educator_researcher,11,102,0.10784313725490197
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,qa_devops_security,13,102,0.12745098039215685
+primary_coverage_specification,primary,complete_four_approaches,profile_segment,student,8,102,0.0784313725490196
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,architect_or_lead,29,250,0.116
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,business_or_citizen,51,250,0.204
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,consultant_governance_manager,8,250,0.032
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,data_ai_engineer,17,250,0.068
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,developer,55,250,0.22
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,educator_researcher,33,250,0.132
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,qa_devops_security,35,250,0.14
+primary_coverage_specification,primary,not_complete_four_approaches,profile_segment,student,22,250,0.088
+primary_coverage_specification,primary,complete_four_approaches,experience,1 to 2 years,15,102,0.14705882352941177
+primary_coverage_specification,primary,complete_four_approaches,experience,3 to 5 years,21,102,0.20588235294117646
+primary_coverage_specification,primary,complete_four_approaches,experience,6 to 10 years,30,102,0.29411764705882354
+primary_coverage_specification,primary,complete_four_approaches,experience,Less than 1 year,12,102,0.11764705882352941
+primary_coverage_specification,primary,complete_four_approaches,experience,More than 10 years,22,102,0.21568627450980393
+primary_coverage_specification,primary,complete_four_approaches,experience,"No professional experience, but practical academic/project experience",2,102,0.0196078431372549
+primary_coverage_specification,primary,not_complete_four_approaches,experience,1 to 2 years,47,250,0.188
+primary_coverage_specification,primary,not_complete_four_approaches,experience,3 to 5 years,67,250,0.268
+primary_coverage_specification,primary,not_complete_four_approaches,experience,6 to 10 years,66,250,0.264
+primary_coverage_specification,primary,not_complete_four_approaches,experience,Less than 1 year,16,250,0.064
+primary_coverage_specification,primary,not_complete_four_approaches,experience,More than 10 years,48,250,0.192
+primary_coverage_specification,primary,not_complete_four_approaches,experience,"No professional experience, but practical academic/project experience",6,250,0.024
+primary_coverage_specification,primary,complete_four_approaches,programming_background,Basic programming knowledge,11,102,0.10784313725490197
+primary_coverage_specification,primary,complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",5,102,0.049019607843137254
+primary_coverage_specification,primary,complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",3,102,0.029411764705882353
+primary_coverage_specification,primary,complete_four_approaches,programming_background,Moderate programming background,29,102,0.28431372549019607
+primary_coverage_specification,primary,complete_four_approaches,programming_background,Strong programming background,54,102,0.5294117647058824
+primary_coverage_specification,primary,not_complete_four_approaches,programming_background,Basic programming knowledge,18,250,0.072
+primary_coverage_specification,primary,not_complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",20,250,0.08
+primary_coverage_specification,primary,not_complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",19,250,0.076
+primary_coverage_specification,primary,not_complete_four_approaches,programming_background,Moderate programming background,71,250,0.284
+primary_coverage_specification,primary,not_complete_four_approaches,programming_background,Strong programming background,122,250,0.488
+primary_coverage_specification,primary,complete_four_approaches,sector,"Banking, finance, or insurance",5,102,0.049019607843137254
+primary_coverage_specification,primary,complete_four_approaches,sector,Education or research,12,102,0.11764705882352941
+primary_coverage_specification,primary,complete_four_approaches,sector,Healthcare or pharmaceutical,2,102,0.0196078431372549
+primary_coverage_specification,primary,complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",6,102,0.058823529411764705
+primary_coverage_specification,primary,complete_four_approaches,sector,Professional services or consulting,11,102,0.10784313725490197
+primary_coverage_specification,primary,complete_four_approaches,sector,Public sector or administration,8,102,0.0784313725490196
+primary_coverage_specification,primary,complete_four_approaches,sector,"Retail, or e-commerce",5,102,0.049019607843137254
+primary_coverage_specification,primary,complete_four_approaches,sector,"Technology, software, or telecommunications",47,102,0.46078431372549017
+primary_coverage_specification,primary,complete_four_approaches,sector,"Transport, logistics, energy, or utilities",6,102,0.058823529411764705
+primary_coverage_specification,primary,not_complete_four_approaches,sector,"Banking, finance, or insurance",28,250,0.112
+primary_coverage_specification,primary,not_complete_four_approaches,sector,Education or research,39,250,0.156
+primary_coverage_specification,primary,not_complete_four_approaches,sector,Healthcare or pharmaceutical,10,250,0.04
+primary_coverage_specification,primary,not_complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",14,250,0.056
+primary_coverage_specification,primary,not_complete_four_approaches,sector,Professional services or consulting,39,250,0.156
+primary_coverage_specification,primary,not_complete_four_approaches,sector,Public sector or administration,22,250,0.088
+primary_coverage_specification,primary,not_complete_four_approaches,sector,"Retail, or e-commerce",16,250,0.064
+primary_coverage_specification,primary,not_complete_four_approaches,sector,"Technology, software, or telecommunications",73,250,0.292
+primary_coverage_specification,primary,not_complete_four_approaches,sector,"Transport, logistics, energy, or utilities",9,250,0.036
+primary_coverage_specification,primary,complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,11,102,0.10784313725490197
+primary_coverage_specification,primary,complete_four_approaches,organisation_size,"Large: 250 to 4,999",38,102,0.37254901960784315
+primary_coverage_specification,primary,complete_four_approaches,organisation_size,Medium: 50 to 249,26,102,0.2549019607843137
+primary_coverage_specification,primary,complete_four_approaches,organisation_size,Small: 10 to 49,12,102,0.11764705882352941
+primary_coverage_specification,primary,complete_four_approaches,organisation_size,"Very large: 5,000 or more",15,102,0.14705882352941177
+primary_coverage_specification,primary,not_complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,25,250,0.1
+primary_coverage_specification,primary,not_complete_four_approaches,organisation_size,"Large: 250 to 4,999",97,250,0.388
+primary_coverage_specification,primary,not_complete_four_approaches,organisation_size,Medium: 50 to 249,63,250,0.252
+primary_coverage_specification,primary,not_complete_four_approaches,organisation_size,Small: 10 to 49,32,250,0.128
+primary_coverage_specification,primary,not_complete_four_approaches,organisation_size,"Very large: 5,000 or more",33,250,0.132
+primary_coverage_specification,primary,complete_four_approaches,region,Africa,38,102,0.37254901960784315
+primary_coverage_specification,primary,complete_four_approaches,region,Asia,21,102,0.20588235294117646
+primary_coverage_specification,primary,complete_four_approaches,region,Europe,24,102,0.23529411764705882
+primary_coverage_specification,primary,complete_four_approaches,region,North America,15,102,0.14705882352941177
+primary_coverage_specification,primary,complete_four_approaches,region,Oceania,4,102,0.0392156862745098
+primary_coverage_specification,primary,not_complete_four_approaches,region,Africa,99,250,0.396
+primary_coverage_specification,primary,not_complete_four_approaches,region,Asia,47,250,0.188
+primary_coverage_specification,primary,not_complete_four_approaches,region,Europe,57,250,0.228
+primary_coverage_specification,primary,not_complete_four_approaches,region,North America,34,250,0.136
+primary_coverage_specification,primary,not_complete_four_approaches,region,Oceania,13,250,0.052
+coverage_80_specification,primary,complete_four_approaches,profile_segment,architect_or_lead,8,58,0.13793103448275862
+coverage_80_specification,primary,complete_four_approaches,profile_segment,business_or_citizen,4,58,0.06896551724137931
+coverage_80_specification,primary,complete_four_approaches,profile_segment,consultant_governance_manager,3,58,0.05172413793103448
+coverage_80_specification,primary,complete_four_approaches,profile_segment,data_ai_engineer,11,58,0.1896551724137931
+coverage_80_specification,primary,complete_four_approaches,profile_segment,developer,11,58,0.1896551724137931
+coverage_80_specification,primary,complete_four_approaches,profile_segment,educator_researcher,7,58,0.1206896551724138
+coverage_80_specification,primary,complete_four_approaches,profile_segment,qa_devops_security,10,58,0.1724137931034483
+coverage_80_specification,primary,complete_four_approaches,profile_segment,student,4,58,0.06896551724137931
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,architect_or_lead,42,294,0.14285714285714285
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,business_or_citizen,57,294,0.19387755102040816
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,consultant_governance_manager,9,294,0.030612244897959183
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,data_ai_engineer,21,294,0.07142857142857142
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,developer,64,294,0.21768707482993196
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,educator_researcher,37,294,0.12585034013605442
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,qa_devops_security,38,294,0.1292517006802721
+coverage_80_specification,primary,not_complete_four_approaches,profile_segment,student,26,294,0.08843537414965986
+coverage_80_specification,primary,complete_four_approaches,experience,1 to 2 years,10,58,0.1724137931034483
+coverage_80_specification,primary,complete_four_approaches,experience,3 to 5 years,10,58,0.1724137931034483
+coverage_80_specification,primary,complete_four_approaches,experience,6 to 10 years,19,58,0.3275862068965517
+coverage_80_specification,primary,complete_four_approaches,experience,Less than 1 year,3,58,0.05172413793103448
+coverage_80_specification,primary,complete_four_approaches,experience,More than 10 years,15,58,0.25862068965517243
+coverage_80_specification,primary,complete_four_approaches,experience,"No professional experience, but practical academic/project experience",1,58,0.017241379310344827
+coverage_80_specification,primary,not_complete_four_approaches,experience,1 to 2 years,52,294,0.17687074829931973
+coverage_80_specification,primary,not_complete_four_approaches,experience,3 to 5 years,78,294,0.2653061224489796
+coverage_80_specification,primary,not_complete_four_approaches,experience,6 to 10 years,77,294,0.2619047619047619
+coverage_80_specification,primary,not_complete_four_approaches,experience,Less than 1 year,25,294,0.08503401360544217
+coverage_80_specification,primary,not_complete_four_approaches,experience,More than 10 years,55,294,0.1870748299319728
+coverage_80_specification,primary,not_complete_four_approaches,experience,"No professional experience, but practical academic/project experience",7,294,0.023809523809523808
+coverage_80_specification,primary,complete_four_approaches,programming_background,Basic programming knowledge,8,58,0.13793103448275862
+coverage_80_specification,primary,complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",1,58,0.017241379310344827
+coverage_80_specification,primary,complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",2,58,0.034482758620689655
+coverage_80_specification,primary,complete_four_approaches,programming_background,Moderate programming background,16,58,0.27586206896551724
+coverage_80_specification,primary,complete_four_approaches,programming_background,Strong programming background,31,58,0.5344827586206896
+coverage_80_specification,primary,not_complete_four_approaches,programming_background,Basic programming knowledge,21,294,0.07142857142857142
+coverage_80_specification,primary,not_complete_four_approaches,programming_background,"Mainly LCNC, no-code, or business-user background",24,294,0.08163265306122448
+coverage_80_specification,primary,not_complete_four_approaches,programming_background,"Mainly management, research, education, or governance background",20,294,0.06802721088435375
+coverage_80_specification,primary,not_complete_four_approaches,programming_background,Moderate programming background,84,294,0.2857142857142857
+coverage_80_specification,primary,not_complete_four_approaches,programming_background,Strong programming background,145,294,0.4931972789115646
+coverage_80_specification,primary,complete_four_approaches,sector,"Banking, finance, or insurance",2,58,0.034482758620689655
+coverage_80_specification,primary,complete_four_approaches,sector,Education or research,6,58,0.10344827586206896
+coverage_80_specification,primary,complete_four_approaches,sector,Healthcare or pharmaceutical,1,58,0.017241379310344827
+coverage_80_specification,primary,complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",3,58,0.05172413793103448
+coverage_80_specification,primary,complete_four_approaches,sector,Professional services or consulting,8,58,0.13793103448275862
+coverage_80_specification,primary,complete_four_approaches,sector,Public sector or administration,4,58,0.06896551724137931
+coverage_80_specification,primary,complete_four_approaches,sector,"Retail, or e-commerce",2,58,0.034482758620689655
+coverage_80_specification,primary,complete_four_approaches,sector,"Technology, software, or telecommunications",29,58,0.5
+coverage_80_specification,primary,complete_four_approaches,sector,"Transport, logistics, energy, or utilities",3,58,0.05172413793103448
+coverage_80_specification,primary,not_complete_four_approaches,sector,"Banking, finance, or insurance",31,294,0.1054421768707483
+coverage_80_specification,primary,not_complete_four_approaches,sector,Education or research,45,294,0.15306122448979592
+coverage_80_specification,primary,not_complete_four_approaches,sector,Healthcare or pharmaceutical,11,294,0.03741496598639456
+coverage_80_specification,primary,not_complete_four_approaches,sector,"Manufacturing, automotive, or aerospace",17,294,0.05782312925170068
+coverage_80_specification,primary,not_complete_four_approaches,sector,Professional services or consulting,42,294,0.14285714285714285
+coverage_80_specification,primary,not_complete_four_approaches,sector,Public sector or administration,26,294,0.08843537414965986
+coverage_80_specification,primary,not_complete_four_approaches,sector,"Retail, or e-commerce",19,294,0.06462585034013606
+coverage_80_specification,primary,not_complete_four_approaches,sector,"Technology, software, or telecommunications",91,294,0.30952380952380953
+coverage_80_specification,primary,not_complete_four_approaches,sector,"Transport, logistics, energy, or utilities",12,294,0.04081632653061224
+coverage_80_specification,primary,complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,8,58,0.13793103448275862
+coverage_80_specification,primary,complete_four_approaches,organisation_size,"Large: 250 to 4,999",19,58,0.3275862068965517
+coverage_80_specification,primary,complete_four_approaches,organisation_size,Medium: 50 to 249,19,58,0.3275862068965517
+coverage_80_specification,primary,complete_four_approaches,organisation_size,Small: 10 to 49,6,58,0.10344827586206896
+coverage_80_specification,primary,complete_four_approaches,organisation_size,"Very large: 5,000 or more",6,58,0.10344827586206896
+coverage_80_specification,primary,not_complete_four_approaches,organisation_size,Independent or micro-organisation: 1 to 9 people,28,294,0.09523809523809523
+coverage_80_specification,primary,not_complete_four_approaches,organisation_size,"Large: 250 to 4,999",116,294,0.3945578231292517
+coverage_80_specification,primary,not_complete_four_approaches,organisation_size,Medium: 50 to 249,70,294,0.23809523809523808
+coverage_80_specification,primary,not_complete_four_approaches,organisation_size,Small: 10 to 49,38,294,0.1292517006802721
+coverage_80_specification,primary,not_complete_four_approaches,organisation_size,"Very large: 5,000 or more",42,294,0.14285714285714285
+coverage_80_specification,primary,complete_four_approaches,region,Africa,26,58,0.4482758620689655
+coverage_80_specification,primary,complete_four_approaches,region,Asia,12,58,0.20689655172413793
+coverage_80_specification,primary,complete_four_approaches,region,Europe,12,58,0.20689655172413793
+coverage_80_specification,primary,complete_four_approaches,region,North America,5,58,0.08620689655172414
+coverage_80_specification,primary,complete_four_approaches,region,Oceania,3,58,0.05172413793103448
+coverage_80_specification,primary,not_complete_four_approaches,region,Africa,111,294,0.37755102040816324
+coverage_80_specification,primary,not_complete_four_approaches,region,Asia,56,294,0.19047619047619047
+coverage_80_specification,primary,not_complete_four_approaches,region,Europe,69,294,0.23469387755102042
+coverage_80_specification,primary,not_complete_four_approaches,region,North America,44,294,0.14965986394557823
+coverage_80_specification,primary,not_complete_four_approaches,region,Oceania,14,294,0.047619047619047616

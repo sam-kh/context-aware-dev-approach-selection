@@ -1,0 +1,10 @@
+﻿verdict,rows,share
+Retain,289,0.7261
+Retain - soft QC flag for sensitivity analysis,47,0.1181
+QC-flagged non-primary - high-severity consistency/scope flag,20,0.0503
+Ineligible - routed to Section 19,20,0.0503
+Retain - flag for sensitivity analysis,11,0.0276
+Retain - pattern flag for sensitivity analysis,5,0.0126
+QC-flagged non-primary - attention failure plus high-severity consistency flag,3,0.0075
+Exclusion candidate - repeated attention-check failures,2,0.005
+Exclusion candidate - multiple high-severity consistency families,1,0.0025

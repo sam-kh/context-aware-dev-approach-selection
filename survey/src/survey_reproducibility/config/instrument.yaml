@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "questionnaire_source": "instrument/Code_Google_Form_Questionnaire.gs",
+  "quality_control_source": "instrument/QualityControl.gs",
+  "analytical_question_range": {"first": "Q01", "last": "Q99"},
+  "respondent_key": "Respondent ID",
+  "quality_control_sheet": "Quality Control",
+  "attention_items_are_scored": false,
+  "approach_labels": {
+    "A1": "A1 Traditional",
+    "A2": "A2 LCNC",
+    "A3": "A3 GenAI-assisted",
+    "A4": "A4 Hybrid"
+  },
+  "base_approaches": {
+    "A1": {"gateway":"Q10","frequency":"Q12","duration":"Q13","maturity":"Q14","contexts":"Q15","phases":"Q16","motivations":"Q17","technical":"Q18","organisational":"Q19","governance":"Q20","validation_frequency":"Q21","validation_practices":"Q22","non_use_barriers":"Q24","future_intention":"Q25"},
+    "A2": {"gateway":"Q26","frequency":"Q28","duration":"Q29","maturity":"Q30","contexts":"Q31","phases":"Q32","motivations":"Q33","technical":"Q34","organisational":"Q35","governance":"Q36","validation_frequency":"Q37","validation_practices":"Q38","non_use_barriers":"Q42","future_intention":"Q43"},
+    "A3": {"gateway":"Q44","frequency":"Q46","duration":"Q47","maturity":"Q48","contexts":"Q49","phases":"Q50","motivations":"Q51","technical":"Q52","organisational":"Q53","governance":"Q54","validation_frequency":"Q56","validation_practices":"Q57","non_use_barriers":"Q60","future_intention":"Q61"}
+  },
+  "hybrid_approach": {"gateway":"Q62","combo_frequency":"Q63","combo_duration":"Q64","combo_maturity":"Q65","combo_contexts":"Q66","combo_phases":"Q67","combo_motivations":"Q68","selected_combination":"Q69","technical":"Q70","organisational":"Q71","governance":"Q72","validation_frequency":"Q73","validation_practices":"Q74","combination_mode":"Q75","switch_points":"Q76","responsibility":"Q77","challenges":"Q78","reference":"Q79","effects":"Q80","contribution":"Q81","non_use_barriers":"Q82","future_intention":"Q83","future_combination":"Q84"},
+  "direct_comparison": {"eligible":"Q85","comparable_approaches":"Q86","technical_best":"Q87","cross_cutting_best":"Q88","strategy_by_context":"Q89","importance":"Q90","evidence":"Q91"},
+  "final_section": {"guidance":"Q92","controls":"Q93","sensitive_info":"Q94","agreement":"Q95","future_change":"Q96","adoption":"Q97","recommendation":"Q98","confidence":"Q99"}
+}

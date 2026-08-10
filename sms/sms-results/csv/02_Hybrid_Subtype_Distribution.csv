@@ -1,0 +1,5 @@
+﻿hybrid_code,hybrid_type,n,share_within_hybrid,share_within_hybrid_pct,share_within_corpus,share_within_corpus_pct
+H1,H1 Traditional + GenAI,44,0.6875,68.8,0.1272,12.7
+H2,H2 Traditional + LCNC,5,0.0781,7.8,0.0145,1.4
+H3,H3 LCNC + GenAI,8,0.125,12.5,0.0231,2.3
+H4,H4 Traditional + LCNC + GenAI,7,0.1094,10.9,0.0202,2.0

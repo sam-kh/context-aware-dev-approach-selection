@@ -1,0 +1,85 @@
+﻿artifact,kind,public_status,sources,destinations_or_formats,required,present,files
+00_Methods_Flow,table,public_aggregate,,tables | article_workbook,True,True,tables/00_Methods_Flow.csv | article_results.xlsx
+00_QC_Flag_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/00_QC_Flag_Summary.csv | article_results.xlsx
+00_QC_Verdicts,table,public_aggregate,,tables | article_workbook,True,True,tables/00_QC_Verdicts.csv | article_results.xlsx
+00_Readiness_Checks,table,public_aggregate,,tables | article_workbook,True,True,tables/00_Readiness_Checks.csv | article_results.xlsx
+01_Profile_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/01_Profile_Summary.csv | article_results.xlsx
+02_Exposure_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/02_Exposure_Summary.csv | article_results.xlsx
+03_Criterion_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/03_Criterion_Summary.csv | article_results.xlsx
+03_Q90_Weighted_Score_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/03_Q90_Weighted_Score_Summary.csv | article_results.xlsx
+03_Score_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/03_Score_Summary.csv | article_results.xlsx
+04_Direct_Context_Share,table,public_aggregate,,tables | article_workbook,True,True,tables/04_Direct_Context_Share.csv | article_results.xlsx
+04_Direct_Winner_Share,table,public_aggregate,,tables | article_workbook,True,True,tables/04_Direct_Winner_Share.csv | article_results.xlsx
+04_Direct_Winner_Top,table,public_aggregate,,tables | article_workbook,True,True,tables/04_Direct_Winner_Top.csv | article_results.xlsx
+04_Q90_Empirical_Weights,table,public_aggregate,,tables | article_workbook,True,True,tables/04_Q90_Empirical_Weights.csv | article_results.xlsx
+05_Hybrid_Contribution_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/05_Hybrid_Contribution_Summary.csv | article_results.xlsx
+05_Hybrid_Effects_By_Reference,table,public_aggregate,,tables | article_workbook,True,True,tables/05_Hybrid_Effects_By_Reference.csv | article_results.xlsx
+05_Hybrid_Effects_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/05_Hybrid_Effects_Summary.csv | article_results.xlsx
+05_Hybrid_Reference_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/05_Hybrid_Reference_Summary.csv | article_results.xlsx
+05_Hybrid_Usage_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/05_Hybrid_Usage_Summary.csv | article_results.xlsx
+06_Exploratory_Statistics,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Exploratory_Statistics.csv | article_results.xlsx
+06_Index_Posthoc_Stability,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Index_Posthoc_Stability.csv | article_results.xlsx
+06_Index_Weighting_Sensitivity,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Index_Weighting_Sensitivity.csv | article_results.xlsx
+06_Score_Coverage_Attrition,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Score_Coverage_Attrition.csv | article_results.xlsx
+06_Score_Coverage_Excluded_Profile,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Score_Coverage_Excluded_Profile.csv | article_results.xlsx
+06_Score_Coverage_Sensitivity,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Score_Coverage_Sensitivity.csv | article_results.xlsx
+06_Score_Coverage_Transition,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Score_Coverage_Transition.csv | article_results.xlsx
+06_Score_Coverage_Transition_Tests,table,public_aggregate,,tables | article_workbook,True,True,tables/06_Score_Coverage_Transition_Tests.csv | article_results.xlsx
+08_Candidate_Context_Rules,table,public_aggregate,,tables | article_workbook,True,True,tables/08_Candidate_Context_Rules.csv | article_results.xlsx
+10_Q90_Weighting_Sensitivity,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Q90_Weighting_Sensitivity.csv | article_results.xlsx
+10_Sensitivity_Conclusion,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Conclusion.csv | article_results.xlsx
+10_Sensitivity_Direct_Comparison,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Direct_Comparison.csv | article_results.xlsx
+10_Sensitivity_Direct_Context,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Direct_Context.csv | article_results.xlsx
+10_Sensitivity_Hybrid_Usage,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Hybrid_Usage.csv | article_results.xlsx
+10_Sensitivity_Inclusion_Flow,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Inclusion_Flow.csv | article_results.xlsx
+10_Sensitivity_Score_Delta,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Score_Delta.csv | article_results.xlsx
+10_Sensitivity_Score_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/10_Sensitivity_Score_Summary.csv | article_results.xlsx
+11_Attitude_Agreement_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Attitude_Agreement_Summary.csv | article_results.xlsx
+11_Confidence_By_Exposure,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Confidence_By_Exposure.csv | article_results.xlsx
+11_Confidence_Score_Sensitivity,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Confidence_Score_Sensitivity.csv | article_results.xlsx
+11_Confidence_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Confidence_Summary.csv | article_results.xlsx
+11_Direct_Evidence_Basis,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Direct_Evidence_Basis.csv | article_results.xlsx
+11_Future_Use_Trend,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Future_Use_Trend.csv | article_results.xlsx
+11_Governance_Policy_Summary,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Governance_Policy_Summary.csv | article_results.xlsx
+11_Hybrid_Responsibility_Clarity,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Hybrid_Responsibility_Clarity.csv | article_results.xlsx
+11_Overall_Recommendation,table,public_aggregate,,tables | article_workbook,True,True,tables/11_Overall_Recommendation.csv | article_results.xlsx
+12_Adoption_Conditions_Summary,table,public_aggregate,,tables,True,True,tables/12_Adoption_Conditions_Summary.csv
+12_Approach_Context_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Context_Summary.csv
+12_Approach_Duration_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Duration_Summary.csv
+12_Approach_Frequency_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Frequency_Summary.csv
+12_Approach_Lifecycle_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Lifecycle_Summary.csv
+12_Approach_Maturity_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Maturity_Summary.csv
+12_Approach_Motivation_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Motivation_Summary.csv
+12_Approach_Validation_Practices_Summary,table,public_aggregate,,tables,True,True,tables/12_Approach_Validation_Practices_Summary.csv
+12_Direct_Importance_Summary,table,public_aggregate,,tables,True,True,tables/12_Direct_Importance_Summary.csv
+12_Exploratory_Heterogeneity,table,public_aggregate,,tables | article_workbook,True,True,tables/12_Exploratory_Heterogeneity.csv | article_results.xlsx
+12_Future_Hybrid_Combination,table,public_aggregate,,tables,True,True,tables/12_Future_Hybrid_Combination.csv
+12_Future_Intention_By_Exposure,table,public_aggregate,,tables,True,True,tables/12_Future_Intention_By_Exposure.csv
+12_Governance_Controls_Summary,table,public_aggregate,,tables,True,True,tables/12_Governance_Controls_Summary.csv
+12_Hybrid_Context_Summary,table,public_aggregate,,tables,True,True,tables/12_Hybrid_Context_Summary.csv
+12_Hybrid_Duration_Summary,table,public_aggregate,,tables,True,True,tables/12_Hybrid_Duration_Summary.csv
+12_Hybrid_Frequency_Summary,table,public_aggregate,,tables,True,True,tables/12_Hybrid_Frequency_Summary.csv
+12_Hybrid_Lifecycle_Summary,table,public_aggregate,,tables,True,True,tables/12_Hybrid_Lifecycle_Summary.csv
+12_Hybrid_Maturity_Summary,table,public_aggregate,,tables,True,True,tables/12_Hybrid_Maturity_Summary.csv
+12_Hybrid_Motivation_Summary,table,public_aggregate,,tables,True,True,tables/12_Hybrid_Motivation_Summary.csv
+12_Item_Response_Audit,table,public_aggregate,,tables | article_workbook,True,True,tables/12_Item_Response_Audit.csv | article_results.xlsx
+12_NonUse_Barriers_Summary,table,public_aggregate,,tables,True,True,tables/12_NonUse_Barriers_Summary.csv
+12_Sensitive_Info_Summary,table,public_aggregate,,tables,True,True,tables/12_Sensitive_Info_Summary.csv
+12_Tool_Environment_Summary,table,public_aggregate,,tables,True,True,tables/12_Tool_Environment_Summary.csv
+13_Selected_Checkbox_Summary,table,public_aggregate,,tables,True,True,tables/13_Selected_Checkbox_Summary.csv
+survey_01_qc_flow,figure,public_aggregate,00_Methods_Flow,pdf | svg | png,True,True,figures/survey_01_qc_flow.pdf | figures/survey_01_qc_flow.svg | figures/survey_01_qc_flow.png
+survey_02_profile_distributions,figure,public_aggregate,01_Profile_Summary,pdf | svg | png,True,True,figures/survey_02_profile_distributions.pdf | figures/survey_02_profile_distributions.svg | figures/survey_02_profile_distributions.png
+survey_03_exposure_by_approach,figure,public_aggregate,02_Exposure_Summary,pdf | svg | png,True,True,figures/survey_03_exposure_by_approach.pdf | figures/survey_03_exposure_by_approach.svg | figures/survey_03_exposure_by_approach.png
+survey_04_approach_lifecycle_heatmap,figure,public_aggregate,12_Approach_Lifecycle_Summary,pdf | svg | png,True,True,figures/survey_04_approach_lifecycle_heatmap.pdf | figures/survey_04_approach_lifecycle_heatmap.svg | figures/survey_04_approach_lifecycle_heatmap.png
+survey_05_approach_context_heatmap,figure,public_aggregate,12_Approach_Context_Summary,pdf | svg | png,True,True,figures/survey_05_approach_context_heatmap.pdf | figures/survey_05_approach_context_heatmap.svg | figures/survey_05_approach_context_heatmap.png
+survey_06_score_profile,figure,public_aggregate,03_Score_Summary,pdf | svg | png,True,True,figures/survey_06_score_profile.pdf | figures/survey_06_score_profile.svg | figures/survey_06_score_profile.png
+survey_07_direct_winner_top,figure,public_aggregate,04_Direct_Winner_Top,pdf | svg | png,True,True,figures/survey_07_direct_winner_top.pdf | figures/survey_07_direct_winner_top.svg | figures/survey_07_direct_winner_top.png
+survey_08_direct_context_heatmap,figure,public_aggregate,04_Direct_Context_Share,pdf | svg | png,True,True,figures/survey_08_direct_context_heatmap.pdf | figures/survey_08_direct_context_heatmap.svg | figures/survey_08_direct_context_heatmap.png
+survey_09_governance_controls_top,figure,public_aggregate,12_Governance_Controls_Summary,pdf | svg | png,True,True,figures/survey_09_governance_controls_top.pdf | figures/survey_09_governance_controls_top.svg | figures/survey_09_governance_controls_top.png
+survey_10_hybrid_usage,figure,public_aggregate,05_Hybrid_Usage_Summary,pdf | svg | png,True,True,figures/survey_10_hybrid_usage.pdf | figures/survey_10_hybrid_usage.svg | figures/survey_10_hybrid_usage.png
+survey_11_hybrid_effects,figure,public_aggregate,05_Hybrid_Effects_Summary,pdf | svg | png,True,True,figures/survey_11_hybrid_effects.pdf | figures/survey_11_hybrid_effects.svg | figures/survey_11_hybrid_effects.png
+survey_12_hybrid_responsibility,figure,public_aggregate,11_Hybrid_Responsibility_Clarity,pdf | svg | png,True,True,figures/survey_12_hybrid_responsibility.pdf | figures/survey_12_hybrid_responsibility.svg | figures/survey_12_hybrid_responsibility.png
+survey_13_attitude_agreement,figure,public_aggregate,11_Attitude_Agreement_Summary,pdf | svg | png,True,True,figures/survey_13_attitude_agreement.pdf | figures/survey_13_attitude_agreement.svg | figures/survey_13_attitude_agreement.png
+survey_14_future_use_trend,figure,public_aggregate,11_Future_Use_Trend,pdf | svg | png,True,True,figures/survey_14_future_use_trend.pdf | figures/survey_14_future_use_trend.svg | figures/survey_14_future_use_trend.png
+survey_15_overall_recommendation,figure,public_aggregate,11_Overall_Recommendation,pdf | svg | png,True,True,figures/survey_15_overall_recommendation.pdf | figures/survey_15_overall_recommendation.svg | figures/survey_15_overall_recommendation.png
+survey_16_sensitivity_overall_scores,figure,public_aggregate,10_Sensitivity_Score_Summary,pdf | svg | png,True,True,figures/survey_16_sensitivity_overall_scores.pdf | figures/survey_16_sensitivity_overall_scores.svg | figures/survey_16_sensitivity_overall_scores.png

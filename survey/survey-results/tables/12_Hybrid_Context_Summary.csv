@@ -1,0 +1,49 @@
+﻿combination,category,n,denominator,share
+H1: Traditional development + GenAI,"Prototype, MVP, or proof of concept",112,234,0.47863247863247865
+H1: Traditional development + GenAI,Internal business application or workflow,94,234,0.4017094017094017
+H1: Traditional development + GenAI,Enterprise system,57,234,0.24358974358974358
+H1: Traditional development + GenAI,Critical or safety-sensitive system,12,234,0.05128205128205128
+H1: Traditional development + GenAI,Security-sensitive or regulated system,35,234,0.14957264957264957
+H1: Traditional development + GenAI,Web or mobile application,81,234,0.34615384615384615
+H1: Traditional development + GenAI,Data-driven or AI-based application,65,234,0.2777777777777778
+H1: Traditional development + GenAI,Educational or training context,30,234,0.1282051282051282
+H1: Traditional development + GenAI,Workflow automation or dashboard,50,234,0.21367521367521367
+H1: Traditional development + GenAI,Legacy-system modernisation,66,234,0.28205128205128205
+H1: Traditional development + GenAI,Open-source or collaborative development,39,234,0.16666666666666666
+H1: Traditional development + GenAI,General software engineering without a specific context,55,234,0.23504273504273504
+H2: Traditional development + LCNC,"Prototype, MVP, or proof of concept",79,184,0.42934782608695654
+H2: Traditional development + LCNC,Internal business application or workflow,113,184,0.6141304347826086
+H2: Traditional development + LCNC,Enterprise system,32,184,0.17391304347826086
+H2: Traditional development + LCNC,Critical or safety-sensitive system,15,184,0.08152173913043478
+H2: Traditional development + LCNC,Security-sensitive or regulated system,23,184,0.125
+H2: Traditional development + LCNC,Web or mobile application,56,184,0.30434782608695654
+H2: Traditional development + LCNC,Data-driven or AI-based application,28,184,0.15217391304347827
+H2: Traditional development + LCNC,Educational or training context,29,184,0.15760869565217392
+H2: Traditional development + LCNC,Workflow automation or dashboard,65,184,0.3532608695652174
+H2: Traditional development + LCNC,Legacy-system modernisation,54,184,0.29347826086956524
+H2: Traditional development + LCNC,Open-source or collaborative development,16,184,0.08695652173913043
+H2: Traditional development + LCNC,General software engineering without a specific context,38,184,0.20652173913043478
+H3: LCNC + GenAI,"Prototype, MVP, or proof of concept",93,159,0.5849056603773585
+H3: LCNC + GenAI,Internal business application or workflow,86,159,0.5408805031446541
+H3: LCNC + GenAI,Enterprise system,39,159,0.24528301886792453
+H3: LCNC + GenAI,Critical or safety-sensitive system,5,159,0.031446540880503145
+H3: LCNC + GenAI,Security-sensitive or regulated system,31,159,0.1949685534591195
+H3: LCNC + GenAI,Web or mobile application,45,159,0.2830188679245283
+H3: LCNC + GenAI,Data-driven or AI-based application,52,159,0.3270440251572327
+H3: LCNC + GenAI,Educational or training context,27,159,0.16981132075471697
+H3: LCNC + GenAI,Workflow automation or dashboard,65,159,0.4088050314465409
+H3: LCNC + GenAI,Legacy-system modernisation,27,159,0.16981132075471697
+H3: LCNC + GenAI,Open-source or collaborative development,13,159,0.08176100628930817
+H3: LCNC + GenAI,General software engineering without a specific context,34,159,0.2138364779874214
+H4: Traditional development + LCNC + GenAI,"Prototype, MVP, or proof of concept",61,138,0.4420289855072464
+H4: Traditional development + LCNC + GenAI,Internal business application or workflow,77,138,0.5579710144927537
+H4: Traditional development + LCNC + GenAI,Enterprise system,38,138,0.2753623188405797
+H4: Traditional development + LCNC + GenAI,Critical or safety-sensitive system,7,138,0.050724637681159424
+H4: Traditional development + LCNC + GenAI,Security-sensitive or regulated system,27,138,0.1956521739130435
+H4: Traditional development + LCNC + GenAI,Web or mobile application,37,138,0.26811594202898553
+H4: Traditional development + LCNC + GenAI,Data-driven or AI-based application,42,138,0.30434782608695654
+H4: Traditional development + LCNC + GenAI,Educational or training context,16,138,0.11594202898550725
+H4: Traditional development + LCNC + GenAI,Workflow automation or dashboard,42,138,0.30434782608695654
+H4: Traditional development + LCNC + GenAI,Legacy-system modernisation,44,138,0.3188405797101449
+H4: Traditional development + LCNC + GenAI,Open-source or collaborative development,16,138,0.11594202898550725
+H4: Traditional development + LCNC + GenAI,General software engineering without a specific context,22,138,0.15942028985507245

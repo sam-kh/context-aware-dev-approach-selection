@@ -1,0 +1,37 @@
+﻿combination,category,n,denominator,share
+H1: Traditional development + GenAI,Requirements engineering,82,234,0.3504273504273504
+H1: Traditional development + GenAI,Design and architecture,86,234,0.36752136752136755
+H1: Traditional development + GenAI,Implementation or coding,140,234,0.5982905982905983
+H1: Traditional development + GenAI,Testing or debugging,107,234,0.45726495726495725
+H1: Traditional development + GenAI,Deployment or DevOps,55,234,0.23504273504273504
+H1: Traditional development + GenAI,Maintenance or evolution,80,234,0.3418803418803419
+H1: Traditional development + GenAI,Documentation,67,234,0.2863247863247863
+H1: Traditional development + GenAI,Project management or governance,58,234,0.24786324786324787
+H1: Traditional development + GenAI,End-to-end lifecycle,1,234,0.004273504273504274
+H2: Traditional development + LCNC,Requirements engineering,92,184,0.5
+H2: Traditional development + LCNC,Design and architecture,77,184,0.41847826086956524
+H2: Traditional development + LCNC,Implementation or coding,90,184,0.4891304347826087
+H2: Traditional development + LCNC,Testing or debugging,58,184,0.31521739130434784
+H2: Traditional development + LCNC,Deployment or DevOps,51,184,0.27717391304347827
+H2: Traditional development + LCNC,Maintenance or evolution,45,184,0.24456521739130435
+H2: Traditional development + LCNC,Documentation,36,184,0.1956521739130435
+H2: Traditional development + LCNC,Project management or governance,60,184,0.32608695652173914
+H2: Traditional development + LCNC,End-to-end lifecycle,2,184,0.010869565217391304
+H3: LCNC + GenAI,Requirements engineering,60,159,0.37735849056603776
+H3: LCNC + GenAI,Design and architecture,56,159,0.3522012578616352
+H3: LCNC + GenAI,Implementation or coding,88,159,0.5534591194968553
+H3: LCNC + GenAI,Testing or debugging,68,159,0.4276729559748428
+H3: LCNC + GenAI,Deployment or DevOps,31,159,0.1949685534591195
+H3: LCNC + GenAI,Maintenance or evolution,42,159,0.2641509433962264
+H3: LCNC + GenAI,Documentation,37,159,0.23270440251572327
+H3: LCNC + GenAI,Project management or governance,34,159,0.2138364779874214
+H3: LCNC + GenAI,End-to-end lifecycle,1,159,0.006289308176100629
+H4: Traditional development + LCNC + GenAI,Requirements engineering,36,138,0.2608695652173913
+H4: Traditional development + LCNC + GenAI,Design and architecture,83,138,0.6014492753623188
+H4: Traditional development + LCNC + GenAI,Implementation or coding,67,138,0.4855072463768116
+H4: Traditional development + LCNC + GenAI,Testing or debugging,53,138,0.38405797101449274
+H4: Traditional development + LCNC + GenAI,Deployment or DevOps,21,138,0.15217391304347827
+H4: Traditional development + LCNC + GenAI,Maintenance or evolution,40,138,0.2898550724637681
+H4: Traditional development + LCNC + GenAI,Documentation,28,138,0.2028985507246377
+H4: Traditional development + LCNC + GenAI,Project management or governance,42,138,0.30434782608695654
+H4: Traditional development + LCNC + GenAI,End-to-end lifecycle,4,138,0.028985507246376812

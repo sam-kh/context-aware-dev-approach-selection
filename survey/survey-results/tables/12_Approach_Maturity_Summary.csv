@@ -1,0 +1,29 @@
+﻿approach,approach_label,category,n,denominator,share
+A1,A1 Traditional,Limited use in production,83,304,0.2730263157894737
+A1,A1 Traditional,Pilot with a limited group,80,304,0.2631578947368421
+A1,A1 Traditional,Regular use in production,54,304,0.17763157894736842
+A1,A1 Traditional,Prototype or proof of concept,44,304,0.14473684210526316
+A1,A1 Traditional,Learning or demonstration only,24,304,0.07894736842105263
+A1,A1 Traditional,Production use for more than one year,15,304,0.049342105263157895
+A1,A1 Traditional,Unable to determine,4,304,0.013157894736842105
+A2,A2 LCNC,Pilot with a limited group,58,214,0.27102803738317754
+A2,A2 LCNC,Learning or demonstration only,50,214,0.2336448598130841
+A2,A2 LCNC,Prototype or proof of concept,50,214,0.2336448598130841
+A2,A2 LCNC,Limited use in production,37,214,0.17289719626168223
+A2,A2 LCNC,Regular use in production,16,214,0.07476635514018691
+A2,A2 LCNC,Unable to determine,2,214,0.009345794392523364
+A2,A2 LCNC,Production use for more than one year,1,214,0.004672897196261682
+A3,A3 GenAI-assisted,Pilot with a limited group,85,274,0.3102189781021898
+A3,A3 GenAI-assisted,Prototype or proof of concept,66,274,0.24087591240875914
+A3,A3 GenAI-assisted,Limited use in production,57,274,0.20802919708029197
+A3,A3 GenAI-assisted,Learning or demonstration only,42,274,0.15328467153284672
+A3,A3 GenAI-assisted,Regular use in production,18,274,0.06569343065693431
+A3,A3 GenAI-assisted,Unable to determine,5,274,0.01824817518248175
+A3,A3 GenAI-assisted,Production use for more than one year,1,274,0.0036496350364963502
+A4,A4 Hybrid (selected combination),Pilot with a limited group,98,305,0.32131147540983607
+A4,A4 Hybrid (selected combination),Limited use in production,69,305,0.2262295081967213
+A4,A4 Hybrid (selected combination),Prototype or proof of concept,68,305,0.22295081967213115
+A4,A4 Hybrid (selected combination),Learning or demonstration only,54,305,0.17704918032786884
+A4,A4 Hybrid (selected combination),Regular use in production,7,305,0.022950819672131147
+A4,A4 Hybrid (selected combination),Unable to determine,7,305,0.022950819672131147
+A4,A4 Hybrid (selected combination),Production use for more than one year,2,305,0.006557377049180328
